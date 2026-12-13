@@ -50,8 +50,10 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 0; }
 
 /* --- Bara de sus: inchisa, fixa la derulare --- */
-.top { position: sticky; top: 0; z-index: 50; background: rgb(11 18 32 / 0.92); -webkit-backdrop-filter: saturate(160%) blur(12px); backdrop-filter: saturate(160%) blur(12px); border-bottom: 1px solid rgb(255 255 255 / 0.08); transition: box-shadow .2s; }
-.top.scrolled { box-shadow: 0 6px 24px rgb(0 0 0 / 0.25); }
+/* Sus de tot, bara e in culoarea fondului de sub ea, fara linie; dupa ce derulezi (js/site.js) devine
+   semitransparenta, cu linia si umbra. */
+.top { position: sticky; top: 0; z-index: 50; background: var(--navy); border-bottom: 1px solid transparent; transition: background-color .2s, box-shadow .2s, border-color .2s; }
+.top.scrolled { background: rgb(11 18 32 / 0.92); -webkit-backdrop-filter: saturate(160%) blur(12px); backdrop-filter: saturate(160%) blur(12px); border-bottom-color: rgb(255 255 255 / 0.08); box-shadow: 0 6px 24px rgb(0 0 0 / 0.25); }
 .top-row { display: flex; align-items: center; gap: 24px; height: 68px; }
 .brand { display: inline-flex; align-items: center; gap: 9px; color: #fff; text-decoration: none; }
 .brand svg { display: block; flex: none; }
@@ -63,7 +65,7 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; }
 .menu-toggle span[aria-hidden] { display: block; width: 18px; height: 2px; margin: 0 auto; background: #fff; box-shadow: 0 -6px 0 #fff, 0 6px 0 #fff; }
 
 /* --- Banda de inceput (inchisa) --- */
-.hero { position: relative; display: flow-root; background: radial-gradient(1100px 460px at 50% -60px, #1d3a8a 0%, var(--navy) 68%); color: #fff; }
+.hero { position: relative; display: flow-root; background: var(--navy); color: #fff; }
 .hero h1 { margin: 14px 0 18px; font-size: 56px; letter-spacing: -0.035em; }
 .hero .lead { max-width: 680px; margin: 0; color: #cbd5e1; font-size: 19px; }
 .eyebrow { margin: 0; color: #93c5fd; font-weight: 600; font-size: 15px; }

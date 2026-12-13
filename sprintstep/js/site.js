@@ -1,4 +1,4 @@
-// Meniul pe telefon (butonul ☰), umbra barei de sus dupa ce derulezi si, in documentatie, cuprinsul
+// Meniul pe telefon (butonul ☰), linia si umbra barei de sus dupa ce derulezi si, in documentatie, cuprinsul
 // din dreapta (din titlurile paginii). Intr-un bloc: numele nu se ciocnesc cu cele ale ferestrei
 // (window.top, de exemplu).
 {
