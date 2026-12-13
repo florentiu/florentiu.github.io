@@ -85,6 +85,10 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; }
 .frame .bar { display: flex; align-items: center; gap: 6px; height: 28px; padding: 0 12px; border-bottom: 1px solid #eef0f2; background: #fff; }
 .frame .bar i { width: 10px; height: 10px; border-radius: 50%; background: #d7dbe0; }
 .frame img { display: block; width: 100%; }
+/* Imaginile care se deschid mari (js/site.js, PhotoSwipe). */
+.zoom { display: block; cursor: zoom-in; }
+.zoom:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.pswp.pswp { --pswp-bg: #0b1220; }
 
 /* --- Sectiuni --- */
 .section { padding: 96px 0; }
