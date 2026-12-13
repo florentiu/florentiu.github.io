@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Securitate · SprintStep</title>
+<meta name="description" content="Cum protejează SprintStep datele - ce nu se salvează, unde stau înregistrările, cum e izolată extensia în pagini și ce permisiuni cere.">
+<meta name="theme-color" content="#0b1220">
+<link rel="canonical" href="https://florentiu.github.io/sprintstep/securitate/">
+<link rel="icon" href="/sprintstep/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/sprintstep/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/sprintstep/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="SprintStep">
+<meta property="og:title" content="Securitate · SprintStep">
+<meta property="og:description" content="Cum protejează SprintStep datele - ce nu se salvează, unde stau înregistrările, cum e izolată extensia în pagini și ce permisiuni cere.">
+<meta property="og:url" content="https://florentiu.github.io/sprintstep/securitate/">
+<meta property="og:image" content="https://florentiu.github.io/sprintstep/img/ghid.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/sprintstep/fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="/sprintstep/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="/sprintstep/css/site.css">
+</head>
+<body class="">
+<a class="skip" href="#continut">Sari la conținut</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="/sprintstep/"><svg class="logo" width="28" height="28" viewBox="0 0 128 128" aria-hidden="true"><defs><linearGradient id="logo-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c94ff"></stop><stop offset="1" stop-color="#0a58ca"></stop></linearGradient></defs><rect x="4" y="4" width="120" height="120" rx="28" fill="url(#logo-g)"></rect><g stroke="#fff" stroke-width="7" stroke-linecap="round" opacity="0.9"><path d="M18 50 H36"></path><path d="M12 66 H32"></path><path d="M18 82 H36"></path></g><g transform="translate(76 66) skewX(-10)"><g transform="scale(4.7) translate(-12 -12.5)"><ellipse cx="9.6" cy="19.6" rx="1.7" ry="1.05" fill="#fff"></ellipse><ellipse cx="14.4" cy="19.6" rx="1.7" ry="1.05" fill="#fff"></ellipse><circle cx="12" cy="12.5" r="6.8" fill="#fff"></circle><circle cx="9.8" cy="11.8" r="1.35" fill="#0a58ca"></circle><circle cx="14.2" cy="11.8" r="1.35" fill="#0a58ca"></circle><path d="M10.2 14.6 Q12 16 13.8 14.6" fill="none" stroke="#0a58ca" stroke-width="1.1" stroke-linecap="round"></path></g></g></svg>
+SprintStep</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="meniu">
+      <span class="sr-only">Meniu</span><span aria-hidden="true"></span>
+    </button>
+    <nav id="meniu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="/sprintstep/functii/">Funcții</a></li>
+        <li><a href="/sprintstep/business/">Pentru firme</a></li>
+        <li><a href="/sprintstep/docs/">Documentație</a></li>
+        <li><a href="/sprintstep/securitate/" aria-current="page">Securitate</a></li>
+        <li><a href="/sprintstep/noutati/">Noutăți</a></li>
+        <li><a href="/sprintstep/contact/">Contact</a></li>
+      </ul>
+      <a class="btn btn-light btn-sm" href="https://chromewebstore.google.com/detail/jibheafgobgfkoppnepcggncepadnoom">Adaugă în Chrome</a>
+    </nav>
+  </div>
+</header>
+
+<main id="continut">
+
+<section class="hero hero-page">
+  <div class="wrap">
+    <p class="eyebrow">Securitate și date</p>
+    <h1>Făcută pentru aplicațiile firmei, cu date reale</h1>
+    <p class="lead">Ce e sensibil nu se salvează, iar ce se salvează rămâne în browserul tău sau pe serverul firmei. Dezvoltatorul nu primește nimic.</p>
+    
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cards four">
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"></path>
+</svg></span><h3>Parole și fișiere</h3><p>Nu se salvează niciodată.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"></path><path d="M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 8.5 4.5 9 6-.3.8-1.2 2.3-2.6 3.6M6.2 7.6C4.3 8.9 3.3 10.8 3 12c.5 1.5 4 6 9 6 1.5 0 2.9-.4 4.1-1"></path>
+</svg></span><h3>Date personale</h3><p>CNP-ul, IBAN-ul și cardul nu se salvează; dacă apar într-un pas, devin „•••”.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="6.5" rx="1.5"></rect><rect x="4" y="13.5" width="16" height="6.5" rx="1.5"></rect><circle cx="8" cy="7.25" r=".8" fill="currentColor"></circle><circle cx="8" cy="16.75" r=".8" fill="currentColor"></circle>
+</svg></span><h3>Unde ajung datele</h3><p>În Personal nu ies din browser. În Business merg doar la serverul firmei.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path>
+</svg></span><h3>Fără urmărire</h3><p>Fără reclame, fără statistici, nimic trimis dezvoltatorului.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="wrap">
+    <div class="row">
+      <div class="txt">
+        <p class="kicker">Ce nu se salvează</p>
+        <h2>Valorile sensibile rămân pe pagină</h2>
+        <p>O înregistrare ține minte ce ai făcut și unde, ca ghidul să găsească elementul din nou. Valorile sensibile nu intră în ea.</p>
+      </div>
+      <ul class="checks">
+        <li>Parolele și fișierele</li>
+        <li>Câmpurile private: card, CNP, IBAN, PIN, coduri, parole</li>
+        <li>Zonele marcate de site ca private și câmpurile la care autorul a bifat „Nu salva valoarea”</li>
+        <li>Orice valoare care conține un număr de card, un CNP sau un IBAN valid; în textul unui pas devine „•••”</li>
+        <li>Din adresele paginilor: token-urile, parolele, datele de sesiune și semnăturile</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker">Unde stau datele</p><h2>La tine sau la firmă. Nicăieri altundeva.</h2></div>
+      <p>Extensia nu are servere ale dezvoltatorului. Nu există un cont SprintStep și nicio copie a datelor la noi.</p>
+    </div>
+    <table class="compare">
+      <thead><tr><th scope="col"></th><th scope="col">Personal</th><th scope="col">Business</th></tr></thead>
+      <tbody>
+        <tr><td>Înregistrările</td><td>În profilul browserului, pe calculatorul tău</td><td>Pe serverul firmei, cât timp decide firma</td></tr>
+        <tr><td>Cereri către servere</td><td>Niciuna</td><td>Doar către serverul firmei</td></tr>
+        <tr><td>Cine le vede</td><td>Doar tu</td><td>Colegii cu care le distribui; auditul, cei cărora firma le dă acces</td></tr>
+        <tr><td>Contul</td><td class="no">—</td><td>Contul din aplicația firmei; extensia nu îți vede parola</td></tr>
+        <tr><td>Copia de rezervă</td><td>Un fișier salvat de tine, doar din pagina de opțiuni</td><td>Pe server</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker">Cum lucrează în pagini</p><h2>Izolată de site-urile pe care le ghidează</h2></div>
+      <p>Extensia lucrează în aplicații de firmă, deci se ferește și de paginile pe care le deschide.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path>
+</svg></span><h3>Desen izolat</h3><p>Ghidul, eticheta REC și butonul de ajutor stau într-un strat separat: scripturile site-ului nu le pot citi, iar butoanele răspund doar la click-uri reale.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"></path><path d="M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 8.5 4.5 9 6-.3.8-1.2 2.3-2.6 3.6M6.2 7.6C4.3 8.9 3.3 10.8 3 12c.5 1.5 4 6 9 6 1.5 0 2.9-.4 4.1-1"></path>
+</svg></span><h3>Fără urmărire</h3><p>În afara unei înregistrări, extensia nu urmărește ce pagini deschizi. Ghidul citește pagina doar ca să găsească elementul pasului.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"></path>
+</svg></span><h3>HTTPS</h3><p>În Business, pagina de opțiuni te avertizează dacă adresa serverului nu e HTTPS și nu e pe calculatorul tău.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker">Permisiunile cerute</p><h2>De ce are nevoie extensia</h2></div>
+      <p>Fiecare permisiune are un singur rost, scris și în <a href="/sprintstep/politica-de-confidentialitate.html">politica de confidențialitate</a>.</p>
+    </div>
+    <div class="prose" style="max-width:none">
+      <table>
+        <thead><tr><th>Permisiunea</th><th>Pentru ce</th></tr></thead>
+        <tbody>
+          <tr><td>Accesul la toate site-urile</td><td>Ca să poți înregistra și să fii ghidat pe orice site pe care lucrezi, și ca extensia să ajungă la serverul firmei, a cărui adresă se alege după instalare.</td></tr>
+          <tr><td>Stocarea</td><td>Setările și, în Personal, înregistrările din browser, fără ca browserul să le șteargă când rămâne fără spațiu.</td></tr>
+          <tr><td>Scripturile</td><td>Partea principală se încarcă în pagini doar cât înregistrezi sau rulezi un ghid și pe site-urile unde ai pornit butonul de ajutor.</td></tr>
+          <tr><td>Pagina ascunsă</td><td>În Business, desenează logo-ul firmei la mărimile iconiței. Nu citește nimic din pagini.</td></tr>
+          <tr><td>Alarmele</td><td>În Business, verificarea periodică a conectării și reîncărcarea listei de înregistrări.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section-dark cta">
+  <div class="wrap">
+    <h2>Totul, pe larg</h2>
+    <p>Ce date folosește extensia, unde stau, cine are acces la ele și ce drepturi ai.</p>
+    <p class="actions"><a class="btn btn-light" href="/sprintstep/politica-de-confidentialitate.html">Politica de confidențialitate</a> <a class="btn btn-ghost" href="/sprintstep/contact/">Întrebări</a></p>
+  </div>
+</section>
+
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/sprintstep/"><svg class="logo" width="28" height="28" viewBox="0 0 128 128" aria-hidden="true"><defs><linearGradient id="logo-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c94ff"></stop><stop offset="1" stop-color="#0a58ca"></stop></linearGradient></defs><rect x="4" y="4" width="120" height="120" rx="28" fill="url(#logo-g)"></rect><g stroke="#fff" stroke-width="7" stroke-linecap="round" opacity="0.9"><path d="M18 50 H36"></path><path d="M12 66 H32"></path><path d="M18 82 H36"></path></g><g transform="translate(76 66) skewX(-10)"><g transform="scale(4.7) translate(-12 -12.5)"><ellipse cx="9.6" cy="19.6" rx="1.7" ry="1.05" fill="#fff"></ellipse><ellipse cx="14.4" cy="19.6" rx="1.7" ry="1.05" fill="#fff"></ellipse><circle cx="12" cy="12.5" r="6.8" fill="#fff"></circle><circle cx="9.8" cy="11.8" r="1.35" fill="#0a58ca"></circle><circle cx="14.2" cy="11.8" r="1.35" fill="#0a58ca"></circle><path d="M10.2 14.6 Q12 16 13.8 14.6" fill="none" stroke="#0a58ca" stroke-width="1.1" stroke-linecap="round"></path></g></g></svg>
+SprintStep</a>
+        <p>Ghiduri pas cu pas, direct în aplicațiile web ale firmei. Gratuită, în română.</p>
+        <a class="btn btn-light btn-sm" href="https://chromewebstore.google.com/detail/jibheafgobgfkoppnepcggncepadnoom">Adaugă în Chrome</a>
+      </div>
+      <div>
+        <h2>Produs</h2>
+        <ul>
+          <li><a href="/sprintstep/functii/">Funcții</a></li>
+          <li><a href="/sprintstep/functii/#notite">Notițe pe pagină</a></li>
+          <li><a href="/sprintstep/functii/#stilul-ghidului">Stilul ghidului</a></li>
+          <li><a href="/sprintstep/noutati/">Noutăți</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Pentru firme</h2>
+        <ul>
+          <li><a href="/sprintstep/business/">SprintStep Business</a></li>
+          <li><a href="/sprintstep/docs/it/">Ghidul pentru IT</a></li>
+          <li><a href="/sprintstep/securitate/">Securitate</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Resurse</h2>
+        <ul>
+          <li><a href="/sprintstep/docs/">Documentație</a></li>
+          <li><a href="/sprintstep/docs/intrebari/">Întrebări frecvente</a></li>
+          <li><a href="/sprintstep/contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/sprintstep/politica-de-confidentialitate.html">Confidențialitate</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-small">© 2026 Florentiu Mihai · SprintStep e o extensie pentru Chrome, Edge și Brave, în Chrome Web Store.</p>
+  </div>
+</footer>
+
+<script src="/sprintstep/js/site.js" defer=""></script>
+</body>
+</html>
