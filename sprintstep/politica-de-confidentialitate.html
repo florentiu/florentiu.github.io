@@ -96,7 +96,7 @@
   <li>valorile care conțin un număr de card, un CNP sau un IBAN valid. Dacă un astfel de număr apare în textul unui pas, e înlocuit cu „•••”;</li>
   <li>din adresele paginilor se scot token-urile, parolele, datele de sesiune, semnăturile și parametrii care conțin astfel de numere.</li>
 </ul>
-<p>În afara unei înregistrări, extensia nu urmărește ce pagini deschizi și ce faci în ele. Ghidul citește pagina doar ca să găsească elementul pasului la care ai ajuns. Pe site-urile cu notițe pe pagină, extensia verifică la încărcarea unei pagini dacă are notițe, în lista pe care o are deja. Le desenează peste ea doar pe site-urile unde ai ales să le vezi; altfel arată doar un cerc cu numărul lor; în modul Business, desenul notițelor se citește de pe serverul firmei. În fiecare pagină rulează și un script mic, care așteaptă doar scurtăturile tale (Ctrl+Shift+1…9).</p>
+<p>În afara unei înregistrări, extensia nu urmărește ce pagini deschizi și ce faci în ele. Ghidul citește pagina doar ca să găsească elementul pasului la care ai ajuns. Pe site-urile cu notițe pe pagină, extensia verifică la încărcarea unei pagini dacă are notițe, în lista pe care o are deja. Le desenează peste ea doar pe site-urile unde ai ales să le vezi; altfel arată doar un cerc cu numărul lor; în modul Business, desenul notițelor se citește de pe serverul firmei. În fiecare pagină rulează și un script mic, care așteaptă scurtăturile tale (Ctrl+Shift+1…9) și află dacă browserul are tema luminoasă sau întunecată, ca iconița din bară să se vadă bine. Nu citește nimic din pagină.</p>
 
 <h3>Setările</h3>
 <p>Extensia păstrează în browser:</p>
@@ -106,6 +106,7 @@
   <li>site-urile unde ai pornit butonul de ajutor și locul lui pe ecran;</li>
   <li>site-urile pe care ai ales să vezi notițele de pe pagină;</li>
   <li>stilul ghidului ales de tine;</li>
+  <li>tema browserului (luminoasă sau întunecată), pentru iconița din bară;</li>
   <li>limitele primite de la server;</li>
   <li>cât timp înregistrezi, pașii încă nesalvați, ca să-i poți recupera dacă browserul se închide.</li>
 </ul>
