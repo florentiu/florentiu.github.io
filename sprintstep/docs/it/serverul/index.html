@@ -78,7 +78,7 @@
 </code></pre>
 </li>
 <li><strong>Pachetul și tabelele:</strong><pre><code class="language-sh">composer config repositories.sprintstep vcs https://github.com/florentiu/sprintstep
-composer require florentiu/sprintstep:^0.3
+composer require florentiu/sprintstep:^0.4
 php spark migrate --all
 </code></pre>
 </li>
@@ -92,7 +92,8 @@ Altfel, un browser neconectat primește redirect la login în loc de răspunsul 
 <p><strong>HTTPS:</strong> adresa aplicației trebuie să fie <code>https://</code>. Pe <code>http</code>, parola și sesiunea trec necriptate prin rețea.</p>
 </blockquote>
 <h2 id="versiunile" tabindex="-1">Versiunile</h2>
-<p>Cât timp numărul versiunii începe cu 0, Composer trece la o versiune nouă de mijloc (de exemplu de la 0.3 la 0.4) doar dacă schimbi constrângerea: <code>composer require florentiu/sprintstep:^0.4</code>. La fiecare actualizare: <code>composer update florentiu/sprintstep</code>, apoi <code>php spark migrate --all</code>.</p>
+<p>Cât timp numărul versiunii începe cu 0, Composer trece la o versiune nouă de mijloc (de exemplu de la 0.4 la 0.5) doar dacă schimbi constrângerea: <code>composer require florentiu/sprintstep:^0.5</code>. La fiecare actualizare: <code>composer update florentiu/sprintstep</code>, apoi <code>php spark migrate --all</code>.</p>
+<p>Pachetul trebuie să fie la aceeași versiune de mijloc ca extensia din Chrome Web Store (acum 0.4). Un server instalat cu <code>^0.3</code> rămâne la 0.3.12 la <code>composer update</code>: treci-l o dată cu <code>composer require florentiu/sprintstep:^0.4</code>, apoi <code>php spark migrate --all</code>.</p>
 <h2 id="configurarea" tabindex="-1">Configurarea</h2>
 <table>
 <thead>
