@@ -78,7 +78,7 @@
 </code></pre>
 </li>
 <li><strong>Pachetul și tabelele:</strong><pre><code class="language-sh">composer config repositories.sprintstep vcs https://github.com/florentiu/sprintstep
-composer require florentiu/sprintstep:^0.4
+composer require florentiu/sprintstep:^0.6
 php spark migrate --all
 </code></pre>
 </li>
@@ -92,8 +92,9 @@ Altfel, un browser neconectat primește redirect la login în loc de răspunsul 
 <p><strong>HTTPS:</strong> adresa aplicației trebuie să fie <code>https://</code>. Pe <code>http</code>, parola și sesiunea trec necriptate prin rețea.</p>
 </blockquote>
 <h2 id="versiunile" tabindex="-1">Versiunile</h2>
-<p>Cât timp numărul versiunii începe cu 0, Composer trece la o versiune nouă de mijloc (de exemplu de la 0.4 la 0.5) doar dacă schimbi constrângerea: <code>composer require florentiu/sprintstep:^0.5</code>. La fiecare actualizare: <code>composer update florentiu/sprintstep</code>, apoi <code>php spark migrate --all</code>.</p>
-<p>Pachetul trebuie să fie la aceeași versiune de mijloc ca extensia din Chrome Web Store (acum 0.4). Un server instalat cu <code>^0.3</code> rămâne la 0.3.12 la <code>composer update</code>: treci-l o dată cu <code>composer require florentiu/sprintstep:^0.4</code>, apoi <code>php spark migrate --all</code>.</p>
+<p>Cât timp numărul versiunii începe cu 0, Composer trece la o versiune nouă de mijloc (de exemplu de la 0.6 la 0.7) doar dacă schimbi constrângerea: <code>composer require florentiu/sprintstep:^0.7</code>. La fiecare actualizare: <code>composer update florentiu/sprintstep</code>, apoi <code>php spark migrate --all</code>.</p>
+<p>Pachetul trebuie să fie la aceeași versiune de mijloc ca extensia din Chrome Web Store (acum 0.6). Un server instalat cu <code>^0.4</code> sau <code>^0.5</code> rămâne la versiunea lui la <code>composer update</code>: treci-l o dată cu <code>composer require florentiu/sprintstep:^0.6</code>, apoi <code>php spark migrate --all</code>.</p>
+<p>Versiunea 0.6 aduce imaginile pașilor (<code>$stepImages</code>, implicit pornite: pagina înainte și după fiecare pas, cu datele de pe ecran, păstrate pe server și arătate de ghid) și asistentul AI (<code>$ai</code>, implicit oprit; cheia furnizorului doar în <code>.env</code>, ca <code>sprintstep.aiKey</code>).</p>
 <h2 id="configurarea" tabindex="-1">Configurarea</h2>
 <table>
 <thead>
@@ -120,9 +121,14 @@ Altfel, un browser neconectat primește redirect la login în loc de răspunsul 
 <td>cine vede consola (grupurile Shield)</td>
 </tr>
 <tr>
-<td><code>$layout</code></td>
-<td><code>'SprintStep\Views\layout'</code></td>
-<td>layout-ul consolei; poate fi al aplicației (cu Bootstrap 5)</td>
+<td><code>$perPage</code></td>
+<td><code>50</code></td>
+<td>câte rânduri are o pagină din tabelele consolei</td>
+</tr>
+<tr>
+<td><code>$locale</code></td>
+<td><code>null</code></td>
+<td>limba consolei, <code>'ro'</code> sau <code>'en'</code>; <code>null</code>: limba aplicației (<code>Config\App::$defaultLocale</code>)</td>
 </tr>
 <tr>
 <td><code>$brandNameLength</code></td>
@@ -150,7 +156,9 @@ Altfel, un browser neconectat primește redirect la login în loc de răspunsul 
 <p>În aplicație apare consola, la adresa din <code>$path</code>, pentru grupurile din <code>$auditFilter</code>:</p>
 <ul>
 <li><strong>Prezentare:</strong> utilizatorii activi, rulările, cât se duc până la capăt, cele mai folosite înregistrări, activitatea recentă;</li>
-<li><strong>Utilizatori</strong>, <strong>Înregistrări</strong>, <strong>Jurnal:</strong> cine folosește extensia, ce rulează și unde se opresc oamenii;</li>
+<li><strong>Utilizatori</strong>, <strong>Înregistrări</strong>, <strong>Jurnal:</strong> cine folosește extensia, ce rulează și unde se opresc oamenii; tabelele se ordonează cu un clic pe capul coloanei;</li>
+<li><strong>Mută înregistrările:</strong> când pleacă cineva din firmă, înregistrările și dosarele lui trec la un coleg, din Utilizatori; în consolă își păstrează autorul;</li>
+<li><strong>Pașii unei înregistrări:</strong> aleasă în filtre, înregistrarea își arată pașii, cu câte rulări au ajuns la fiecare și unde se opresc cei mai mulți;</li>
 <li><strong>Rapoarte:</strong> pașii la care ghidul a avut o problemă, cu captura mascată a paginii (de descărcat);</li>
 <li><strong>Personalizare:</strong> cum arată extensia pe laptopuri (<a href="/sprintstep/docs/it/personalizarea/">Personalizarea</a>).</li>
 </ul>
