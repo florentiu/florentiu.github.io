@@ -50,7 +50,7 @@
 
 <section class="hero hero-page">
   <div class="wrap">
-    <p class="eyebrow">Ultima actualizare: 21 decembrie 2026 (versiunea 0.6: imaginile pașilor)</p>
+    <p class="eyebrow">Ultima actualizare: 21 decembrie 2026 (versiunea 0.6.5: textul scris se salvează așa cum e)</p>
     <h1>Politica de confidențialitate Sprint Step</h1>
     <p class="lead">Ce date folosește extensia, unde stau și cine are acces la ele.</p>
     
@@ -67,7 +67,7 @@
   <li>Dezvoltatorul extensiei nu primește nicio dată de la tine. Extensia nu are statistici, reclame sau servere ale dezvoltatorului.</li>
   <li>În modul <strong>Personal</strong>, totul stă în browserul tău, iar extensia nu face nicio cerere către vreun server.</li>
   <li>În modul <strong>Business</strong>, înregistrările merg doar la serverul firmei tale, administrat de firmă.</li>
-  <li>Parolele și fișierele nu se salvează. Nici datele ca CNP-ul, IBAN-ul sau numărul cardului nu se salvează ca text.</li>
+  <li>Parolele și fișierele nu se salvează. Restul textului pe care îl scrii cât înregistrezi se salvează așa cum e, inclusiv datele personale sau financiare (nume, CNP, IBAN, numărul cardului), dacă le scrii.</li>
   <li>La fiecare pas înregistrat, extensia păstrează o <strong>imagine a paginii</strong> din jurul locului unde ai apăsat, înainte și după pas, așa cum se vedea pe ecran, cu datele de acolo. Ghidul o arată colegilor care urmează înregistrarea.</li>
 </ul>
 </div>
@@ -84,7 +84,7 @@
   <li>numele înregistrării și dosarul în care stă;</li>
   <li>pentru fiecare pas, ce ai făcut: un click, un câmp completat, o opțiune aleasă, o bifă sau o tastă;</li>
   <li>adresa paginii și descrierea elementului, ca ghidul să-l găsească din nou: textul și eticheta lui, atribute precum id-ul sau numele, locul lui în structura paginii și titlul secțiunii în care se află;</li>
-  <li>textul scris într-un câmp, ca exemplu pentru ghid și pentru rularea automată;</li>
+  <li>textul scris într-un câmp, așa cum e, ca exemplu pentru ghid și pentru rularea automată;</li>
   <li>notele și instrucțiunile adăugate de tine;</li>
   <li>imaginile pașilor: pentru fiecare pas, o imagine a paginii dinainte și una de după, decupate în jurul locului unde ai apăsat (cam cât o fereastră mică), cu locul apăsării. Imaginea arată pagina exact cum se vedea pe ecran, deci și datele de acolo (nume, sume, numere). Parolele apar ca puncte, cum le arată browserul. Imaginea se face doar în timpul unei înregistrări, doar din tab-ul în care înregistrezi și doar cât se vede pe ecran.</li>
 </ul>
@@ -92,12 +92,9 @@
 <h3>Ce nu se salvează</h3>
 <ul>
   <li>parolele și fișierele;</li>
-  <li>valoarea din câmpurile private, de exemplu cele pentru card, CNP, IBAN, PIN, coduri sau parole;</li>
-  <li>valorile din zonele pe care site-ul le marchează ca private și din câmpurile la care autorul înregistrării a bifat „Nu salva valoarea”;</li>
-  <li>valorile care conțin un număr de card, un CNP sau un IBAN valid. Dacă un astfel de număr apare în textul unui pas, e înlocuit cu „•••”;</li>
-  <li>din adresele paginilor se scot token-urile, parolele, datele de sesiune, semnăturile și parametrii care conțin astfel de numere.</li>
+  <li>din adresele paginilor se scot token-urile, parolele, datele de sesiune și semnăturile.</li>
 </ul>
-<p>Regulile de mai sus privesc textul salvat. Imaginile pașilor nu sunt mascate: ce era pe ecran în jurul locului apăsării se vede și în imagine. Autorul poate șterge imaginea oricărui pas din editor.</p>
+<p>Extensia nu recunoaște și nu ascunde datele personale: tot ce scrii, textul elementelor pe care apeși și ce se vedea pe ecran în jurul locului apăsării rămân în înregistrare. Când se poate, înregistrează cu date de test. Autorul poate schimba textul de exemplu și poate șterge imaginea oricărui pas din editor.</p>
 <p>În afara unei înregistrări, extensia nu urmărește ce pagini deschizi și ce faci în ele. Ghidul citește pagina doar ca să găsească elementul pasului la care ai ajuns. În modul Business, pe paginile aplicației firmei rulează și un script mic, care cere extensiei să verifice conectarea după login sau logout; nu citește nimic din pagină. În celelalte pagini nu rulează nimic din extensie.</p>
 
 <h3>Setările</h3>
@@ -116,7 +113,7 @@
   <li>numele colegilor, când alegi cu cine distribui o înregistrare;</li>
   <li>persoanele cu care ai distribuit fiecare înregistrare sau dosar;</li>
   <li>auditul: când pornești o înregistrare, serverul ține minte care a fost, când a început, până la ce pas ai ajuns și cum s-a terminat;</li>
-  <li>rapoartele despre ghid, doar dacă firma le-a pornit: când ghidul are o problemă la un pas (nu e sigur, nu găsește elementul, faci pasul pe alt element decât cel arătat) sau când apeși ⚑ în cardul ghidului, serverul primește pasul, ce a ales ghidul și o schiță a paginii. Schița are structura paginii și etichetele (de exemplu „Nr.”, „Client”, „Salvează”), dar nu și valorile din câmpuri. Celelalte texte (nume, sume, conținutul tabelelor) sunt înlocuite de x și 9, iar zonele marcate de aplicație ca private sunt înlocuite în întregime;</li>
+  <li>rapoartele despre ghid, doar dacă firma le-a pornit: când ghidul are o problemă la un pas (nu e sigur, nu găsește elementul, faci pasul pe alt element decât cel arătat) sau când apeși ⚑ în cardul ghidului, serverul primește pasul, ce a ales ghidul și o schiță a paginii. Schița are structura paginii și etichetele (de exemplu „Nr.”, „Client”, „Salvează”), dar nu și valorile din câmpuri. Celelalte texte (nume, sume, conținutul tabelelor) sunt înlocuite de x și 9;</li>
   <li>imaginile pașilor: după ce salvezi o înregistrare, imaginile pașilor ei urcă pe serverul firmei, dacă firma nu le-a oprit. Le vede oricine vede înregistrarea, iar ghidul le arată în cardul pasului. Cele șterse din editor se șterg și de pe server;</li>
   <li>versiunea extensiei și momentul ultimei verificări a conectării;</li>
   <li>aspectul ales de firmă (numele afișat și logo-ul), descărcat de pe serverul firmei. Nu conține date despre tine.</li>
