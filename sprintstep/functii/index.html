@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Funcții · Sprint Step</title>
-<meta name="description" content="Ce face Sprint Step - înregistrarea pașilor, ghidul pe pagină, rularea automată, notițele pe pagină, butonul de ajutor, stilurile ghidului, editorul și dosarele.">
+<meta name="description" content="Ce face Sprint Step - înregistrarea pașilor, ghidul pe pagină, rularea automată, butonul de ajutor, editorul și dosarele.">
 <meta name="theme-color" content="#0b1220">
 <link rel="canonical" href="https://florentiu.github.io/sprintstep/functii/">
 <link rel="icon" href="/sprintstep/favicon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="ro_RO">
 <meta property="og:site_name" content="Sprint Step">
 <meta property="og:title" content="Funcții · Sprint Step">
-<meta property="og:description" content="Ce face Sprint Step - înregistrarea pașilor, ghidul pe pagină, rularea automată, notițele pe pagină, butonul de ajutor, stilurile ghidului, editorul și dosarele.">
+<meta property="og:description" content="Ce face Sprint Step - înregistrarea pașilor, ghidul pe pagină, rularea automată, butonul de ajutor, editorul și dosarele.">
 <meta property="og:url" content="https://florentiu.github.io/sprintstep/functii/">
 <meta property="og:image" content="https://florentiu.github.io/sprintstep/img/ghid.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -71,13 +71,13 @@
         </ul>
         <a class="more" href="/sprintstep/docs/prima-inregistrare/">Prima înregistrare</a>
       </div>
-      <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/sprintstep/img/fereastra.png" width="1280" height="800" loading="lazy" alt="Fereastra extensiei Sprint Step peste o aplicație web, cu butoanele Înregistrează pași și Notițe pe pagină"></div>
+      <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/sprintstep/img/fereastra.png" width="1280" height="800" loading="lazy" alt="Fereastra extensiei Sprint Step peste o aplicație web, cu butonul Înregistrează pași și dosarele site-ului"></div>
     </div>
 
     <div class="row flip" id="ghid">
       <div class="txt">
         <p class="kicker">Ghidul</p>
-        <h2>Elementul încadrat, instrucțiunea lângă el</h2>
+        <h2>Elementul încadrat, instrucțiunea mereu la vedere</h2>
         <p>Cine pornește ghidul vede pe pagină ce are de făcut: elementul încadrat, instrucțiunea și nota autorului. Când face pasul, ghidul trece singur la următorul.</p>
         <ul class="checks">
           <li>Merge în ferestre de dialog, pe ecran complet și în cadre</li>
@@ -108,80 +108,20 @@
   </div>
 </section>
 
-<section class="section" id="notite">
-  <div class="wrap">
-    <div class="head">
-      <div><p class="kicker">Notițe pe pagină</p><h2>Desenezi pe pagină. Rămâne acolo.</h2></div>
-      <p>Încadrezi zona cu filtre, arăți butonul cu o săgeată, lași un bilețel. Colegii le găsesc pe pagină, exact unde le-ai pus.</p>
-    </div>
-    <div class="row">
-      <div class="txt">
-        <h3>Ca pe o foaie transparentă peste aplicație</h3>
-        <p>„Notițe pe pagină”, din fereastra extensiei sau din fereastra de ajutor, deschide uneltele chiar pe pagina pe care lucrezi.</p>
-        <ul class="checks">
-          <li>Dreptunghi, cerc, săgeată, creion și comentariu</li>
-          <li>Etichete numerotate, ca bilețele galbene</li>
-          <li>Muți, anulezi, schimbi culoarea; merge și din tastatură</li>
-        </ul>
-      </div>
-      <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/sprintstep/img/notite-desen.png" width="1280" height="800" loading="lazy" alt="Planșa Sprint Step peste o pagină de facturi: un rând încercuit, o săgeată spre butonul Factură nouă și bilețele galbene numerotate, cu bara de unelte jos"></div>
-    </div>
-    <div class="row flip">
-      <div class="txt">
-        <h3>Se mișcă odată cu ce ai marcat</h3>
-        <p>Fiecare formă ține minte elementul de sub ea. Derulezi pagina sau un tabel, îngustezi fereastra: bilețelul rămâne pe rândul lui. Încearcă în tabelul alăturat.</p>
-        <ul class="checks">
-          <li>Ascunse până le vrei: un cerc discret le arată</li>
-          <li>Odată arătate, apar singure pe acel site</li>
-          <li>Pe ecranele alese, în aplicațiile cu parametri în adresă</li>
-        </ul>
-      </div>
-      <div class="frame nd"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="nd-app"><div class="nd-head"><b>Facturi</b><span>Decembrie 2026</span></div><div class="nd-scroll" tabindex="0" role="region" aria-label="Demo: tabelul de facturi, cu rândul facturii scadente încadrat și un bilețel; derulează-l"><div class="nd-sheet"><table><thead><tr><th>Număr</th><th>Client</th><th>Total</th><th>Stare</th></tr></thead><tbody><tr><td>PI-2026-0412</td><td>Alfa Distribuție SRL</td><td>12.480,00 lei</td><td><span class="nd-tag ok">Încasată</span></td></tr><tr><td>PI-2026-0411</td><td>Beta Construct SA</td><td>3.150,00 lei</td><td><span class="nd-tag wait">Emisă</span></td></tr><tr><td>PI-2026-0410</td><td>Gama Logistic SRL</td><td>8.920,50 lei</td><td><span class="nd-tag no">Scadentă</span></td></tr><tr><td>PI-2026-0409</td><td>Delta Servicii SRL</td><td>1.200,00 lei</td><td><span class="nd-tag ok">Încasată</span></td></tr><tr><td>PI-2026-0408</td><td>Epsilon Trade SRL</td><td>5.640,00 lei</td><td><span class="nd-tag ok">Încasată</span></td></tr><tr><td>PI-2026-0407</td><td>Zeta Media SRL</td><td>990,00 lei</td><td><span class="nd-tag wait">Emisă</span></td></tr><tr><td>PI-2026-0406</td><td>Eta Farm SRL</td><td>14.300,00 lei</td><td><span class="nd-tag ok">Încasată</span></td></tr><tr><td>PI-2026-0405</td><td>Theta Grup SA</td><td>2.475,00 lei</td><td><span class="nd-tag ok">Încasată</span></td></tr><tr><td>PI-2026-0404</td><td>Iota Design SRL</td><td>760,00 lei</td><td><span class="nd-tag ok">Încasată</span></td></tr><tr><td>PI-2026-0403</td><td>Kappa Auto SRL</td><td>6.180,00 lei</td><td><span class="nd-tag wait">Emisă</span></td></tr><tr><td>PI-2026-0402</td><td>Lambda IT SRL</td><td>3.900,00 lei</td><td><span class="nd-tag ok">Încasată</span></td></tr><tr><td>PI-2026-0401</td><td>Miu Construct SRL</td><td>11.050,00 lei</td><td><span class="nd-tag ok">Încasată</span></td></tr></tbody></table><span class="nd-box" aria-hidden="true"></span><span class="nd-pin" aria-hidden="true">1</span><span class="nd-note" role="note"><b>1</b>Sună clientul înainte de scadență</span></div></div><p class="nd-hint">↕ Derulează tabelul: conturul și bilețelul stau pe rândul lor.</p></div></div>
-    </div>
-    <div class="row">
-      <div class="txt">
-        <h3>„Uită-te aici”, ca pas în înregistrare</h3>
-        <p>În timpul înregistrării, creionul din eticheta REC face din desen un pas: ghidul îl arată peste pagină, iar colegul trece mai departe cu „Următorul”.</p>
-        <ul class="checks">
-          <li>Și la rularea automată: așteaptă să te uiți</li>
-          <li>În Business, notițele se distribuie ca înregistrările</li>
-        </ul>
-        <a class="more" href="/sprintstep/docs/notite/">Notițele pe pagină, pe larg</a>
-      </div>
-      <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/sprintstep/img/notite-ghid.png" width="1280" height="800" loading="lazy" alt="Ghidul Sprint Step la pasul Uită-te aici: zona încadrată și bilețelul pe pagină, cardul cu Următorul în colț"></div>
-    </div>
-  </div>
-</section>
-
 <section class="section section-soft">
   <div class="wrap">
     <div class="row flip" id="buton-ajutor">
       <div class="txt">
         <p class="kicker">Butonul de ajutor</p>
         <h2>Ghidurile site-ului, chiar în pagină</h2>
-        <p>Îl pornești pe site-urile unde lucrezi. Un click pe „?” deschide înregistrările acelui site, fără să cauți nimic. Bilețelul de lângă REC deschide notițele pe pagină.</p>
+        <p>Îl pornești pe site-urile unde lucrezi. Un click pe „?” deschide înregistrările acelui site, fără să cauți nimic. REC, din fereastra lui, pornește o înregistrare.</p>
         <ul class="checks">
           <li>Îl muți în orice colț sau, cu Ctrl + tragere, oriunde</li>
-          <li>Apare cu numele, culoarea și logo-ul firmei, în Business</li>
+          <li>Fereastra lui are logo-ul firmei, în Business</li>
         </ul>
         <a class="more" href="/sprintstep/docs/butonul-de-ajutor/">Butonul de ajutor</a>
       </div>
       <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/sprintstep/img/ajutor.png" width="1280" height="800" loading="lazy" alt="Fereastra de ajutor Sprint Step deschisă pe un site, cu înregistrările site-ului în dosarul Contabilitate"></div>
-    </div>
-
-    <div class="row" id="stilul-ghidului">
-      <div class="txt">
-        <p class="kicker">Stilul ghidului</p>
-        <h2>Alegi cum îți arată ghidul pașii</h2>
-        <p>Șase stiluri pentru același ghid: Clasic, Lanternă, Balon cu vârf, Bilet galben, Minimal întunecat și Bară jos. În fiecare vezi la fel de mult; diferă doar desenul.</p>
-        <ul class="checks">
-          <li>Îl alegi din setările extensiei, se vede pe loc</li>
-          <li>În Business, firma alege stilul cu care pornesc toți</li>
-          <li>Stilurile colorate iau culoarea firmei</li>
-        </ul>
-        <a class="more" href="/sprintstep/docs/stilul-ghidului/">Stilurile, pe rând</a>
-      </div>
-      <div class="frame"><img src="/sprintstep/img/stiluri.png" width="1280" height="800" loading="lazy" alt="Același pas al ghidului Sprint Step în șase stiluri"></div>
     </div>
   </div>
 </section>
@@ -211,7 +151,6 @@
         <ul class="checks">
           <li>Dosare pe trei niveluri, cu mutare prin tragere</li>
           <li>Căutare în toate dosarele, cu sau fără diacritice</li>
-          <li>Scurtături Ctrl+Shift+1…9 pentru fiecare site</li>
         </ul>
       </div>
       <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/sprintstep/img/fereastra.png" width="1280" height="800" loading="lazy" alt="Fereastra extensiei Sprint Step, cu dosarele site-ului"></div>
@@ -290,8 +229,6 @@
         <h2>Produs</h2>
         <ul>
           <li><a href="/sprintstep/functii/">Funcții</a></li>
-          <li><a href="/sprintstep/functii/#notite">Notițe pe pagină</a></li>
-          <li><a href="/sprintstep/functii/#stilul-ghidului">Stilul ghidului</a></li>
           <li><a href="/sprintstep/noutati/">Noutăți</a></li>
         </ul>
       </div>

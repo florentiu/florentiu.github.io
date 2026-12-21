@@ -53,7 +53,7 @@
     <h2>Începe aici</h2>
     <ul><li><a href="/sprintstep/docs/primii-pasi/">Primii pași</a></li><li><a href="/sprintstep/docs/instalarea/">Instalarea</a></li><li><a href="/sprintstep/docs/prima-inregistrare/">Prima înregistrare</a></li><li><a href="/sprintstep/docs/ghidul/">Urmează un ghid</a></li></ul>
     <h2>Funcții</h2>
-    <ul><li><a href="/sprintstep/docs/rularea-automata/">Rularea automată</a></li><li><a href="/sprintstep/docs/notite/">Notițe pe pagină</a></li><li><a href="/sprintstep/docs/butonul-de-ajutor/">Butonul de ajutor</a></li><li><a href="/sprintstep/docs/stilul-ghidului/">Stilul ghidului</a></li><li><a href="/sprintstep/docs/editorul/">Editorul pașilor</a></li><li><a href="/sprintstep/docs/dosare/">Dosare, căutare, scurtături</a></li><li><a href="/sprintstep/docs/copie-de-rezerva/">Copia de rezervă</a></li></ul>
+    <ul><li><a href="/sprintstep/docs/rularea-automata/">Rularea automată</a></li><li><a href="/sprintstep/docs/butonul-de-ajutor/">Butonul de ajutor</a></li><li><a href="/sprintstep/docs/editorul/">Editorul pașilor</a></li><li><a href="/sprintstep/docs/dosare/">Dosare și căutare</a></li><li><a href="/sprintstep/docs/copie-de-rezerva/">Copia de rezervă</a></li></ul>
     <h2>Business</h2>
     <ul><li><a href="/sprintstep/docs/business/">Modul Business</a></li><li><a href="/sprintstep/docs/distribuirea/">Distribuirea</a></li></ul>
     <h2>Pentru IT</h2>
@@ -94,7 +94,7 @@ Altfel, un browser neconectat primește redirect la login în loc de răspunsul 
 <h2 id="versiunile" tabindex="-1">Versiunile</h2>
 <p>Cât timp numărul versiunii începe cu 0, Composer trece la o versiune nouă de mijloc (de exemplu de la 0.6 la 0.7) doar dacă schimbi constrângerea: <code>composer require florentiu/sprintstep:^0.7</code>. La fiecare actualizare: <code>composer update florentiu/sprintstep</code>, apoi <code>php spark migrate --all</code>.</p>
 <p>Pachetul trebuie să fie la aceeași versiune de mijloc ca extensia din Chrome Web Store (acum 0.6). Un server instalat cu <code>^0.4</code> sau <code>^0.5</code> rămâne la versiunea lui la <code>composer update</code>: treci-l o dată cu <code>composer require florentiu/sprintstep:^0.6</code>, apoi <code>php spark migrate --all</code>.</p>
-<p>Versiunea 0.6 aduce imaginile pașilor (<code>$stepImages</code>, implicit pornite: pagina înainte și după fiecare pas, cu datele de pe ecran, păstrate pe server și arătate de ghid) și asistentul AI (<code>$ai</code>, implicit oprit; cheia furnizorului doar în <code>.env</code>, ca <code>sprintstep.aiKey</code>).</p>
+<p>Versiunea 0.6 aduce imaginile pașilor (<code>$stepImages</code>, implicit pornite: pagina înainte și după fiecare pas, cu datele de pe ecran, păstrate pe server și arătate de ghid).</p>
 <h2 id="configurarea" tabindex="-1">Configurarea</h2>
 <table>
 <thead>
@@ -124,11 +124,6 @@ Altfel, un browser neconectat primește redirect la login în loc de răspunsul 
 <td><code>$perPage</code></td>
 <td><code>50</code></td>
 <td>câte rânduri are o pagină din tabelele consolei</td>
-</tr>
-<tr>
-<td><code>$locale</code></td>
-<td><code>null</code></td>
-<td>limba consolei, <code>'ro'</code> sau <code>'en'</code>; <code>null</code>: limba aplicației (<code>Config\App::$defaultLocale</code>)</td>
 </tr>
 <tr>
 <td><code>$brandNameLength</code></td>
@@ -187,8 +182,6 @@ Altfel, un browser neconectat primește redirect la login în loc de răspunsul 
         <h2>Produs</h2>
         <ul>
           <li><a href="/sprintstep/functii/">Funcții</a></li>
-          <li><a href="/sprintstep/functii/#notite">Notițe pe pagină</a></li>
-          <li><a href="/sprintstep/functii/#stilul-ghidului">Stilul ghidului</a></li>
           <li><a href="/sprintstep/noutati/">Noutăți</a></li>
         </ul>
       </div>

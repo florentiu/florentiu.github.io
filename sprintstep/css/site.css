@@ -228,25 +228,6 @@ a.card:hover { border-color: #b9c3d3; box-shadow: 0 10px 30px rgb(15 17 21 / 0.0
 .badge-fill { background: #fff3cd; color: #7a5d03; }
 .badge-other { background: #e9ecef; color: #41464b; }
 
-.nd .nd-app{background:#f3f4f6;font:14px/1.45 'IBM Plex Sans',system-ui,sans-serif;color:#1f2937}
-.nd .nd-head{display:flex;align-items:baseline;gap:12px;padding:16px 20px 10px}
-.nd .nd-head b{font-size:18px}
-.nd .nd-head span{color:#6b7280;font-size:13px}
-.nd .nd-scroll{height:270px;overflow:auto;margin:0 20px;border:1px solid #e5e7eb;border-radius:10px;background:#fff;overscroll-behavior:contain}
-.nd .nd-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.nd .nd-sheet{position:relative}
-.nd table{width:100%;border-collapse:collapse}
-.nd th,.nd td{text-align:left;height:41px;padding:0 14px;border-bottom:1px solid #f3f4f6;font-size:13px;white-space:nowrap;box-sizing:border-box}
-.nd th{height:38px;position:sticky;top:0;background:#f9fafb;color:#6b7280;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.04em;z-index:2}
-.nd .nd-tag{display:inline-block;padding:1px 9px;border-radius:999px;font-size:11.5px;font-weight:600}
-.nd .ok{background:#dcfce7;color:#166534}
-.nd .wait{background:#fef3c7;color:#92400e}
-.nd .no{background:#fee2e2;color:#991b1b}
-.nd .nd-box{position:absolute;left:4px;right:4px;top:120px;height:41px;border:2.5px dashed #e11d48;border-radius:8px;pointer-events:none;z-index:1;box-sizing:border-box}
-.nd .nd-pin{position:absolute;right:0;top:108px;width:24px;height:24px;border-radius:50%;background:#e11d48;color:#fff;font:600 12px/24px 'IBM Plex Sans',sans-serif;text-align:center;box-shadow:0 2px 6px rgb(0 0 0/20%);z-index:1}
-.nd .nd-note{position:absolute;right:24px;top:172px;max-width:210px;padding:8px 12px 10px;background:#fff8c5;border:1px solid #e8d77a;border-radius:4px;box-shadow:0 4px 10px rgb(0 0 0/13%);color:#3d3300;font-size:13px;line-height:1.35;z-index:1}
-.nd .nd-note b{display:block;color:#8a7a1f;font-size:11px;margin-bottom:3px}
-.nd .nd-hint{margin:10px 20px 16px;color:#6b7280;font-size:12.5px}
 
 /* --- Documentatia: meniul din stanga, textul, cuprinsul din dreapta --- */
 .docs { display: grid; grid-template-columns: 250px minmax(0, 1fr) 200px; gap: 48px; padding: 48px 0 96px; }

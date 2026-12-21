@@ -50,7 +50,7 @@
 
 <section class="hero hero-page">
   <div class="wrap">
-    <p class="eyebrow">Ultima actualizare: 20 decembrie 2026 (versiunea 0.6: imaginile pașilor și asistentul AI)</p>
+    <p class="eyebrow">Ultima actualizare: 21 decembrie 2026 (versiunea 0.6: imaginile pașilor)</p>
     <h1>Politica de confidențialitate Sprint Step</h1>
     <p class="lead">Ce date folosește extensia, unde stau și cine are acces la ele.</p>
     
@@ -69,7 +69,6 @@
   <li>În modul <strong>Business</strong>, înregistrările merg doar la serverul firmei tale, administrat de firmă.</li>
   <li>Parolele și fișierele nu se salvează. Nici datele ca CNP-ul, IBAN-ul sau numărul cardului nu se salvează ca text.</li>
   <li>La fiecare pas înregistrat, extensia păstrează o <strong>imagine a paginii</strong> din jurul locului unde ai apăsat, înainte și după pas, așa cum se vedea pe ecran, cu datele de acolo. Ghidul o arată colegilor care urmează înregistrarea.</li>
-  <li>Asistentul AI există doar în Business, doar dacă firma l-a pornit. Extensia nu vorbește direct cu furnizorul de AI: cererile trec prin serverul firmei.</li>
 </ul>
 </div>
 
@@ -87,7 +86,6 @@
   <li>adresa paginii și descrierea elementului, ca ghidul să-l găsească din nou: textul și eticheta lui, atribute precum id-ul sau numele, locul lui în structura paginii și titlul secțiunii în care se află;</li>
   <li>textul scris într-un câmp, ca exemplu pentru ghid și pentru rularea automată;</li>
   <li>notele și instrucțiunile adăugate de tine;</li>
-  <li>desenele și comentariile pe care le pui pe o pagină (în pasul „Uită-te aici” sau ca notițe pe pagină): formele, textul scris de tine și locul lor, descris ca elementele pașilor;</li>
   <li>imaginile pașilor: pentru fiecare pas, o imagine a paginii dinainte și una de după, decupate în jurul locului unde ai apăsat (cam cât o fereastră mică), cu locul apăsării. Imaginea arată pagina exact cum se vedea pe ecran, deci și datele de acolo (nume, sume, numere). Parolele apar ca puncte, cum le arată browserul. Imaginea se face doar în timpul unei înregistrări, doar din tab-ul în care înregistrezi și doar cât se vede pe ecran.</li>
 </ul>
 
@@ -100,21 +98,16 @@
   <li>din adresele paginilor se scot token-urile, parolele, datele de sesiune, semnăturile și parametrii care conțin astfel de numere.</li>
 </ul>
 <p>Regulile de mai sus privesc textul salvat. Imaginile pașilor nu sunt mascate: ce era pe ecran în jurul locului apăsării se vede și în imagine. Autorul poate șterge imaginea oricărui pas din editor.</p>
-<p>În afara unei înregistrări, extensia nu urmărește ce pagini deschizi și ce faci în ele. Ghidul citește pagina doar ca să găsească elementul pasului la care ai ajuns. Pe site-urile cu notițe pe pagină, extensia verifică la încărcarea unei pagini dacă are notițe, în lista pe care o are deja. Le desenează peste ea doar pe site-urile unde ai ales să le vezi; altfel arată doar un cerc cu numărul lor; în modul Business, desenul notițelor se citește de pe serverul firmei. În fiecare pagină rulează și un script mic, care așteaptă scurtăturile tale (Ctrl+Shift+1…9) și află dacă browserul are tema luminoasă sau întunecată, ca iconița din bară să se vadă bine. Nu citește nimic din pagină.</p>
+<p>În afara unei înregistrări, extensia nu urmărește ce pagini deschizi și ce faci în ele. Ghidul citește pagina doar ca să găsească elementul pasului la care ai ajuns. În modul Business, pe paginile aplicației firmei rulează și un script mic, care cere extensiei să verifice conectarea după login sau logout; nu citește nimic din pagină. În celelalte pagini nu rulează nimic din extensie.</p>
 
 <h3>Setările</h3>
 <p>Extensia păstrează în browser:</p>
 <ul>
   <li>modul ales și adresa serverului;</li>
-  <li>scurtăturile alese pe fiecare site;</li>
   <li>site-urile unde ai pornit butonul de ajutor și locul lui pe ecran;</li>
-  <li>site-urile pe care ai ales să vezi notițele de pe pagină;</li>
-  <li>stilul ghidului ales de tine;</li>
-  <li>limba aleasă în setări (fără ea, extensia folosește limba browserului);</li>
   <li>tema browserului (luminoasă sau întunecată), pentru iconița din bară;</li>
   <li>limitele primite de la server;</li>
-  <li>cât timp înregistrezi, pașii încă nesalvați, ca să-i poți recupera dacă browserul se închide;</li>
-  <li>cât desenezi pe o pagină, desenul încă nesalvat, ca să nu se piardă dacă pagina se reîncarcă. Se șterge când îl salvezi sau renunți la el, altfel după 7 zile.</li>
+  <li>cât timp înregistrezi, pașii încă nesalvați, ca să-i poți recupera dacă browserul se închide.</li>
 </ul>
 
 <h3>În modul Business, în plus</h3>
@@ -125,16 +118,8 @@
   <li>auditul: când pornești o înregistrare, serverul ține minte care a fost, când a început, până la ce pas ai ajuns și cum s-a terminat;</li>
   <li>rapoartele despre ghid, doar dacă firma le-a pornit: când ghidul are o problemă la un pas (nu e sigur, nu găsește elementul, faci pasul pe alt element decât cel arătat) sau când apeși ⚑ în cardul ghidului, serverul primește pasul, ce a ales ghidul și o schiță a paginii. Schița are structura paginii și etichetele (de exemplu „Nr.”, „Client”, „Salvează”), dar nu și valorile din câmpuri. Celelalte texte (nume, sume, conținutul tabelelor) sunt înlocuite de x și 9, iar zonele marcate de aplicație ca private sunt înlocuite în întregime;</li>
   <li>imaginile pașilor: după ce salvezi o înregistrare, imaginile pașilor ei urcă pe serverul firmei, dacă firma nu le-a oprit. Le vede oricine vede înregistrarea, iar ghidul le arată în cardul pasului. Cele șterse din editor se șterg și de pe server;</li>
-  <li>asistentul AI, doar dacă firma l-a pornit:
-    <ul>
-      <li>„Întreabă”: scrii ce vrei să faci, iar serverul firmei trimite furnizorului de AI ales de firmă (de exemplu Google Gemini) întrebarea și textele înregistrărilor pe care le vezi (numele și ce face fiecare pas, fără valorile scrise în câmpuri);</li>
-      <li>ghidul AI, pornit de tine („Ghidează-mă tu”): la fiecare pas, serverul firmei trimite furnizorului întrebarea, pașii făcuți și un rezumat al paginii deschise. Rezumatul are elementele cu care se poate lucra (butoane, câmpuri, liste, cu numele lor), dar nu și valorile din câmpuri; textul din conținut și numerele de cel puțin trei cifre sunt mascate;</li>
-      <li>serverul firmei ține minte fiecare întrebare și fiecare pas cerut (cine, când, ce s-a propus), pentru limitele pe oră;</li>
-    </ul>
-  </li>
-  <li>verificarea vizuală locală, doar dacă o bifezi tu la ghidul AI: o imagine decupată a paginii merge la un model AI care rulează pe calculatorul tău (Ollama, la adresa 127.0.0.1). Imaginea nu pleacă de pe calculator și nu ajunge la serverul firmei;</li>
   <li>versiunea extensiei și momentul ultimei verificări a conectării;</li>
-  <li>aspectul ales de firmă (numele afișat, culoarea și logo-ul), descărcat de pe serverul firmei. Nu conține date despre tine.</li>
+  <li>aspectul ales de firmă (numele afișat și logo-ul), descărcat de pe serverul firmei. Nu conține date despre tine.</li>
 </ul>
 
 <h2>Unde stau datele și cât timp</h2>
@@ -147,7 +132,6 @@
 <ul>
   <li>Dezvoltatorul nu primește date, deci nu le împarte cu nimeni.</li>
   <li>În Business, înregistrările, cu imaginile pașilor, le văd colegii cu care le distribui tu. Auditul și rapoartele despre ghid le văd persoanele cărora firma le dă acces la ele.</li>
-  <li>Dacă firma pornește asistentul AI, serverul firmei trimite datele descrise mai sus furnizorului de AI ales de ea, ca împuternicit al firmei. Firma alege furnizorul și răspunde de acordul cu el.</li>
   <li>Datele nu se vând. Nu se folosesc pentru reclame, nici pentru evaluarea creditului, nici în alt scop decât funcționarea extensiei.</li>
 </ul>
 
@@ -199,8 +183,6 @@
         <h2>Produs</h2>
         <ul>
           <li><a href="/sprintstep/functii/">Funcții</a></li>
-          <li><a href="/sprintstep/functii/#notite">Notițe pe pagină</a></li>
-          <li><a href="/sprintstep/functii/#stilul-ghidului">Stilul ghidului</a></li>
           <li><a href="/sprintstep/noutati/">Noutăți</a></li>
         </ul>
       </div>
