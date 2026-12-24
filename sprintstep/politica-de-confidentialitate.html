@@ -50,7 +50,7 @@
 
 <section class="hero hero-page">
   <div class="wrap">
-    <p class="eyebrow">Ultima actualizare: 21 decembrie 2026 (versiunea 0.6.5: textul scris se salvează așa cum e)</p>
+    <p class="eyebrow">Ultima actualizare: 24 decembrie 2026 (tab-ul arătat live colegilor, în Business)</p>
     <h1>Politica de confidențialitate Sprint Step</h1>
     <p class="lead">Ce date folosește extensia, unde stau și cine are acces la ele.</p>
     
@@ -68,6 +68,7 @@
   <li>În modul <strong>Personal</strong>, totul stă în browserul tău, iar extensia nu face nicio cerere către vreun server.</li>
   <li>În modul <strong>Business</strong>, înregistrările merg doar la serverul firmei tale, administrat de firmă.</li>
   <li>Parolele și fișierele nu se salvează. Restul textului pe care îl scrii cât înregistrezi se salvează așa cum e, inclusiv datele personale sau financiare (nume, CNP, IBAN, numărul cardului), dacă le scrii.</li>
+  <li>În Business îți poți <strong>arăta tab-ul live</strong> colegilor pe care îi alegi. Imaginea merge direct la ei, nu trece prin server și nu se salvează.</li>
   <li>La fiecare pas înregistrat, extensia păstrează o <strong>imagine a paginii</strong> din jurul locului unde ai apăsat, înainte și după pas, așa cum se vedea pe ecran, cu datele de acolo. Ghidul o arată colegilor care urmează înregistrarea.</li>
 </ul>
 </div>
@@ -87,6 +88,18 @@
   <li>textul scris într-un câmp, așa cum e, ca exemplu pentru ghid și pentru rularea automată;</li>
   <li>notele și instrucțiunile adăugate de tine;</li>
   <li>imaginile pașilor: pentru fiecare pas, o imagine a paginii dinainte și una de după, decupate în jurul locului unde ai apăsat (cam cât o fereastră mică), cu locul apăsării. Imaginea arată pagina exact cum se vedea pe ecran, deci și datele de acolo (nume, sume, numere). Parolele apar ca puncte, cum le arată browserul. Imaginea se face doar în timpul unei înregistrări, doar din tab-ul în care înregistrezi și doar cât se vede pe ecran.</li>
+</ul>
+
+<h3>Tab-ul arătat live (doar în Business)</h3>
+<p>Începe doar când îl pornești tu, din fereastra extensiei, și se termină când îl oprești, când închizi tab-ul sau când ieși din cont. Cât ține:</p>
+<ul>
+  <li>colegii aleși de tine văd tab-ul acela, exact cum se vede la tine, cu datele de pe el. Dacă ai dat și un link, îl vede cine cere să intre și e acceptat de tine. Restul ecranului și celelalte tab-uri nu se văd. Sunetul tab-ului se aude la ei doar dacă bifezi „Toți deodată, cu sunet”;</li>
+  <li>dacă tab-ul trece pe alt site, colegii nu-l văd până nu alegi tu să-l arăți și pe acela;</li>
+  <li>în colțul paginii scrie mereu că o arăți și cui, cu butonul care oprește. Cu „Toți deodată” rămâne un semn mic, „Live”, care se deschide când treci cu mouse-ul peste el, iar Chrome arată o bară sus;</li>
+  <li>imaginea, sunetul, locul mouse-urilor și ce apasă sau scrie un coleg merg direct dintr-un browser în altul, criptat. Nu trec prin serverul firmei și nu se salvează nicăieri;</li>
+  <li>dacă le dai voie, colegii pot apăsa și scrie în pagina ta. Ce fac se face cu contul tău, iar un coleg poate copia un text selectat în pagină în clipboard-ul lui. Al lui se citește doar când lipește el ceva în pagină. Cu „Toți deodată”, apăsările lor sunt ca ale tale: pot face în acel tab tot ce poți face și tu;</li>
+  <li>serverul firmei ține minte cine și-a arătat tab-ul, când, cine a intrat și câte acțiuni a făcut fiecare, nu și ce s-a văzut sau s-a scris;</li>
+  <li>ca să-i pună în legătură, serverul primește descrierile celor două conexiuni, care au adresele de rețea ale calculatoarelor. De obicei le șterge la un minut după ce s-a făcut legătura, cel târziu la sfârșitul sesiunii; dacă un browser se închide brusc, când cineva își arată din nou un tab. Adresa calculatorului tău o află și browserul colegului care intră, și invers.</li>
 </ul>
 
 <h3>Ce nu se salvează</h3>
@@ -110,7 +123,7 @@
 <h3>În modul Business, în plus</h3>
 <ul>
   <li>numele și emailul contului tău, primite de la serverul firmei, ca extensia să arate cine e conectat. Te conectezi în pagina aplicației firmei, iar extensia nu îți vede parola. Sesiunea e cookie-ul aplicației, păstrat de browser;</li>
-  <li>numele colegilor, când alegi cu cine distribui o înregistrare;</li>
+  <li>numele colegilor, când alegi cu cine distribui o înregistrare sau cui îi arăți tab-ul;</li>
   <li>persoanele cu care ai distribuit fiecare înregistrare sau dosar;</li>
   <li>auditul: când pornești o înregistrare, serverul ține minte care a fost, când a început, până la ce pas ai ajuns și cum s-a terminat;</li>
   <li>rapoartele despre ghid, doar dacă firma le-a pornit: când ghidul are o problemă la un pas (nu e sigur, nu găsește elementul, faci pasul pe alt element decât cel arătat) sau când apeși ⚑ în cardul ghidului, serverul primește pasul, ce a ales ghidul și o schiță a paginii. Schița are structura paginii și etichetele (de exemplu „Nr.”, „Client”, „Salvează”), dar nu și valorile din câmpuri. Celelalte texte (nume, sume, conținutul tabelelor) sunt înlocuite de x și 9;</li>
@@ -128,7 +141,7 @@
 <h2>Cu cine se împart datele</h2>
 <ul>
   <li>Dezvoltatorul nu primește date, deci nu le împarte cu nimeni.</li>
-  <li>În Business, înregistrările, cu imaginile pașilor, le văd colegii cu care le distribui tu. Auditul și rapoartele despre ghid le văd persoanele cărora firma le dă acces la ele.</li>
+  <li>În Business, înregistrările, cu imaginile pașilor, le văd colegii cu care le distribui tu. Tab-ul arătat live îl văd colegii pe care îi alegi sau îi accepți, cât ține sesiunea. Auditul, cu istoricul taburilor arătate, și rapoartele despre ghid le văd persoanele cărora firma le dă acces la ele.</li>
   <li>Datele nu se vând. Nu se folosesc pentru reclame, nici pentru evaluarea creditului, nici în alt scop decât funcționarea extensiei.</li>
 </ul>
 
@@ -141,10 +154,12 @@
 
 <h2>Permisiunile cerute</h2>
 <ul>
-  <li><strong>Accesul la toate site-urile:</strong> ca să poți înregistra și să fii ghidat pe orice site pe care lucrezi, ca extensia să facă imaginile pașilor (captura tab-ului în care înregistrezi, cât se vede pe ecran) și ca extensia să ajungă la serverul firmei, a cărui adresă se alege după instalare.</li>
+  <li><strong>Accesul la toate site-urile:</strong> ca să poți înregistra și să fii ghidat pe orice site pe care lucrezi, ca extensia să facă imaginile pașilor (captura tab-ului în care înregistrezi, cât se vede pe ecran), ca un coleg să poată lucra în tab-ul pe care i-l arăți și ca extensia să ajungă la serverul firmei, a cărui adresă se alege după instalare.</li>
   <li><strong>Stocarea (storage, unlimitedStorage):</strong> pentru setări și, în Personal, pentru înregistrările din browser. Fără ea, browserul le-ar putea șterge când rămâne fără spațiu.</li>
-  <li><strong>Scripturile (scripting):</strong> partea principală a extensiei se încarcă în pagini doar cât timp înregistrezi sau rulezi un ghid, și pe site-urile unde ai pornit butonul de ajutor. Lucrează doar în tab-ul în care înregistrezi sau rulezi ghidul.</li>
-  <li><strong>Pagina ascunsă (offscreen):</strong> în Business, desenează logo-ul ales de firmă la mărimile iconiței extensiei. Nu citește nimic din pagini.</li>
+  <li><strong>Scripturile (scripting):</strong> partea principală a extensiei se încarcă în pagini doar cât timp înregistrezi sau rulezi un ghid, și pe site-urile unde ai pornit butonul de ajutor. Lucrează doar în tab-ul în care înregistrezi sau rulezi ghidul. În tab-ul arătat live, un script desenează mouse-urile colegilor și face ce apasă și scriu ei.</li>
+  <li><strong>Captura tab-ului (tabCapture):</strong> în Business, pentru tab-ul pe care alegi să-l arăți live colegilor, doar cât ține sesiunea.</li>
+  <li><strong>Depanarea paginii (debugger):</strong> în Business, doar dacă bifezi „Toți deodată, cu sunet” la tab-ul arătat live. Prin ea ajung în acel tab tastele și mouse-ul colegilor, cât ține sesiunea. Extensia nu o folosește ca să citească sau să schimbe pagina.</li>
+  <li><strong>Pagina ascunsă (offscreen):</strong> în Business, desenează logo-ul ales de firmă la mărimile iconiței extensiei și ține captura și legăturile cu colegii cât îți arăți tab-ul live.</li>
   <li><strong>Alarmele (alarms):</strong> în Business, pentru verificarea periodică a conectării și pentru reîncărcarea listei de înregistrări.</li>
 </ul>
 
