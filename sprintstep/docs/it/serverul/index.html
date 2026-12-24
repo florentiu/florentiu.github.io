@@ -112,7 +112,7 @@ Fără prima, cine nu e conectat vede în extensie „Nu pot verifica”, fără
 <li><strong>Verifici.</strong> Deschide <code>https://&lt;serverul&gt;/extension/config</code> într-o fereastră incognito, fără să te conectezi. Trebuie să vezi un text care începe cu <code>{</code>, nu pagina de login.</li>
 </ol>
 <p>CodeIgniter găsește singur rutele, serviciile și comenzile pachetului: nu treci nimic în <code>Autoload.php</code> sau în <code>Routes.php</code>.</p>
-<p><strong>Ce apără rutele <code>extension/*</code>.</strong> Pachetul are filtrul lui. Fără cont răspund doar starea conectării, configurarea (numele firmei și limitele) și logo-ul. Restul cer un utilizator conectat și un antet pe care alt site nu îl poate trimite. O singură excepție: pagina unui link spre un tab arătat live (<code>extension/live/…/open</code>). O deschide browserul, deci cere doar conectarea și arată doar numele celui care își arată tab-ul.</p>
+<p><strong>Ce apără rutele <code>extension/*</code>.</strong> Pachetul are filtrul lui. Fără cont răspund doar starea conectării, configurarea (numele firmei și limitele) și logo-ul. Restul cer un utilizator conectat și un antet pe care alt site nu îl poate trimite.</p>
 <h2 id="conturile" tabindex="-1">Conturile</h2>
 <p>Oamenii intră cu contul lor din aplicație. Extensia folosește sesiunea Shield, deci nu contează cum se conectează: cu parolă, cu un link pe email sau cu contul Microsoft, dacă aplicația ta permite asta.</p>
 <blockquote>

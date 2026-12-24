@@ -85,9 +85,10 @@
     <p class="crumbs"><a href="/sprintstep/docs/">Ajutor</a> <span aria-hidden="true">›</span> Pentru IT</p>
     <h1>Tab-ul live în rețea</h1>
     <p class="lead">Imaginea merge direct dintr-un laptop în altul. Serverul doar le pune în legătură, deci rețeaua trebuie să lase laptopurile să ajungă unul la altul.</p>
-    <p>Un om își arată tab-ul, iar colegii aleși îl văd în timp real. La pornire are două bife care contează și pentru tine:</p>
+    <p>Un om își arată tab-ul, iar colegii aleși îl văd în timp real. La pornire alege ce pot face ei:</p>
 <ul>
-<li><strong>Pot lucra în pagină:</strong> colegii pot apăsa și scrie în tab-ul arătat, cu contul celui care îl arată. E pusă de la început.</li>
+<li><strong>Doar privesc:</strong> colegii văd tab-ul și arată cu mouse-ul.</li>
+<li><strong>Lucrează pe rând:</strong> pot apăsa și scrie în tab-ul arătat, cu contul celui care îl arată. E aleasă de la început.</li>
 <li><strong>Toți deodată, cu sunet:</strong> lucrează în același timp, cu taste și mouse adevărate. Doar ea folosește permisiunea <code>debugger</code>.</li>
 </ul>
 <h2 id="reteaua" tabindex="-1">Rețeaua</h2>
@@ -143,7 +144,7 @@
 </tbody>
 </table>
 <h2 id="permisiunea-debugger" tabindex="-1">Permisiunea debugger</h2>
-<p>Extensia o are de la versiunea 0.7, pentru bifa „Toți deodată, cu sunet”. Prin ea, tastele și mouse-ul colegilor ajung în tab-ul arătat. Se folosește doar acolo și doar cât ține sesiunea. Rămâne în extensie și dacă oprești tab-ul live de pe server.</p>
+<p>Extensia o are de la versiunea 0.7, pentru varianta „Toți deodată, cu sunet”. Prin ea, tastele și mouse-ul colegilor ajung în tab-ul arătat. Se folosește doar acolo și doar cât ține sesiunea. Rămâne în extensie și dacă oprești tab-ul live de pe server.</p>
 <p><strong>Unde extensia e instalată prin politică,</strong> Chrome nu îi pune pe oameni s-o accepte și nu mai arată sus bara „Sprint Step a început să remedieze erorile din acest browser”. Semnul din pagină, care spune că tab-ul e arătat, rămâne.</p>
 <p><strong>Dacă firma blochează <code>debugger</code>,</strong> contează unde, în politica <code>ExtensionSettings</code>. O extensie căreia îi blochezi o permisiune nu mai pornește deloc, deci s-ar opri și ghidurile.</p>
 <table>
@@ -174,7 +175,7 @@
 </table>
 <h2 id="cine-a-facut-ce" tabindex="-1">Cine a făcut ce</h2>
 <p>Un coleg lucrează în pagină cu contul celui care o arată, deci în aplicație apare numele acestuia. Cine a lucrat de fapt vezi în consolă, la <strong>Taburi live</strong>.</p>
-<p>Dacă regulile firmei nu permit asta, oprește funcția sau cere-le oamenilor să scoată bifa <strong>Pot lucra în pagină</strong>. O setare de pe server pentru „doar privit” nu există.</p>
+<p>Dacă regulile firmei nu permit asta, oprește funcția sau cere-le oamenilor să aleagă <strong>Doar privesc</strong>. O setare de pe server pentru „doar privit” nu există.</p>
 <h2 id="o-opresti" tabindex="-1">O oprești</h2>
 <ol>
 <li>Dacă nu ai încă <code>app/Config/SprintStep.php</code>, rulează <code>php spark sprintstep:publish</code>.</li>

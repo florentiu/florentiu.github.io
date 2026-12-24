@@ -108,7 +108,7 @@
 <h3>Tab-ul arătat live (doar în Business)</h3>
 <p>Începe doar când îl pornești tu, din fereastra extensiei, și se termină când îl oprești, când închizi tab-ul sau când ieși din cont. Cât ține:</p>
 <ul>
-  <li>colegii aleși de tine văd tab-ul acela, exact cum se vede la tine, cu datele de pe el. Dacă ai dat și un link, îl vede cine cere să intre și e acceptat de tine. Restul ecranului și celelalte tab-uri nu se văd. Sunetul tab-ului se aude la ei doar dacă bifezi „Toți deodată, cu sunet”;</li>
+  <li>colegii aleși de tine văd tab-ul acela, exact cum se vede la tine, cu datele de pe el. Restul ecranului și celelalte tab-uri nu se văd. Sunetul tab-ului se aude la ei doar dacă alegi „Toți deodată, cu sunet”;</li>
   <li>dacă tab-ul trece pe alt site, colegii nu-l văd până nu alegi tu să-l arăți și pe acela;</li>
   <li>jos, în pagină, scrie mereu că o arăți și cui, cu butonul care oprește. Cu „Toți deodată” rămâne un semn mic, „Live”, care se deschide când treci cu mouse-ul peste el, iar Chrome arată o bară sus;</li>
   <li>imaginea, sunetul, locul mouse-urilor și ce apasă sau scrie un coleg merg direct dintr-un browser în altul, criptat. Nu trec prin serverul firmei și nu se salvează nicăieri;</li>
@@ -123,7 +123,7 @@
   <li>din adresele paginilor se scot parametrii care se numesc ca un secret, de exemplu „token”, „password”, „session_id” sau „signature”. La fel din adresa unui cadru (o pagină afișată în interiorul alteia), când faci un pas în el; până la versiunea 0.7.1, aceasta se salva întreagă. Un cod cu alt nume rămâne.</li>
 </ul>
 <p>Extensia nu recunoaște și nu ascunde datele personale: tot ce scrii, textul elementelor pe care apeși și ce se vedea pe ecran în jurul locului apăsării rămân în înregistrare. Când se poate, înregistrează cu date de test. Autorul poate schimba textul de exemplu și poate șterge imaginea oricărui pas din editor.</p>
-<p>În afara unei înregistrări, extensia nu urmărește ce pagini deschizi și ce faci în ele. Ghidul citește pagina doar ca să găsească elementul pasului la care ai ajuns. În modul Business, pe paginile aplicației firmei rulează și un script mic, care cere extensiei să verifice conectarea după login sau logout și deschide link-urile spre un tab arătat live; nu citește nimic din pagină. În celelalte pagini, ceva din extensie se încarcă doar cât înregistrezi sau urmezi un ghid, pe site-urile unde ai pornit butonul de ajutor și în tab-ul pe care îl arăți live.</p>
+<p>În afara unei înregistrări, extensia nu urmărește ce pagini deschizi și ce faci în ele. Ghidul citește pagina doar ca să găsească elementul pasului la care ai ajuns. În modul Business, pe paginile aplicației firmei rulează și un script mic, care cere extensiei să verifice conectarea după login sau logout; nu citește nimic din pagină. În celelalte pagini, ceva din extensie se încarcă doar cât înregistrezi sau urmezi un ghid, pe site-urile unde ai pornit butonul de ajutor și în tab-ul pe care îl arăți live.</p>
 
 <h3>Setările</h3>
 <p>Extensia păstrează în browser:</p>
@@ -173,7 +173,7 @@
   <li><strong>Stocarea (storage, unlimitedStorage):</strong> pentru setări și, în Personal, pentru înregistrările din browser. Fără ea, browserul le-ar putea șterge când rămâne fără spațiu.</li>
   <li><strong>Scripturile (scripting):</strong> partea principală a extensiei se încarcă în pagini doar cât timp înregistrezi sau rulezi un ghid, și pe site-urile unde ai pornit butonul de ajutor. Lucrează doar în tab-ul în care înregistrezi sau rulezi ghidul și în cele deschise din el. În tab-ul arătat live, un script desenează mouse-urile colegilor și face ce apasă și scriu ei.</li>
   <li><strong>Captura tab-ului (tabCapture):</strong> în Business, pentru tab-ul pe care alegi să-l arăți live colegilor, doar cât ține sesiunea.</li>
-  <li><strong>Depanarea paginii (debugger):</strong> în Business, doar dacă bifezi „Toți deodată, cu sunet” la tab-ul arătat live. Prin ea ajung în acel tab tastele și mouse-ul colegilor, cât ține sesiunea, iar pagina rămâne activă și când lucrezi în alt program. Extensia nu o folosește ca să citească pagina sau să îi schimbe conținutul.</li>
+  <li><strong>Depanarea paginii (debugger):</strong> în Business, doar dacă alegi „Toți deodată, cu sunet” la tab-ul arătat live. Prin ea ajung în acel tab tastele și mouse-ul colegilor, cât ține sesiunea, iar pagina rămâne activă și când lucrezi în alt program. Extensia nu o folosește ca să citească pagina sau să îi schimbe conținutul.</li>
   <li><strong>Pagina ascunsă (offscreen):</strong> în Business, desenează logo-ul ales de firmă la mărimile iconiței extensiei și ține captura și legăturile cu colegii cât îți arăți tab-ul live.</li>
   <li><strong>Alarmele (alarms):</strong> în Business, pentru verificarea periodică a conectării și pentru reîncărcarea listei de înregistrări.</li>
 </ul>
