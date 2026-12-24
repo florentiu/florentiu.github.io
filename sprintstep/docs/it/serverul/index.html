@@ -163,7 +163,7 @@ Fără prima, cine nu e conectat vede în extensie „Nu pot verifica”, fără
 <h2 id="ce-pastreaza-si-cat-timp" tabindex="-1">Ce păstrează și cât timp</h2>
 <p>Totul stă în baza de date a aplicației, în tabelele care încep cu <code>extension_</code>: înregistrările, imaginile pașilor, dosarele, jurnalul. Intră deci în copia ei de siguranță. O imagine are în medie 8 KB, iar un pas are două. Doar logo-ul firmei e un fișier, în <code>writable/sprintstep</code>.</p>
 <ul>
-<li><strong>Rapoartele</strong> mai vechi de <code>$reportDays</code> zile se șterg când vine un raport nou. Dacă nu mai vine niciunul, de exemplu după ce le oprești, cele vechi rămân în <code>extension_reports</code> până le ștergi tu.</li>
+<li><strong>Rapoartele</strong> mai vechi de <code>$reportDays</code> zile se șterg singure, în cel mult o zi, cât timp folosește cineva extensia. Până la versiunea 0.7.1 plecau doar când venea unul nou.</li>
 <li><strong>Jurnalul și istoricul taburilor live</strong> n-au termen.</li>
 <li><strong>O înregistrare ștearsă</strong> din extensie rămâne în consolă. <strong>Șterge definitiv</strong> o scoate de tot, cu imaginile, rapoartele și rulările ei.</li>
 </ul>

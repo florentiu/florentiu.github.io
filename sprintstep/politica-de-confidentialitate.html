@@ -101,7 +101,7 @@
 <h3>Ce nu se salvează</h3>
 <ul>
   <li>parolele, cât câmpul le ascunde cu puncte, și fișierele;</li>
-  <li>din adresele paginilor se scot parametrii care se numesc ca un secret, de exemplu „token”, „password”, „session_id” sau „signature”. Un cod cu alt nume rămâne. Rămân și parametrii din adresa unui cadru (o pagină afișată în interiorul alteia), când faci un pas în el.</li>
+  <li>din adresele paginilor se scot parametrii care se numesc ca un secret, de exemplu „token”, „password”, „session_id” sau „signature”. La fel din adresa unui cadru (o pagină afișată în interiorul alteia), când faci un pas în el; până la versiunea 0.7.1, aceasta se salva întreagă. Un cod cu alt nume rămâne.</li>
 </ul>
 <p>Extensia nu recunoaște și nu ascunde datele personale: tot ce scrii, textul elementelor pe care apeși și ce se vedea pe ecran în jurul locului apăsării rămân în înregistrare. Când se poate, înregistrează cu date de test. Autorul poate schimba textul de exemplu și poate șterge imaginea oricărui pas din editor.</p>
 <p>În afara unei înregistrări, extensia nu urmărește ce pagini deschizi și ce faci în ele. Ghidul citește pagina doar ca să găsească elementul pasului la care ai ajuns. În modul Business, pe paginile aplicației firmei rulează și un script mic, care cere extensiei să verifice conectarea după login sau logout și deschide link-urile spre un tab arătat live; nu citește nimic din pagină. În celelalte pagini, ceva din extensie se încarcă doar cât înregistrezi sau urmezi un ghid, pe site-urile unde ai pornit butonul de ajutor și în tab-ul pe care îl arăți live.</p>
@@ -131,7 +131,7 @@
 <h2>Unde stau datele și cât timp</h2>
 <ul>
   <li><strong>Personal:</strong> datele stau în profilul browserului, pe calculatorul tău, până când le ștergi, dezinstalezi extensia sau ștergi datele browserului. Imaginile pașilor stau tot acolo și se șterg odată cu înregistrarea. Copia de rezervă e un fișier pe care îl salvezi tu, unde alegi. Fișierul conține înregistrările și dosarele, cu textul scris cât ai înregistrat, dar fără imaginile pașilor. Păstrează-l ca pe orice document intern.</li>
-  <li><strong>Business:</strong> datele stau pe serverul firmei, cât timp decide firma. Imaginile pașilor stau cât stă înregistrarea. În browser rămân setările și imaginile pașilor, ținute minte ca ghidul să nu le aducă de fiecare dată: și la tine, și la colegii care au urmat ghidul. O înregistrare pe care o ștergi dispare din extensie, dar rămâne pe server până o șterge definitiv un administrator. Rapoartele despre ghid mai vechi de 30 de zile se șterg când serverul primește un raport nou; termenul îl poate schimba firma.</li>
+  <li><strong>Business:</strong> datele stau pe serverul firmei, cât timp decide firma. Imaginile pașilor stau cât stă înregistrarea. În browser rămân setările și imaginile pașilor, ținute minte ca ghidul să nu le aducă de fiecare dată: și la tine, și la colegii care au urmat ghidul. O înregistrare pe care o ștergi dispare din extensie, dar rămâne pe server până o șterge definitiv un administrator. Rapoartele despre ghid mai vechi de 30 de zile se șterg singure (pe un server cu o versiune mai veche de 0.7.2, când primește un raport nou); termenul îl poate schimba firma.</li>
 </ul>
 
 <h2>Cu cine se împart datele</h2>
