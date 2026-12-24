@@ -1,0 +1,122 @@
+/* Fereastra și caseta ghidului se raportează la lățimea ilustrației,
+   independent de numărul de coloane de pe pagină. */
+.hero-browser {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 678 / 630;
+  color-scheme: light;
+  font-family: Inter, sans-serif;
+  line-height: normal;
+  text-align: left;
+  letter-spacing: normal;
+  user-select: none;
+  pointer-events: none;
+}
+
+.hero-backdrop { position: absolute; top: -.5%; left: -6.2%; width: 112.7%; }
+.hero-backdrop svg { display: block; position: relative; width: 100%; }
+.hero-backdrop::before {
+  content: '';
+  position: absolute;
+  inset: 5% -5% -5% -4%;
+  background: radial-gradient(#94bcf2 .19cqw, transparent .23cqw) 0 0 / 2.8cqw 2.8cqw;
+  mask-image: linear-gradient(145deg, transparent 16%, #0007 33%, #000 85%, transparent 98%);
+}
+
+.hero-window {
+  container-type: inline-size;
+  position: absolute;
+  top: 16.67%;
+  left: 1%;
+  width: 88.2%;
+  overflow: hidden;
+  border-radius: 2.5cqw;
+  background: white;
+  box-shadow: 0 4cqw 9cqw -2.4cqw #0e347e47, 0 .45cqw 2.65cqw #27447e12, 0 0 0 1px #33446011;
+}
+.hero-form { display: block; width: 100%; background: #f4f6f9; }
+.hero-pointer { filter: drop-shadow(0 2px 2px #101e4533); }
+
+.hero-tip {
+  position: absolute;
+  right: 3.4%;
+  bottom: 9%;
+  width: 46.6%;
+  overflow: hidden;
+  border-radius: 2.2cqw;
+  background: white;
+  color: #202633;
+  box-shadow: 0 3.5cqw 6.8cqw -1.9cqw #122b6947, 0 .45cqw 1.9cqw #1734641a, 0 0 0 1px #12214612;
+  font-size: max(12px, 2.07cqw);
+}
+.hero-tip-title {
+  display: flex;
+  align-items: center;
+  gap: .9cqw;
+  padding: 1.47cqw 2.36cqw 1.47cqw 1.77cqw;
+  background: linear-gradient(#fff, #f3f6fb);
+  border-bottom: 1px solid #e5e9f1;
+}
+.hero-tip-title img { width: max(16px, 3.4cqw); height: auto; }
+.hero-tip-title .icon { width: 1.2em; height: 1.2em; margin-left: auto; color: #7a8495; }
+.hero-tip-body { padding: 2.2cqw; }
+.hero-tip-body > span { color: #5a6679; font-size: .86em; font-weight: 500; }
+.hero-tip-body > b { display: block; margin-top: .9cqw; font-weight: 630; line-height: 1.36; letter-spacing: -.019em; }
+
+/* La pasul 2 din ghid.webp, centrul listei este la (304, 220) în captura de 1000 × 640. */
+.hero-tip-picture {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 314 / 158;
+  margin: 1.47cqw 0 1.91cqw;
+  border-radius: 1cqw;
+  border: 1px solid #fb99a4;
+}
+.hero-tip-picture img { position: absolute; width: 181%; max-width: none; left: -4%; top: 50%; transform: translateY(-34.38%); }
+.hero-tip-picture::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 2.2cqw;
+  aspect-ratio: 1;
+  background: #fd596a66;
+  border: max(1px, .3cqw) solid #fe2538;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px white;
+}
+.hero-tip-actions { display: flex; justify-content: flex-end; gap: .9cqw; font-size: .86em; font-weight: 550; white-space: nowrap; }
+.hero-tip-actions span { padding: 1cqw 1.47cqw; border: 1px solid #dbe1ec; border-radius: .9cqw; }
+.hero-tip-actions span:last-child { background: #202529; border-color: #202529; color: white; }
+
+.hero-arrow {
+  position: absolute;
+  right: 41.6%;
+  top: 3.8%;
+  transform: rotate(-6deg);
+  color: var(--blue);
+  font: 650 max(17px, 3.84cqw) Caveat, cursive;
+}
+.hero-arrow svg { position: absolute; left: calc(100% + 1cqw); top: 2.8cqw; width: 13.42cqw; transform: rotate(21deg); transform-origin: left; }
+
+@container (max-width: 480px) {
+  .hero-window { left: .6%; width: 90%; }
+  .hero-tip { right: 0; width: 49%; bottom: 7%; border-radius: 2.5cqw; }
+  .hero-tip-body > b { line-height: 1.28; }
+  .hero-tip-picture { aspect-ratio: 314 / 112; }
+  .hero-arrow { top: 2.4%; right: 40%; }
+}
+
+@media (max-width: 420px) {
+  .hero-browser { aspect-ratio: 346 / 337; }
+  .hero-window { top: 18%; }
+  .hero-arrow { top: 3.6%; }
+}
+@container (max-width: 315px) {
+  .hero-tip { width: 54%; bottom: 4%; }
+  .hero-tip-picture { aspect-ratio: 3.5; }
+  .hero-tip-actions { font-size: 10px; }
+}

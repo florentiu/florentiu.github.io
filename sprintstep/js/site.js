@@ -2,11 +2,40 @@
 
 const top = document.querySelector('.top');
 const toggle = document.querySelector('.menu-toggle');
-toggle.addEventListener('click', () => {
-  const open = toggle.getAttribute('aria-expanded') !== 'true';
+const help = top.querySelector('.help-menu');
+function setMenu(open) {
+  if (!open) help.open = false;
   toggle.setAttribute('aria-expanded', String(open));
   top.classList.toggle('open', open);
+}
+toggle.addEventListener('click', () => setMenu(!top.classList.contains('open')));
+document.addEventListener('click', (event) => {
+  if (!top.contains(event.target) || event.target.closest('a')) setMenu(false);
+  else if (!help.contains(event.target)) help.open = false;
 });
+top.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape') return;
+  if (help.open) {
+    help.open = false;
+    help.querySelector('summary').focus();
+  } else if (top.classList.contains('open')) {
+    setMenu(false);
+    toggle.focus();
+  }
+});
+document.addEventListener('focusin', (event) => {
+  if (!top.contains(event.target)) setMenu(false);
+  else if (!help.contains(event.target)) help.open = false;
+});
+matchMedia('(max-width: 900px)').addEventListener('change', () => setMenu(false));
+
+// Adresele vechi care trimit direct la un răspuns din prima pagină.
+function showAnswer() {
+  const answer = document.querySelector('.faq details:target');
+  if (answer) answer.open = true;
+}
+window.addEventListener('hashchange', showAnswer);
+showAnswer();
 
 // Meniul ajutorului e deschis pe ecranele late; pe telefon, pliat deasupra textului.
 const docsNav = document.querySelector('.docs-nav');

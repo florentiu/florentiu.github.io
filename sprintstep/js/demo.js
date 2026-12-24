@@ -21,10 +21,11 @@ const END = {
   skipped: { screen: 'form', text: 'Gata! Ai parcurs toți pașii.', note: 'Ai trecut peste ultimul pas, deci cererea nu s-a trimis.' },
 };
 
-/** `focus`: elementul pasului, dupa ce omul a facut ceva in exemplu (cu tastatura, focusul ar ramane pe ceva ascuns). */
+/** Mută focusul când controlul folosit dispare sau devine inactiv. */
 function show(step, focus = false) {
   at = Math.min(Math.max(step, 0), STEPS.length);
   const done = at === STEPS.length;
+  demo.dataset.current = done ? 'end' : String(at + 1);
   if (!done) sent = false;
   const { screen, text, note } = STEPS[at] ?? (sent ? END.sent : END.skipped);
   if (at === 0) kind.value = '';
@@ -39,7 +40,17 @@ function show(step, focus = false) {
   $('[data-back]').hidden = done;
   $('[data-back]').disabled = at === 0;
   $('[data-next]').textContent = done ? 'Ia-o de la capăt' : 'Următorul ›';
-  if (focus && !done) $(`[data-step="${at + 1}"]`).firstElementChild.focus({ preventScroll: true });
+  if (focus) {
+    const target = done ? $('[data-next]') : $(`[data-step="${at + 1}"]`).firstElementChild;
+    target.focus({ preventScroll: true });
+  }
+  // Pe telefon caseta e sub formular. Păstrăm la vedere și pasul, și indicația lui.
+  if (focus || at > 0) {
+    const card = $('[data-card]');
+    const spot = $('.spot.now');
+    const fits = !spot || card.getBoundingClientRect().bottom - spot.getBoundingClientRect().top < innerHeight - 120;
+    (fits ? card : spot).scrollIntoView({ block: 'nearest' });
+  }
 }
 
 $('[data-step="1"] button').addEventListener('click', () => show(1, true));
@@ -47,8 +58,11 @@ kind.addEventListener('change', () => kind.value && at === 1 && show(2));
 $('form').addEventListener('submit', (e) => {
   e.preventDefault();
   sent = true;
-  show(STEPS.length);
+  show(STEPS.length, true);
 });
-$('[data-back]').addEventListener('click', () => show(at - 1));
-$('[data-next]').addEventListener('click', () => show(at === STEPS.length ? 0 : at + 1));
+$('[data-back]').addEventListener('click', () => show(at - 1, at === 1));
+$('[data-next]').addEventListener('click', () => {
+  const restart = at === STEPS.length;
+  show(restart ? 0 : at + 1, restart);
+});
 show(0);
