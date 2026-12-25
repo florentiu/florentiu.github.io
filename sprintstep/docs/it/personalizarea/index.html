@@ -24,8 +24,9 @@
 <link rel="preload" href="/sprintstep/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="preload" href="/sprintstep/fonts/dm-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/sprintstep/css/site.css">
+<link rel="stylesheet" href="/sprintstep/css/docs.css">
 </head>
-<body>
+<body class="interior">
 <a class="skip" href="#continut">Sari la conținut</a>
 
 <header class="top">
@@ -42,7 +43,7 @@
         <li><a href="/sprintstep/functii/">Funcții</a></li>
         <li><a href="/sprintstep/business/">Pentru firme</a></li>
         <li>
-          <details class="help-menu">
+          <details class="help-menu current">
             <summary>Ajutor <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronDown"></use></svg></summary>
             <ul>
               <li><a href="/sprintstep/docs/">Centrul de ajutor</a></li>
@@ -65,26 +66,65 @@
 
 <main id="continut">
 
-<div class="wrap docs">
+<div class="wrap docs docs-article">
   <details class="docs-nav" open="">
-    <summary>Toate paginile de ajutor</summary>
+    <summary><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#List"></use></svg> Toate paginile de ajutor <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronDown"></use></svg></summary>
     <nav aria-label="Ajutor">
-      <h2>Începe</h2>
-      <ul><li><a href="/sprintstep/docs/primii-pasi/">Primii pași</a></li><li><a href="/sprintstep/docs/instalarea/">Instalarea</a></li><li><a href="/sprintstep/docs/prima-inregistrare/">Înregistrează o procedură</a></li><li><a href="/sprintstep/docs/ghidul/">Urmează un ghid</a></li></ul>
-      <h2>Zi de zi</h2>
-      <ul><li><a href="/sprintstep/docs/butonul-de-ajutor/">Butonul de ajutor</a></li><li><a href="/sprintstep/docs/rularea-automata/">Rularea automată</a></li><li><a href="/sprintstep/docs/editorul/">Corectează o înregistrare</a></li><li><a href="/sprintstep/docs/dosare/">Dosare și căutare</a></li><li><a href="/sprintstep/docs/copie-de-rezerva/">Copia de rezervă</a></li><li><a href="/sprintstep/docs/business-central/">Business Central</a></li></ul>
-      <h2>Cu colegii (Sprint Step Business)</h2>
-      <ul><li><a href="/sprintstep/docs/business/">Conectează-te la firmă</a></li><li><a href="/sprintstep/docs/distribuirea/">Distribuie colegilor</a></li><li><a href="/sprintstep/docs/tab-live/">Arată-ți tab-ul live</a></li></ul>
-      <h2>Când ceva nu merge</h2>
-      <ul><li><a href="/sprintstep/docs/probleme/">Probleme și soluții</a></li><li><a href="/sprintstep/docs/intrebari/">Întrebări frecvente</a></li></ul>
-      <h2>Pentru IT</h2>
-      <ul><li><a href="/sprintstep/docs/it/">Pe scurt</a></li><li><a href="/sprintstep/docs/it/serverul/">Serverul</a></li><li><a href="/sprintstep/docs/it/personalizarea/" aria-current="page">Numele și logo-ul firmei</a></li><li><a href="/sprintstep/docs/it/laptopuri/">Laptopurile</a></li><li><a href="/sprintstep/docs/it/consola/">Consola</a></li><li><a href="/sprintstep/docs/it/tab-live/">Tab-ul live în rețea</a></li><li><a href="/sprintstep/docs/it/probleme/">Probleme frecvente</a></li></ul>
+      <a class="docs-search-link" href="/sprintstep/docs/#cauta"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Search"></use></svg> Caută în ghiduri</a>
+      <details>
+        <summary><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Rocket"></use></svg> Începe <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronDown"></use></svg></summary>
+        <ul>
+          <li><a href="/sprintstep/docs/primii-pasi/">Primii pași</a></li>
+          <li><a href="/sprintstep/docs/instalarea/">Instalarea</a></li>
+          <li><a href="/sprintstep/docs/prima-inregistrare/">Înregistrează o procedură</a></li>
+          <li><a href="/sprintstep/docs/ghidul/">Urmează un ghid</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Layers"></use></svg> Zi de zi <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronDown"></use></svg></summary>
+        <ul>
+          <li><a href="/sprintstep/docs/butonul-de-ajutor/">Butonul de ajutor</a></li>
+          <li><a href="/sprintstep/docs/rularea-automata/">Rularea automată</a></li>
+          <li><a href="/sprintstep/docs/editorul/">Corectează o înregistrare</a></li>
+          <li><a href="/sprintstep/docs/dosare/">Dosare și căutare</a></li>
+          <li><a href="/sprintstep/docs/copie-de-rezerva/">Copia de rezervă</a></li>
+          <li><a href="/sprintstep/docs/business-central/">Business Central</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#UsersRound"></use></svg> Cu colegii (Sprint Step Business) <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronDown"></use></svg></summary>
+        <ul>
+          <li><a href="/sprintstep/docs/business/">Conectează-te la firmă</a></li>
+          <li><a href="/sprintstep/docs/distribuirea/">Distribuie colegilor</a></li>
+          <li><a href="/sprintstep/docs/tab-live/">Arată-ți tab-ul live</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#LifeBuoy"></use></svg> Când ceva nu merge <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronDown"></use></svg></summary>
+        <ul>
+          <li><a href="/sprintstep/docs/probleme/">Probleme și soluții</a></li>
+          <li><a href="/sprintstep/docs/intrebari/">Întrebări frecvente</a></li>
+        </ul>
+      </details>
+      <details open="">
+        <summary><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Server"></use></svg> Pentru IT <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronDown"></use></svg></summary>
+        <ul>
+          <li><a href="/sprintstep/docs/it/">Pe scurt</a></li>
+          <li><a href="/sprintstep/docs/it/serverul/">Serverul</a></li>
+          <li><a href="/sprintstep/docs/it/personalizarea/" aria-current="page">Numele și logo-ul firmei</a></li>
+          <li><a href="/sprintstep/docs/it/laptopuri/">Laptopurile</a></li>
+          <li><a href="/sprintstep/docs/it/consola/">Consola</a></li>
+          <li><a href="/sprintstep/docs/it/tab-live/">Tab-ul live în rețea</a></li>
+          <li><a href="/sprintstep/docs/it/probleme/">Probleme frecvente</a></li>
+        </ul>
+      </details>
     </nav>
   </details>
   <article class="docs-main prose">
-    <p class="crumbs"><a href="/sprintstep/docs/">Ajutor</a> <span aria-hidden="true">›</span> Pentru IT</p>
-    <h1>Numele și logo-ul firmei</h1>
-    <p class="lead">Le alegi o dată, în consolă. În cel mult cinci minute apar pe toate laptopurile.</p>
+    <p class="crumbs">
+      <a href="/sprintstep/docs/"><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#BookOpen"></use></svg> Ajutor</a> <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronRight"></use></svg> <a href="/sprintstep/docs/#pentru-it">Pentru IT</a>
+    </p>
+    <h1>Numele și logo-ul firmei</h1><p class="lead">Le alegi o dată, în consolă. În cel mult cinci minute apar pe toate laptopurile.</p>
     <h2 id="le-alegi" tabindex="-1">Le alegi</h2>
 <p>În <a href="/sprintstep/docs/it/consola/">consolă</a>, deschide <strong>Personalizare</strong>.</p>
 <figure class="shot" style="--width: 1200px"><a class="zoom" href="/sprintstep/img/personalizare.webp"><picture><img src="/sprintstep/img/personalizare.webp" width="1200" height="760" alt="Pagina Personalizare: numele afișat, logo-ul și previzualizarea ferestrei extensiei" loading="lazy" decoding="async"></picture></a></figure>
@@ -144,12 +184,17 @@
 <p>Pagina scrie motivul. Un SVG e refuzat dacă are scripturi sau dacă încarcă imagini ori fonturi de la alte adrese. Cel mai simplu: salvează-l ca PNG.</p>
 
     <nav class="pager" aria-label="Pagina de dinainte și cea de după">
-      <a class="prev" href="/sprintstep/docs/it/serverul/"><small>Înapoi</small>Serverul</a>
-      <a class="next" href="/sprintstep/docs/it/laptopuri/"><small>Mai departe</small>Laptopurile</a>
+      <a class="prev" href="/sprintstep/docs/it/serverul/"><small><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowLeft"></use></svg> Înapoi</small>Serverul</a>
+      <a class="next" href="/sprintstep/docs/it/laptopuri/"><small>Mai departe <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></small>Laptopurile</a>
     </nav>
-    <p class="unclear">Ceva nu e clar pe pagina asta? <a href="mailto:florentiu01@gmail.com?subject=Sprint%20Step%3A%20Numele%20%C8%99i%20logo-ul%20firmei">Scrie-ne</a> și o corectăm.</p>
+    <aside class="docs-contact">
+      <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Mail"></use></svg> <p>Ceva nu e clar pe pagina asta? <a href="mailto:florentiu01@gmail.com?subject=Sprint%20Step%3A%20Numele%20%C8%99i%20logo-ul%20firmei">Scrie-ne</a> și o corectăm.</p>
+    </aside>
   </article>
-  <aside class="docs-toc" aria-label="Pe această pagină" hidden=""><h2>Pe această pagină</h2><ul></ul></aside>
+  <aside class="docs-toc" aria-label="Pe această pagină" hidden="">
+    <h2><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#List"></use></svg> Pe această pagină</h2>
+    <ul></ul>
+  </aside>
 </div>
 
 </main>
@@ -165,5 +210,6 @@
 </footer>
 
 <script src="/sprintstep/js/site.js" type="module"></script>
+<script src="/sprintstep/js/docs.js" type="module"></script>
 </body>
 </html>

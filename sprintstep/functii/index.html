@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ce poate face · Sprint Step</title>
-<meta name="description" content="Înregistrarea pașilor, ghidul pe pagină, rularea automată, butonul de ajutor, editorul, dosarele, distribuirea și tab-ul arătat live - fiecare cu imagini din extensie.">
+<title>Funcții · Sprint Step</title>
+<meta name="description" content="Vezi cum înregistrezi și editezi un ghid în Sprint Step, cum funcționează rularea automată și cum împarți ghidurile sau un tab live cu echipa.">
 <meta name="author" content="Florentiu Mihai">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://florentiu.github.io/sprintstep/functii/">
@@ -14,8 +14,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ro_RO">
 <meta property="og:site_name" content="Sprint Step">
-<meta property="og:title" content="Ce poate face · Sprint Step">
-<meta property="og:description" content="Înregistrarea pașilor, ghidul pe pagină, rularea automată, butonul de ajutor, editorul, dosarele, distribuirea și tab-ul arătat live - fiecare cu imagini din extensie.">
+<meta property="og:title" content="Funcții · Sprint Step">
+<meta property="og:description" content="Vezi cum înregistrezi și editezi un ghid în Sprint Step, cum funcționează rularea automată și cum împarți ghidurile sau un tab live cu echipa.">
 <meta property="og:url" content="https://florentiu.github.io/sprintstep/functii/">
 <meta property="og:image" content="https://florentiu.github.io/sprintstep/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -24,8 +24,9 @@
 <link rel="preload" href="/sprintstep/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="preload" href="/sprintstep/fonts/dm-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/sprintstep/css/site.css">
+<link rel="stylesheet" href="/sprintstep/css/features.css">
 </head>
-<body>
+<body class="interior">
 <a class="skip" href="#continut">Sari la conținut</a>
 
 <header class="top">
@@ -65,156 +66,213 @@
 
 <main id="continut">
 
-<header class="opening wrap">
-  <h1>Ce poate face Sprint Step</h1>
-  <div class="opening-text">
-    <p class="lead">Ține minte cum se face o procedură într-o aplicație web și te duce apoi prin ea, pe pagină. Mai jos e fiecare parte, cu imaginea ei și cu limitele ei.</p>
-    <p class="actions"><a class="btn" href="https://chromewebstore.google.com/detail/jibheafgobgfkoppnepcggncepadnoom">Adaugă în Chrome</a><a class="btn btn-second" href="/sprintstep/docs/primii-pasi/">Primii pași</a></p>
+
+
+
+
+
+<header class="fx-hero">
+  <div class="wrap">
+    <div>
+      <p class="fx-label"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Puzzle"></use></svg> Funcțiile extensiei Sprint Step</p>
+      <h1>De la primul click<br>la <span>un ghid complet.<svg viewBox="0 0 350 22" preserveAspectRatio="none" fill="#48c5fa" aria-hidden="true">
+  <path d="M1 17C64 -1 213 -6 330 9C338 10 342 14 330 14C195 6 91 8 6 21C1 22 -2 20 1 17Z"></path>
+  <path d="M75 15C160 6 240 6 348 16C351 16 350 19 345 19C209 10 156 12 75 17Z"></path>
+</svg>
+</span></h1>
+      <p class="fx-intro">Înregistrezi o procedură în browser, de exemplu o cerere de concediu. Sprint Step o transformă într-un ghid pe care îl poți urma, edita și, în Business, trimite colegilor.</p>
+      <div class="actions">
+        <a class="btn fx-install" href="https://chromewebstore.google.com/detail/jibheafgobgfkoppnepcggncepadnoom"><img src="/sprintstep/img/chrome.png" width="24" height="24" alt="" aria-hidden="true"> Adaugă în Chrome</a>
+  <a class="btn fx-mobile" href="/sprintstep/docs/instalarea/"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Monitor"></use></svg> Instalarea pe calculator</a>
+        <a class="fx-link" href="/sprintstep/docs/primii-pasi/">Primii pași <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
+      </div>
+    </div>
+    <div class="fx-overview" aria-hidden="true">
+      <div class="fx-window">
+        <div><i></i><i></i><i></i><span><img src="/sprintstep/favicon.svg" width="16" height="16" alt="" aria-hidden="true"> Sprint Step</span></div>
+        <img src="/sprintstep/img/editor.webp" width="900" height="640" alt="" aria-hidden="true" fetchpriority="high">
+      </div>
+      <div class="fx-detail"><img src="/sprintstep/img/automat-card.webp" width="364" height="370" alt="" aria-hidden="true"></div>
+      <svg class="fx-cursor" viewBox="0 0 52 52" aria-hidden="true">
+        <path d="M5 8Q4 4 8 5L43 19Q47 21 43 23L30 26L44 40Q46 42 44 44L41 47Q39 49 37 47L23 33L20 45Q18 49 16 44Z" fill="currentColor" stroke="white" stroke-width="2.6" stroke-linejoin="round"></path>
+      </svg>
+    </div>
   </div>
 </header>
-<section class="wrap part" id="inregistrare">
-  <h2>Înregistrează pașii cât lucrezi</h2>
-  <div class="body">
-    <p>Apeși <strong>Înregistrează pași</strong> și faci procedura ca de obicei. Se notează ce apeși, ce scrii, ce alegi din liste și din calendare, bifele, tastele ca Enter, tragerea cu mouse-ul și click dreapta.</p>
-    <figure class="shot" style="--width: 760px"><a class="zoom" href="/sprintstep/img/inregistrare.webp"><picture><img src="/sprintstep/img/inregistrare.webp" width="760" height="560" alt="Înregistrarea în curs, cu eticheta REC în colțul paginii" loading="lazy" decoding="async"></picture></a></figure>
-    <p>Fiecare pas primește singur o instrucțiune, de exemplu „Alege «Concediu de odihnă» din «Tip concediu»”, și imaginea locului unde ai apăsat, înainte și după.</p>
-    <ul class="ticks">
-      <li>Lucrezi în aplicația adevărată: dacă trimiți o cerere cât înregistrezi, cererea pleacă.</li>
-      <li>Înregistrarea continuă pe paginile și în tab-urile pe care le deschide aplicația.</li>
-      <li>Parolele ascunse cu puncte și fișierele nu se salvează. Restul textului pe care îl scrii, da: când poți, înregistrează cu date de test.</li>
-      <li>Dacă browserul se închide pe neașteptate, pașii nu se pierd: îi găsești când îl deschizi din nou.</li>
-    </ul>
-    <p><a class="more" href="/sprintstep/docs/prima-inregistrare/">Cum înregistrezi o procedură</a></p>
-  </div>
-</section>
 
-<section class="wrap part" id="ghid">
-  <h2>Te duce de la un pas la altul</h2>
-  <div class="body">
-    <p>Chenarul roșu și săgeata arată unde ai de apăsat. Caseta din colțul paginii spune ce ai de făcut și arată cum a făcut autorul pasul. Când îl termini, ghidul trece singur la următorul, și pe paginile care se deschid după aceea.</p>
-    <figure class="shot" style="--width: 1000px"><a class="zoom" href="/sprintstep/img/ghid.webp"><picture><source media="(max-width: 640px)" srcset="/sprintstep/img/ghid-ingust.webp" width="760" height="560"><img src="/sprintstep/img/ghid.webp" width="1000" height="640" alt="Ghidul la pasul 2 din 6: câmpul „Tip concediu” încadrat cu roșu și caseta cu instrucțiunea și imaginea pasului" loading="lazy" decoding="async"></picture></a></figure>
-    <ul class="ticks">
-      <li>„Următorul&nbsp;›” trece peste un pas fără să-l facă, „‹&nbsp;Înapoi” te întoarce la cel dinainte, iar ✕ oprește ghidul.</li>
-      <li>Dacă butonul e într-un meniu închis, caseta spune ce să deschizi.</li>
-      <li>Dacă acoperă ceva, muți caseta cu mouse-ul.</li>
-    </ul>
-    <p><a class="more" href="/sprintstep/docs/ghidul/">Cum urmezi un ghid</a></p>
+<nav class="fx-nav" aria-label="Funcții pe această pagină">
+  <div class="wrap">
+    <a href="#inregistrare"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#MousePointerClick"></use></svg> Înregistrare</a>
+    <a href="#ghid"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Route"></use></svg> Ghid pe pagină</a>
+    <a href="#rulare-automata"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Repeat2"></use></svg> Rulare automată</a>
+    <a href="#editor"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#PencilLine"></use></svg> Editor</a>
+    <a href="#organizare"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#FolderOpen"></use></svg> Dosare</a>
+    <a href="#distribuire"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#UsersRound"></use></svg> Business</a>
   </div>
-</section>
+</nav>
 
-<section class="wrap part" id="nesigur">
-  <h2>Nu ghicește</h2>
-  <div class="body">
-    <p>Aplicațiile se schimbă. Când ghidul nu mai e sigur care e locul bun, de exemplu pentru că au apărut două câmpuri la fel, te anunță. Pune un chenar punctat pe cel mai probabil, scrie cu roșu de ce ezită și te lasă pe tine să alegi.</p>
-    <figure class="shot" style="--width: 1000px"><a class="zoom" href="/sprintstep/img/nesigur.webp"><picture><source media="(max-width: 640px)" srcset="/sprintstep/img/nesigur-card.webp" width="364" height="387"><img src="/sprintstep/img/nesigur.webp" width="1000" height="640" alt="Ghidul nesigur: chenar punctat pe prima din două liste cu același nume și mesajul „Sunt 2 elemente la fel pe pagină. L-am marcat pe cel mai probabil; fă pasul pe cel corect.”" loading="lazy" decoding="async"></picture></a></figure>
-    <p>Autorul poate alege apoi alt element pentru pasul acela, din editor, fără să înregistreze din nou.</p>
+<div class="wrap fx-list">
+  <section class="fx-row" id="inregistrare">
+    <div class="fx-copy">
+      <p class="fx-label"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#MousePointerClick"></use></svg> Înregistrare</p>
+      <h2>Înregistrezi pașii în timp ce lucrezi</h2>
+      <p>Apeși <strong>Înregistrează pași</strong> și faci cererea ca de obicei. Pentru fiecare pas, extensia scrie o instrucțiune și face două capturi, înainte și după acțiune.</p>
+      <p>De exemplu, când alegi tipul de concediu, în ghid apare „Alege «Concediu de odihnă» din «Tip concediu»”.</p>
+      <aside class="fx-note"><svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Info"></use></svg> <p><strong>Lucrezi în aplicația reală.</strong> Dacă trimiți cererea, ea pleacă. Textul introdus rămâne în ghid, așa că folosește date de test când poți.</p></aside>
+      <details>
+        <summary>Ce reține extensia? <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronDown"></use></svg></summary>
+        <ul>
+          <li>Clickuri, inclusiv click dreapta, ce scrii, ce alegi din liste și calendare, bife, taste ca Enter și trageri cu mouse-ul.</li>
+          <li>Parolele mascate și fișierele nu se salvează.</li>
+          <li>Înregistrarea continuă în paginile și tab-urile deschise de aplicație. Dacă browserul se închide pe neașteptate, regăsești pașii când îl redeschizi.</li>
+        </ul>
+      </details>
+      <a class="fx-link" href="/sprintstep/docs/prima-inregistrare/">Cum înregistrezi o procedură <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
+    </div>
+    <div class="fx-frame">
+    <figure class="shot" style="--width: 760px"><a class="zoom" href="/sprintstep/img/inregistrare.webp"><picture><img src="/sprintstep/img/inregistrare.webp" width="760" height="560" alt="Cerere de concediu completată în portal, cu indicatorul REC și numărul de pași în colț" loading="lazy" decoding="async"></picture></a></figure>
+    <span aria-hidden="true"><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ZoomIn"></use></svg></span>
   </div>
-</section>
+  </section>
 
-<section class="wrap part" id="rulare-automata">
-  <h2>Apasă butoanele în locul tău</h2>
-  <div class="body">
-    <p>La procedurile lungi, alegi ghidul din listă și apeși ▶▶ în loc de ▶. Extensia apasă singură butoanele și pune bifele. La câmpuri se oprește, ca să completezi tu, apoi continuă.</p>
-    <figure class="shot" style="--width: 1000px"><a class="zoom" href="/sprintstep/img/automat.webp"><picture><source media="(max-width: 640px)" srcset="/sprintstep/img/automat-card.webp" width="364" height="370"><img src="/sprintstep/img/automat.webp" width="1000" height="640" alt="Rularea automată oprită la un câmp: caseta scrie „Pasul acesta îl faci tu; după el continui automat.”" loading="lazy" decoding="async"></picture></a></figure>
-    <ul class="ticks">
-      <li>Apasă și ultimul buton, de exemplu „Trimite”. Dacă vrei să verifici tot înainte să trimiți, pornești cu ▶.</li>
-      <li>Unde valoarea e mereu aceeași, autorul alege „Automat” la pasul acela, iar extensia o completează singură.</li>
-      <li>Dacă autorul a căutat o valoare și a ales-o din listă, de exemplu un client, extensia o alege pe aceeași. La fel, un câmp după care a apăsat Enter. Când valoarea se schimbă de la o dată la alta, autorul pune pasul pe „Manual”.</li>
-      <li>Dacă nu e sigură de un element, se oprește și te lasă pe tine.</li>
-      <li>Parolele și fișierele le completezi mereu tu.</li>
-    </ul>
-    <p><a class="more" href="/sprintstep/docs/rularea-automata/">Cum merge rularea automată</a></p>
-  </div>
-</section>
-
-<section class="wrap part" id="buton-ajutor">
-  <h2>Pune ghidurile chiar pe site</h2>
-  <div class="body">
-    <p>Pornești butonul de ajutor pe site-urile unde lucrezi. Un click pe „?” deschide, chiar în pagină, ghidurile acelui site. Apeși ▶ lângă cel de care ai nevoie și începe.</p>
-    <figure class="shot" style="--width: 760px"><a class="zoom" href="/sprintstep/img/ajutor.webp"><picture><img src="/sprintstep/img/ajutor.webp" width="760" height="520" alt="Fereastra de ajutor deschisă din butonul „?” din colțul paginii, cu ghidurile din dosarul Resurse umane" loading="lazy" decoding="async"></picture></a></figure>
-    <p><a class="more" href="/sprintstep/docs/butonul-de-ajutor/">Cum îl pornești și cum îl muți</a></p>
-  </div>
-</section>
-
-<section class="wrap part" id="editor">
-  <h2>Se corectează fără reluare</h2>
-  <div class="body">
-    <p>În editor vezi toți pașii, cu imaginile lor. Schimbi instrucțiunea unui pas, adaugi o explicație pentru colegi, ștergi, muți sau înregistrezi doar pașii care lipsesc.</p>
-    <figure class="shot" style="--width: 900px"><a class="zoom" href="/sprintstep/img/editor.webp"><picture><img src="/sprintstep/img/editor.webp" width="900" height="640" alt="Editorul: cei șase pași ai cererii de concediu, fiecare cu imaginea și instrucțiunea lui" loading="lazy" decoding="async"></picture></a></figure>
-    <ul class="ticks">
-      <li>Dacă ai înregistrat cu un client adevărat, îi scoți numele: schimbi textul de exemplu și ștergi imaginea pasului.</li>
-      <li>„Verifică acum” deschide aplicația și te pune să faci pașii, ca un coleg. La final vezi la care ghidul n-a fost sigur.</li>
-      <li>Nota de revizuire o vezi doar tu; nota obișnuită apare în ghid, la toți.</li>
-    </ul>
-    <p><a class="more" href="/sprintstep/docs/editorul/">Cum corectezi o înregistrare</a></p>
-  </div>
-</section>
-
-<section class="wrap part" id="organizare">
-  <h2>Ține totul în ordine</h2>
-  <div class="body beside">
-    <div>
-      <p>Fereastra extensiei arată ghidurile site-ului pe care ești, în dosare. Dublu-click deschide un dosar. Lupa caută în toate, și fără diacritice.</p>
-      <ul class="ticks" style="margin-top: 20px">
-        <li>Dosare pe trei niveluri, pe care le muți cu mouse-ul</li>
-        <li>„Toate site-urile” le arată pe toate, oriunde ai fi</li>
+  <section class="fx-row fx-reverse" id="ghid">
+    <div class="fx-copy">
+      <p class="fx-label"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Route"></use></svg> Ghid pe pagină</p>
+      <h2>Vezi unde să apeși la fiecare pas</h2>
+      <p>Chenarul roșu și săgeata îți arată câmpul. Caseta din colț îți spune ce ai de făcut și îți arată cum a făcut autorul pasul.</p>
+      <p>Când termini, ghidul trece singur la pasul următor, chiar dacă se deschide altă pagină.</p>
+      <ul>
+        <li>Cu „Următorul&nbsp;›” sari peste un pas, cu „‹&nbsp;Înapoi” revii la cel dinainte, iar cu ✕ oprești ghidul.</li>
+        <li>Dacă butonul e într-un meniu închis, ghidul îți spune ce să deschizi.</li>
+        <li>Poți muta caseta cu mouse-ul dacă îți acoperă un câmp.</li>
       </ul>
-      <p style="margin-top: 20px"><a class="more" href="/sprintstep/docs/dosare/">Dosare și căutare</a></p>
+      <a class="fx-link" href="/sprintstep/docs/ghidul/">Cum urmezi un ghid <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
     </div>
-    <figure class="shot" style="--width: 400px"><a class="zoom" href="/sprintstep/img/fereastra.webp"><picture><img src="/sprintstep/img/fereastra.webp" width="400" height="458" alt="Fereastra extensiei: butonul „Înregistrează pași”, dosarele Contabilitate, Logistică, Resurse umane și Vânzări, iar jos butonul de ajutor" loading="lazy" decoding="async"></picture></a></figure>
+    <div class="fx-frame">
+    <figure class="shot" style="--width: 1000px"><a class="zoom" href="/sprintstep/img/ghid.webp"><picture><source media="(max-width: 640px)" srcset="/sprintstep/img/ghid-ingust.webp" width="760" height="560"><img src="/sprintstep/img/ghid.webp" width="1000" height="640" alt="Pasul 2 din 6, cu câmpul „Tip concediu” încadrat cu roșu și caseta cu instrucțiunea și imaginea pasului" loading="lazy" decoding="async"></picture></a></figure>
+    <span aria-hidden="true"><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ZoomIn"></use></svg></span>
   </div>
-</section>
+  </section>
 
-<section class="wrap part" id="distribuire">
-  <div class="aside">
-    <h2>Ajunge la colegi</h2>
-    <p><span class="tag">Business</span></p>
+  <div class="fx-pair">
+    <section class="fx-panel" id="nesigur">
+      <p class="fx-label"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ScanSearch"></use></svg> Verificarea pasului</p>
+      <h2>Două câmpuri la fel?</h2>
+      <p>Ghidul marchează cu un chenar punctat câmpul cel mai probabil și îți explică de ce ezită. Tu alegi unde apeși. Autorul poate apoi să schimbe câmpul din editor, fără să refacă înregistrarea.</p>
+      <a class="fx-link" href="/sprintstep/docs/ghidul/#cand-ghidul-nu-e-sigur">Cum recunoști un pas nesigur <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
+      <div class="fx-frame">
+    <figure class="shot" style="--width: 1000px"><a class="zoom" href="/sprintstep/img/nesigur.webp"><picture><source media="(max-width: 640px)" srcset="/sprintstep/img/nesigur-card.webp" width="364" height="387"><img src="/sprintstep/img/nesigur.webp" width="1000" height="640" alt="Chenar punctat pe prima dintre două liste la fel și mesajul care îți cere să alegi câmpul corect" loading="lazy" decoding="async"></picture></a></figure>
+    <span aria-hidden="true"><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ZoomIn"></use></svg></span>
   </div>
-  <div class="body beside">
-    <div>
-      <p>Alegi cine vede un ghid sau un dosar întreg: anumiți colegi sau toată firma. La ei apare în listă, cu numele tău, gata de pornit.</p>
-      <ul class="ticks" style="margin-top: 20px">
-        <li>Colegii îl pornesc, dar doar tu îl poți schimba.</li>
-        <li>Ce adaugi mai târziu într-un dosar distribuit ajunge și la ei.</li>
-        <li>Au nevoie și ei de extensie. De obicei o pune IT-ul pe toate laptopurile.</li>
+    </section>
+    <section class="fx-panel" id="buton-ajutor">
+      <p class="fx-label"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#CircleHelp"></use></svg> Buton de ajutor</p>
+      <h2>Deschizi ghidul direct pe site</h2>
+      <p>Activezi butonul de ajutor pe site-urile unde lucrezi. Apeși pe „?” în colțul paginii și vezi ghidurile pentru acel site. Cu ▶ pornești ghidul de care ai nevoie.</p>
+      <a class="fx-link" href="/sprintstep/docs/butonul-de-ajutor/">Cum activezi și muți butonul <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
+      <div class="fx-frame">
+    <figure class="shot" style="--width: 760px"><a class="zoom" href="/sprintstep/img/ajutor.webp"><picture><img src="/sprintstep/img/ajutor.webp" width="760" height="520" alt="Fereastra de ajutor deschisă din butonul „?” al paginii, cu ghidurile din dosarul Resurse umane" loading="lazy" decoding="async"></picture></a></figure>
+    <span aria-hidden="true"><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ZoomIn"></use></svg></span>
+  </div>
+    </section>
+  </div>
+
+  <section class="fx-row" id="rulare-automata">
+    <div class="fx-copy">
+      <p class="fx-label"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Repeat2"></use></svg> Rulare automată</p>
+      <h2>Lași extensia să apese butoanele</h2>
+      <p>Alegi ghidul din listă și apeși <strong>▶▶</strong>. Sprint Step apasă butoanele și pune bifele. Se oprește la câmpurile pe care le completezi tu, apoi continuă.</p>
+      <p>Parolele și fișierele le introduci mereu tu. Dacă extensia nu e sigură că a găsit elementul potrivit, se oprește și te lasă pe tine să alegi.</p>
+      <aside class="fx-note"><svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#CircleAlert"></use></svg> <p><strong>Extensia apasă și „Trimite”.</strong> Dacă vrei să verifici cererea înainte de trimitere, pornește ghidul cu ▶.</p></aside>
+      <details>
+        <summary>Ce valori poate completa singură? <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronDown"></use></svg></summary>
+        <p>Autorul poate alege „Automat” dacă valoarea e mereu aceeași. Pentru o valoare căutată și aleasă din listă sau un câmp confirmat cu Enter, extensia folosește deja valoarea înregistrată.</p>
+        <p>Dacă valoarea se schimbă, de exemplu numele unui client, autorul alege „Manual” la pasul respectiv.</p>
+      </details>
+      <a class="fx-link" href="/sprintstep/docs/rularea-automata/">Cum funcționează rularea automată <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
+    </div>
+    <div class="fx-frame">
+    <figure class="shot" style="--width: 1000px"><a class="zoom" href="/sprintstep/img/automat.webp"><picture><source media="(max-width: 640px)" srcset="/sprintstep/img/automat-card.webp" width="364" height="370"><img src="/sprintstep/img/automat.webp" width="1000" height="640" alt="Rularea automată așteaptă să alegi tipul de concediu. După alegere continuă automat." loading="lazy" decoding="async"></picture></a></figure>
+    <span aria-hidden="true"><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ZoomIn"></use></svg></span>
+  </div>
+  </section>
+
+  <section class="fx-row fx-reverse" id="editor">
+    <div class="fx-copy">
+      <p class="fx-label"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#PencilLine"></use></svg> Editor de pași</p>
+      <h2>Corectezi doar ce s-a schimbat</h2>
+      <p>În editor vezi fiecare pas cu imaginea și instrucțiunea lui. Poți rescrie textul, schimba ordinea, șterge un pas sau înregistra doar ce lipsește.</p>
+      <ul>
+        <li>Ai folosit un nume real? Schimbă textul de exemplu și șterge imaginea în care apare.</li>
+        <li>Adaugă o notă pentru toți cei care urmează ghidul sau o notă de revizuire pe care o vezi doar tu.</li>
+        <li>Cu „Verifică acum” parcurgi ghidul în aplicație, ca un coleg. La final vezi unde a ezitat ghidul.</li>
       </ul>
-      <p style="margin-top: 20px"><a class="more" href="/sprintstep/docs/distribuirea/">Cum distribui</a></p>
+      <a class="fx-link" href="/sprintstep/docs/editorul/">Cum corectezi o înregistrare <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
     </div>
-    <figure class="shot" style="--width: 400px"><a class="zoom" href="/sprintstep/img/distribuire.webp"><picture><img src="/sprintstep/img/distribuire.webp" width="400" height="569" alt="„Cine vede «Resurse umane»?”: Doar eu, Toată firma sau Anumiți colegi, cu Andrei Popa ales" loading="lazy" decoding="async"></picture></a></figure>
+    <div class="fx-frame">
+    <figure class="shot" style="--width: 900px"><a class="zoom" href="/sprintstep/img/editor.webp"><picture><img src="/sprintstep/img/editor.webp" width="900" height="640" alt="Cei șase pași ai cererii de concediu, cu imaginile, instrucțiunile și comenzile de editare" loading="lazy" decoding="async"></picture></a></figure>
+    <span aria-hidden="true"><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ZoomIn"></use></svg></span>
   </div>
-</section>
+  </section>
 
-<section class="wrap part" id="tab-live">
-  <div class="aside">
-    <h2>Îi arăți unui coleg pagina ta, live</h2>
-    <p><span class="tag">Business, din versiunea 0.7</span></p>
+  <div class="fx-pair fx-folders">
+    <section class="fx-panel" id="organizare">
+      <p class="fx-label"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#FolderOpen"></use></svg> Dosare și căutare</p>
+      <h2>Găsești ghidul potrivit</h2>
+      <p>Extensia îți arată ghidurile site-ului deschis. Deschizi un dosar cu dublu-click, îl muți cu mouse-ul și poți organiza dosarele pe trei niveluri.</p>
+      <p>Cu „Toate site-urile” vezi toate ghidurile. Lupa caută în toate dosarele, chiar și fără diacritice.</p>
+      <a class="fx-link" href="/sprintstep/docs/dosare/">Cum organizezi ghidurile <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
+      <div class="fx-frame">
+    <figure class="shot" style="--width: 400px"><a class="zoom" href="/sprintstep/img/fereastra.webp"><picture><img src="/sprintstep/img/fereastra.webp" width="400" height="458" alt="Fereastra extensiei cu patru dosare de ghiduri în modul Business" loading="lazy" decoding="async"></picture></a></figure>
+    <span aria-hidden="true"><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ZoomIn"></use></svg></span>
   </div>
-  <div class="body">
-    <p>Când e mai simplu să arăți decât să explici, apeși <strong>Arată tab-ul</strong> și alegi un coleg. El vede în timp real tab-ul tău, adică fila din browser în care lucrezi. Îi vezi mouse-ul, cu numele lui, și poate apăsa și scrie în locul tău. Dacă vrei doar să se uite, alegi „Doar privesc”.</p>
-    <div class="pair">
-      <figure class="shot" style="--width: 760px"><a class="zoom" href="/sprintstep/img/live-gazda.webp"><picture><img src="/sprintstep/img/live-gazda.webp" width="760" height="540" alt="Pagina celui care arată tab-ul: mouse-ul cu numele „Andrei Popa” lângă un câmp și, jos, „Arăți acest tab · Andrei Popa”, cu butonul Oprește" loading="lazy" decoding="async"></picture></a><figcaption>La tine: vezi mouse-ul colegului și cine privește. „Oprește” încheie pe loc.</figcaption></figure>
-      <figure class="shot" style="--width: 760px"><a class="zoom" href="/sprintstep/img/live-coleg.webp"><picture><img src="/sprintstep/img/live-coleg.webp" width="760" height="576" alt="Fereastra colegului: „Tab-ul arătat de Maria Ionescu”, cu aceeași pagină" loading="lazy" decoding="async"></picture></a><figcaption>La coleg: aceeași pagină, în fereastra lui.</figcaption></figure>
+    </section>
+    <section class="fx-panel" id="distribuire">
+      <p class="fx-label"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#UsersRound"></use></svg> Business · Distribuire</p>
+      <h2>Alegi cine vede ghidul</h2>
+      <p>Distribui un ghid sau un dosar întreg câtorva colegi sau întregii firme. Colegii văd autorul și pot porni ghidul. Doar tu îl poți modifica.</p>
+      <p>Ei văd și ce adaugi ulterior în dosar. Au nevoie de extensia conectată la firmă, instalată de obicei de echipa IT.</p>
+      <a class="fx-link" href="/sprintstep/docs/distribuirea/">Cum distribui un ghid <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
+      <div class="fx-frame">
+    <figure class="shot" style="--width: 400px"><a class="zoom" href="/sprintstep/img/distribuire.webp"><picture><img src="/sprintstep/img/distribuire.webp" width="400" height="569" alt="Fereastra de distribuire a dosarului Resurse umane cu opțiunea „Anumiți colegi” și Andrei Popa selectat" loading="lazy" decoding="async"></picture></a></figure>
+    <span aria-hidden="true"><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ZoomIn"></use></svg></span>
+  </div>
+    </section>
+  </div>
+
+  <section class="fx-live" id="tab-live">
+    <div class="fx-copy">
+      <p class="fx-label"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#MonitorPlay"></use></svg> Business · Din versiunea 0.7</p>
+      <h2>Îi arăți unui coleg pagina ta, în direct</h2>
+      <p>Apeși <strong>Arată tab-ul</strong> și alegi un coleg. Vede fila din browser în care lucrezi și îi vezi cursorul cu numele lui. Poate apăsa și scrie în locul tău. Dacă vrei doar să se uite, alegi „Doar privesc”.</p>
     </div>
-    <ul class="ticks">
-      <li>Vede doar tab-ul acela, nu restul ecranului. Dacă deschizi în el alt site, nu vede pagina nouă până nu-i dai tu voie.</li>
-      <li>Ce face colegul în pagină se face cu contul tău, deci în aplicație apare numele tău.</li>
-      <li>Imaginea merge direct la el, criptat. Nu trece prin server și nu se salvează.</li>
-      <li>Calculatoarele trebuie să fie în aceeași rețea sau legate prin VPN.</li>
+    <div class="fx-pair">
+      <figure class="shot" style="--width: 760px"><a class="zoom" href="/sprintstep/img/live-gazda.webp"><picture><img src="/sprintstep/img/live-gazda.webp" width="760" height="540" alt="Cererea de concediu cu mouse-ul lui Andrei Popa lângă primul câmp de dată și butonul Oprește" loading="lazy" decoding="async"></picture></a><figcaption>La tine vezi cine privește. Cu „Oprește” închei sesiunea pe loc.</figcaption></figure>
+      <figure class="shot" style="--width: 760px"><a class="zoom" href="/sprintstep/img/live-coleg.webp"><picture><img src="/sprintstep/img/live-coleg.webp" width="760" height="576" alt="Fereastra colegului cu tab-ul arătat de Maria Ionescu" loading="lazy" decoding="async"></picture></a><figcaption>Colegul vede aceeași pagină în fereastra lui.</figcaption></figure>
+    </div>
+    <ul>
+      <li>Colegul vede doar acest tab. Dacă deschizi alt site în el, trebuie să îi dai din nou voie să vadă pagina.</li>
+      <li>Acțiunile colegului se fac cu contul tău. În aplicație apare numele tău.</li>
+      <li>Imaginea ajunge direct la coleg, criptată. Nu trece prin server și nu se salvează.</li>
+      <li>Calculatoarele trebuie să fie în aceeași rețea sau conectate prin VPN.</li>
     </ul>
-    <p><a class="more" href="/sprintstep/docs/tab-live/">Cum îți arăți tab-ul</a></p>
-  </div>
-</section>
+    <a class="fx-link" href="/sprintstep/docs/tab-live/">Cum îți arăți tab-ul <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
+  </section>
+</div>
 
-<section class="stage">
-  <div class="wrap finish">
-    <h2>Încearcă pe aplicația ta</h2>
+<section class="stage fx-end">
+  <div class="wrap">
     <div>
-      <p class="lead">Alege o procedură scurtă, pe care o faci des. O înregistrezi o dată, apoi o pornești și vezi cum te ghidează.</p>
-      <p class="actions"><a class="btn" href="https://chromewebstore.google.com/detail/jibheafgobgfkoppnepcggncepadnoom">Adaugă în Chrome</a><a class="btn btn-second" href="/sprintstep/business/">Pentru firme</a></p>
+      <h2>Încearcă pe aplicația ta</h2>
+      <p>Alege o procedură scurtă, înregistreaz-o și pornește ghidul.</p>
+    </div>
+    <div class="actions">
+      <a class="btn fx-install" href="https://chromewebstore.google.com/detail/jibheafgobgfkoppnepcggncepadnoom"><img src="/sprintstep/img/chrome.png" width="24" height="24" alt="" aria-hidden="true"> Adaugă în Chrome</a>
+  <a class="btn fx-mobile" href="/sprintstep/docs/instalarea/"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Monitor"></use></svg> Instalarea pe calculator</a>
+      <a class="btn btn-second" href="/sprintstep/business/">Pentru firme <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ArrowRight"></use></svg></a>
     </div>
   </div>
 </section>
-
 
 </main>
 <footer class="foot">

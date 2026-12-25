@@ -1,5 +1,7 @@
 @font-face { font-family: 'DM Sans'; font-weight: 100 1000; font-display: swap; src: url('../fonts/dm-sans-latin-wght-normal.woff2') format('woff2'); }
 @font-face { font-family: 'DM Sans'; font-weight: 100 1000; font-display: swap; src: url('../fonts/dm-sans-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
+@font-face { font-family: 'Manrope'; font-weight: 200 800; font-display: swap; src: url('../fonts/manrope-latin-wght-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Manrope'; font-weight: 200 800; font-display: swap; src: url('../fonts/manrope-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
 
 /* Roșul indică locul unde apeși, la fel ca în extensie. */
 :root {
@@ -43,6 +45,8 @@ strong { color: var(--ink); font-weight: 650; }
 /* --- Antetul comun --- */
 .top { position: sticky; top: 0; z-index: 10; background: var(--paper); }
 .top-row, .menu, .menu-items, .brand, .store, .help-menu summary { display: flex; align-items: center; }
+.interior .top { box-shadow: 0 1px 0 #e2e8f3b3; }
+.interior .foot { border-top: 1px solid var(--line); }
 .top-row { min-height: 88px; justify-content: space-between; }
 .brand { display: inline-flex; gap: 10px; color: var(--ink); text-decoration: none; }
 .brand:hover { color: var(--ink); }
@@ -52,7 +56,7 @@ strong { color: var(--ink); font-weight: 650; }
 .menu ul { list-style: none; padding: 0; }
 .menu .menu-items { gap: clamp(20px, 3vw, 38px); margin-inline: auto; padding-left: 35px; }
 .menu a, .help-menu summary { padding-block: 10px; color: var(--ink); text-decoration: none; }
-.menu a:hover, .menu a[aria-current], .help-menu summary:hover, .help-menu[open] summary { color: var(--blue); }
+.menu a:hover, .menu a[aria-current], .help-menu summary:hover, .help-menu.current summary, .help-menu[open] summary { color: var(--blue); }
 .menu .store { gap: 9px; padding: 10px 16px; border: 1px solid #d6deed; border-radius: 11px; font-size: 14px; font-weight: 650; box-shadow: 0 2px 3px #111f3d04; }
 .store .icon { margin-left: 3px; }
 .store:hover { border-color: var(--blue); }
@@ -66,49 +70,12 @@ strong { color: var(--ink); font-weight: 650; }
 .help-menu a { display: block; padding-inline: 13px; border-radius: 8px; }
 .help-menu a:hover, .help-menu a:focus-visible { background: var(--soft); }
 
-/* --- Inceputul paginii: titlul, si alaturi raspunsul scurt --- */
-.opening { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px clamp(32px, 6vw, 88px); align-items: end; padding-block: clamp(44px, 6vw, 80px) clamp(36px, 4.5vw, 56px); }
-.opening h1 { font-size: clamp(36px, 5vw, 60px); font-weight: 770; line-height: 1.04; letter-spacing: -0.03em; }
-.lead { color: var(--text); font-size: clamp(18px, 1.7vw, 20px); line-height: 1.55; text-wrap: pretty; }
-.opening .lead + p:not(.actions) { margin-top: 14px; }
-.opening .actions { margin-top: 24px; }
-
-/* --- O parte a paginii: intrebarea in stanga, raspunsul in dreapta --- */
-.part { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 28px clamp(32px, 5vw, 72px); padding-block: var(--gap); border-top: 1px solid var(--line); }
-.part > h2, .part > .aside { align-self: start; position: sticky; top: 110px; }
-.part h2 { font-size: clamp(26px, 2.6vw, 32px); }
-.part > .aside p { margin-top: 12px; color: var(--muted); }
-.part .body:not(.rows, .two, .beside, .tasks, .faq) > * + * { margin-top: 20px; }
-.part .body > p { max-width: 42rem; }
-.part h3 { font-size: 22px; }
-.part .body > h3 { margin-top: 44px; }
-.part .body > h3:first-child { margin-top: 0; }
-.more { font-weight: 600; }
-
-/* Randurile: ce poate face, in cateva cuvinte. */
-.rows { padding: 0; list-style: none; border-top: 1px solid var(--line); }
-.rows > li { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 4px 32px; padding: 22px 0; border-bottom: 1px solid var(--line); }
-.rows h3 { font-size: 19px; line-height: 1.3; }
-.rows h3 a { color: var(--ink); text-decoration-color: #b9c1cb; }
-.rows h3 a:hover { color: var(--blue); }
-
-.tag { display: inline-block; padding: 1px 9px; border: 1px solid #b9c1cb; border-radius: 999px; color: var(--muted); font-size: 14px; font-weight: 500; letter-spacing: 0; line-height: 1.6; white-space: nowrap; vertical-align: 2px; }
-
-/* Bifele: ce merge si ce nu. */
-.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(28px, 4vw, 56px); }
-.two h3 { margin-bottom: 10px; font-size: 20px; }
-.ticks { padding: 0; list-style: none; }
-.ticks li { position: relative; padding: 9px 0 9px 30px; border-top: 1px solid var(--line); }
-.ticks li::before { content: ''; position: absolute; left: 3px; top: 16px; width: 13px; height: 7px; border-left: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(-45deg); }
-.ticks.no li::before { top: 20px; left: 3px; width: 13px; height: 0; border-left: 0; border-color: var(--muted); transform: none; }
-
 /* --- Imaginile din extensie --- */
 .shot { max-width: var(--width); margin: 0; }
 .shot a { display: block; overflow: hidden; border: 1px solid #ccd3db; border-radius: var(--radius); background: var(--soft); cursor: zoom-in; }
 .shot img { display: block; width: 100%; }
 .shot figcaption { margin-top: 10px; color: var(--muted); font-size: 15.5px; line-height: 1.5; }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
-.beside { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: 28px 40px; align-items: start; }
 .pswp { --pswp-bg: #12151a; }
 
 /* --- Tabele --- */
@@ -118,9 +85,6 @@ th, td { padding: 13px 20px 13px 0; border-bottom: 1px solid var(--line); text-a
 thead th { border-bottom: 2px solid var(--ink); color: var(--ink); font-weight: 600; }
 tbody th { color: var(--ink); font-weight: 600; }
 th:last-child, td:last-child { padding-right: 0; }
-
-/* O observatie de care depinde ceva. */
-.note, .prose blockquote { margin: 0; padding: 16px 20px; border-radius: var(--radius); background: var(--soft); }
 
 /* Intrebarile, inchise pana le deschizi. */
 .faq details { border-bottom: 1px solid var(--line); }
@@ -140,81 +104,6 @@ th:last-child, td:last-child { padding-right: 0; }
 .stage .btn:hover { background: #e6ecf8; }
 .stage .btn-second { border-color: rgb(255 255 255 / 0.55); background: none; color: #fff; }
 .stage .btn-second:hover { border-color: #fff; background: none; }
-.finish { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px clamp(32px, 6vw, 88px); align-items: center; padding-block: clamp(56px, 7vw, 88px); }
-.finish h2 { font-size: clamp(30px, 3.6vw, 44px); letter-spacing: -0.025em; }
-.finish .actions { margin-top: 22px; }
-
-/* --- Ajutorul: meniul, textul, cuprinsul --- */
-.docs { display: grid; grid-template-columns: 232px minmax(0, 1fr) 190px; gap: clamp(28px, 4vw, 52px); align-items: start; width: min(1240px, 100% - 48px); padding-block: 44px var(--gap); }
-.docs-nav { font-size: 16px; }
-.docs-nav summary { display: none; }
-.docs-nav h2 { margin: 24px 0 6px; font-size: 15px; letter-spacing: 0; }
-.docs-nav h2:first-child { margin-top: 0; }
-.docs-nav ul { padding: 0; list-style: none; }
-.docs-nav a { display: block; padding: 5px 0 5px 12px; border-left: 2px solid var(--line); color: var(--text); text-decoration: none; line-height: 1.4; }
-.docs-nav a:hover { border-left-color: var(--blue); color: var(--blue); }
-.docs-nav a[aria-current] { border-left-color: var(--ink); color: var(--ink); font-weight: 600; }
-.docs-main > h1 { font-size: clamp(32px, 4vw, 44px); line-height: 1.08; letter-spacing: -0.025em; }
-.docs-main > .lead { margin: 14px 0 8px; }
-.crumbs { margin-bottom: 12px; color: var(--muted); font-size: 15.5px; }
-.crumbs a { color: var(--muted); }
-.docs-toc { position: sticky; top: 110px; font-size: 15px; }
-.docs-toc h2 { margin-bottom: 8px; font-size: 15px; letter-spacing: 0; }
-.docs-toc ul { padding: 0; list-style: none; }
-.docs-toc a { display: block; padding: 4px 0; color: var(--muted); text-decoration: none; line-height: 1.4; }
-.docs-toc a:hover { color: var(--blue); }
-.pager { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 64px; }
-.pager a { padding: 14px 18px; border: 1px solid var(--line); border-radius: var(--radius); font-weight: 600; text-decoration: none; }
-.pager a:hover { border-color: var(--blue); }
-.pager small { display: block; color: var(--muted); font-size: 14.5px; font-weight: 400; }
-.pager .next { grid-column: 2; text-align: right; }
-.unclear { margin-top: 28px; color: var(--muted); font-size: 15.5px; }
-
-/* Text lung: ajutorul, politica de confidentialitate. */
-.prose { max-width: 44rem; }
-.prose > * + *, .prose .summary > * + * { margin-top: 16px; }
-.prose h2 { margin-top: 52px; font-size: 27px; }
-.prose h3 { margin-top: 32px; font-size: 20px; }
-.prose ul, .prose ol { padding-left: 24px; }
-.prose li + li { margin-top: 8px; }
-.prose li > ul, .prose li > ol, .prose li > pre, .prose li > .shot { margin-top: 10px; }
-.prose .shot, .prose > blockquote { margin-block: 24px; }
-.prose code { padding: 1px 5px; border-radius: 4px; background: #eceff3; color: var(--ink); font-size: 0.9em; overflow-wrap: anywhere; }
-.prose pre { overflow-x: auto; padding: 16px 18px; border-radius: var(--radius); background: #171b21; color: #e8ecf1; font-size: 14.5px; line-height: 1.55; }
-.prose pre code { padding: 0; background: none; color: inherit; overflow-wrap: normal; }
-/* O valoare pe un singur rand (JSON, o cheie) se vede toata; se copiaza tot pe un rand. */
-.prose pre:has(> .language-json, > .language-text), .prose pre > :is(.language-json, .language-text) { white-space: pre-wrap; overflow-wrap: anywhere; }
-.prose td:first-child code { overflow-wrap: normal; white-space: nowrap; }
-.code { position: relative; }
-.prose .code pre { padding-right: 116px; }
-.prose li > .code { margin-top: 10px; }
-.code button { position: absolute; top: 8px; right: 8px; min-height: 32px; padding: 3px 12px; border: 1px solid #4a525d; border-radius: 6px; background: #2a3038; color: #fff; font: inherit; font-size: 14px; cursor: pointer; }
-.code button:hover { background: #3a424d; }
-.code button:focus-visible { outline-color: #fff; }
-.prose blockquote > * + * { margin-top: 8px; }
-.prose table { display: block; overflow-x: auto; }
-.prose .shot + table, .prose p + table { margin-top: 20px; }
-.legal { padding-block: 8px var(--gap); }
-.legal .summary { padding: 22px 26px 24px; border-radius: var(--radius); background: var(--soft); }
-.legal .summary h2 { margin-top: 0; font-size: 23px; }
-
-/* Pagina de inceput a ajutorului: „Vreau…” */
-.tasks { display: grid; gap: 44px; }
-.tasks h3 { margin-bottom: 6px; font-size: 20px; }
-.tasks ul { padding: 0; list-style: none; border-top: 1px solid var(--line); }
-.tasks li a { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 14rem); gap: 2px 24px; padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none; }
-.tasks li a b { color: var(--blue); font-weight: 600; }
-.tasks li a:hover b { text-decoration: underline; }
-
-/* Noutati */
-.releases { padding-bottom: var(--gap); }
-.release { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 8px clamp(32px, 5vw, 72px); padding-block: 40px; border-top: 1px solid var(--line); }
-.release .when { color: var(--muted); }
-.release .when b { display: block; color: var(--ink); font-size: 22px; font-weight: 600; line-height: 1.3; }
-.release h2 { margin-bottom: 14px; font-size: 24px; }
-.release ul { max-width: 42rem; padding-left: 20px; }
-.release li + li { margin-top: 8px; }
-.release .it { max-width: 42rem; margin-top: 16px; color: var(--muted); font-size: 16px; }
 
 /* --- Subsolul --- */
 .foot { padding-block: 42px; }
@@ -222,6 +111,7 @@ th:last-child, td:last-child { padding-right: 0; }
 .foot .wrap { justify-content: space-between; }
 .foot nav { flex-wrap: wrap; font-size: 15px; font-weight: 550; }
 .foot nav a { color: var(--text); text-decoration: none; }
+.foot nav a[aria-current] { color: var(--blue); }
 .foot nav a:hover { color: var(--blue); text-decoration: underline; }
 
 @media (max-width: 900px) {
@@ -244,25 +134,8 @@ th:last-child, td:last-child { padding-right: 0; }
   .foot nav { gap: 13px 21px; font-size: 14px; }
 }
 
-/* --- Ecrane mai mici --- */
-@media (max-width: 1080px) {
-  .docs { grid-template-columns: 220px minmax(0, 1fr); }
-  .docs-toc { display: none; }
-}
-@media (max-width: 860px) {
-  .opening, .finish, .part, .release { grid-template-columns: minmax(0, 1fr); }
-  .part > h2, .part > .aside { position: static; }
-  .beside { grid-template-columns: minmax(0, 1fr); }
-  /* Meniul ajutorului, pliat deasupra textului. */
-  .docs { grid-template-columns: minmax(0, 1fr); padding-top: 24px; }
-  .docs-nav { border: 1px solid var(--line); border-radius: var(--radius); }
-  .docs-nav summary { display: list-item; padding: 12px 18px; color: var(--ink); font-weight: 600; cursor: pointer; }
-  .docs-nav nav { padding: 4px 18px 18px; }
-  .docs-nav a { padding-block: 8px; }
-}
 @media (max-width: 640px) {
   .wrap { width: calc(100% - 44px); }
-  .rows > li, .two, .pair, .tasks li a { grid-template-columns: minmax(0, 1fr); }
   .actions .btn { flex: 1 1 auto; }
   /* Tabelele cu mai multe coloane se citesc pe randuri. */
   .stack thead { display: none; }
