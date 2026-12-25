@@ -105,7 +105,7 @@
     <image href="/sprintstep/apple-touch-icon.png" x="100" y="119" width="46" height="46"></image>
     <text x="151" y="151" fill="#121d37" font-size="21" font-weight="750">Sprint Step</text>
     <rect x="109" y="180" width="97" height="35" rx="17.5" fill="#e0ecff"></rect>
-    <text x="157.5" y="204" text-anchor="middle" fill="#1558ec" font-size="19" font-weight="720">v0.7.6</text>
+    <text x="157.5" y="204" text-anchor="middle" fill="#1558ec" font-size="19" font-weight="720">v0.7.7</text>
   </g>
   <g filter="url(#paper-shadow)" transform="translate(352 184) rotate(11)">
     <circle r="65" fill="url(#cobalt)" stroke="white" stroke-width="5"></circle>
@@ -126,6 +126,7 @@
       <summary><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#List"></use></svg> Alege versiunea <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#ChevronDown"></use></svg></summary>
       <nav aria-label="Istoricul versiunilor">
         <p>Versiuni</p>
+        <a href="#v0-7-7">0.7.7 <time datetime="2026-12-25">25 decembrie 2026</time></a>
         <a href="#v0-7-6">0.7.6 <time datetime="2026-12-25">25 decembrie 2026</time></a>
         <a href="#v0-7-5">0.7.5 <time datetime="2026-12-25">25 decembrie 2026</time></a>
         <a href="#v0-7-4">0.7.4 <time datetime="2026-12-25">25 decembrie 2026</time></a>
@@ -160,10 +161,27 @@
     </details>
   </aside>
   <article class="reading-body">
-    <section class="release" id="v0-7-6">
+    <section class="release" id="v0-7-7">
+  <div class="release-meta">
+    <a href="#v0-7-7" aria-label="Versiunea 0.7.7">0.7.7</a>
+    <time datetime="2026-12-25">25 decembrie 2026</time><span>Cea mai recentă</span>
+  </div>
+  <h2>Dublu-click și o rulare automată care așteaptă pagina</h2>
+  <ul>
+    <li>Dublu-click-ul devine pas, când pagina răspunde la el: deschizi un fișier sau un rând, începi să scrii într-o celulă. Ghidul îți arată cum se face, iar rularea automată îl poate face și ea. Pe un buton sau pe o legătură se notează un singur click.</li>
+    <li>Rularea automată așteaptă răspunsul paginii înainte de pasul următor: să vină rezultatele căutării, să se reîncarce formularul după salvare.</li>
+    <li>Rularea automată apasă în locul în care a apăsat autorul, de exemplu la aceeași oră dintr-o agendă. Merge la înregistrările făcute de la versiunea aceasta.</li>
+    <li>Ghidul continuă în tab-ul pasului, și după ce se închide fereastra din care ai ales ceva sau când ai un raport deschis alături.</li>
+    <li>Reparat: un meniu, un panou sau un chat al paginii nu mai acoperă chenarul și caseta ghidului.</li>
+    <li>Reparat: chenarul rămâne pe buton și când pagina îl mută, iar un buton rămas sub antetul paginii e adus la vedere.</li>
+    <li>Reparat: în unele tabele, pasul purta numele unei valori din rând, nu al coloanei în care ai apăsat.</li>
+  </ul>
+  <div class="it"><svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/sprintstep/img/icons.svg#Server"></use></svg> <p><strong>Pentru IT:</strong> composer update florentiu/sprintstep, apoi php spark migrate --all (fără tabele noi). Extensia are o permisiune nouă, „webRequest”, folosită la rularea automată; Chrome o dă fără să întrebe utilizatorii. Dacă firma blochează permisiuni, verificați întâi să nu fie și aceasta printre ele: extensia n-ar mai porni.</p></div>
+</section>
+<section class="release" id="v0-7-6">
   <div class="release-meta">
     <a href="#v0-7-6" aria-label="Versiunea 0.7.6">0.7.6</a>
-    <time datetime="2026-12-25">25 decembrie 2026</time><span>Cea mai recentă</span>
+    <time datetime="2026-12-25">25 decembrie 2026</time>
   </div>
   <h2>Ghidul vede ce alegi din liste, iar rularea automată apasă ca un om</h2>
   <ul>
