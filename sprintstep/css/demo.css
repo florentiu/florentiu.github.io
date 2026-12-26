@@ -1,158 +1,23 @@
-/* Exemplul interactiv din pagina de prezentare. */
-.demo-section { padding-block: clamp(52px, 5vw, 72px); background: #eff6ff; }
-.demo-layout {
-  display: grid;
-  grid-template-columns: minmax(270px, 385px) minmax(550px, 724px);
-  align-items: center;
-  justify-content: space-between;
-  gap: 35px 64px;
+/* Doar prezentarea exemplului. Ghidul și portalul trăiesc în propriul document. */
+.demo-section { background: #eff6ff; padding-block: clamp(42px, 5vw, 72px); }
+.demo-section .wrap { max-width: 1000px; }
+.demo-intro, .demo-replay, .demo-notice { display: flex; align-items: center; gap: 8px; }
+.demo-intro { justify-content: space-between; gap: 18px; }
+.demo-intro p { margin-top: 12px; }
+.demo-notice { margin: 8px 0 26px; font-size: 14px; color: #51647c; }
+.demo-notice svg { flex: none; }
+.demo-replay { flex: none; color: var(--blue-dark); font: inherit; font-size: 15px; font-weight: 650; cursor: pointer; border: 1px solid #c5d5ef; border-radius: 10px; padding: 10px 15px; background: white; }
+.demo-replay:hover { border-color: var(--blue); }
+.demo-section iframe { display: block; width: 100%; height: 536px; border: 0; border-radius: 15px; background: #f4f5f7; box-shadow: 0 10px 40px #2b63bd1e, 0 0 0 1px #1f3a6815; }
+@media (max-width: 820px) {
+  .demo-intro { display: block; }
+  .demo-intro p { font-size: 16px; }
+  .demo-replay { margin-top: 14px; padding: 7px 12px; }
+  .demo-notice { align-items: flex-start; margin: 14px 0 20px; line-height: 1.45; }
+  .demo-notice svg { margin-top: 2px; }
+  .demo-section iframe { height: 680px; }
 }
-.demo-intro { color: var(--text); font-size: 18px; line-height: 1.58; letter-spacing: -.012em; }
-.demo-intro h2 { margin: 17px 0 20px; font-size: clamp(34px, 3.6vw, 46px); line-height: 1.16; letter-spacing: -.04em; text-wrap: initial; }
-.demo-label, .demo-notice { display: flex; gap: 8px; align-items: center; }
-.demo-label { color: var(--blue); font-size: 15px; font-weight: 700; }
-.demo-notice { align-items: flex-start; margin-top: 25px; max-width: 310px; color: #51647c; font-size: 14px; line-height: 1.5; }
-.demo-notice svg { margin-top: 2px; flex: none; }
-
-/* La primul pas caseta plutește peste tabel. Când apare formularul, acesta are propria coloană. */
-.demo-area, .demo-browser { container-type: inline-size; }
-.demo {
-  display: grid;
-  grid-template-columns: 260px minmax(0, 1fr);
-  grid-template-areas: 'browser browser' 'guide page';
-  border-radius: 15px;
-  background: #f5f7fa;
-  color: #1d2638;
-  box-shadow: 0 10px 40px #2b63bd1e, 0 0 0 1px #1f3a6815;
-  font: 13px/1.4 'Inter', system-ui, sans-serif;
-  letter-spacing: normal;
-}
-.demo-browser { grid-area: browser; background: white; border-radius: 15px 15px 0 0; overflow: hidden; }
-.demo-tabs, .demo-tabs span { display: flex; align-items: center; gap: 6px; }
-.demo-tabs { height: 30px; padding: 0 14px; background: #e6edf6; color: #434f5e; font-size: 10px; }
-.demo-tabs i { width: 9px; height: 9px; background: #ff635f; border-radius: 50%; }
-.demo-tabs i:nth-child(2) { background: #ffc044; }
-.demo-tabs i:nth-child(3) { background: #29c15f; }
-.demo-tabs span { align-self: end; width: 166px; height: 25px; margin: 0 4px 0 11px; padding: 0 10px; border-radius: 8px 8px 0 0; background: white; }
-.demo-tabs b { display: grid; place-items: center; width: 13px; height: 13px; border-radius: 3px; background: #367162; color: white; }
-.demo-tabs svg:last-child { margin-left: auto; }
-
-/* Portal inventat, fără legături sau trimitere către un server. */
-.portal-page { grid-area: page; min-width: 0; padding: 23px; }
-.demo[data-current="1"] .portal-page { grid-column: 1 / -1; padding-bottom: 32px; }
-.portal-title { color: #1a2938; font-size: 19px; font-weight: 700; letter-spacing: -.04em; line-height: 1.25; }
-.portal-sub { margin-top: 4px; color: #53627a; font-size: 12px; }
-.portal-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 19px; }
-.portal-head .spot { margin-right: 6px; }
-.portal-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  padding: 0 13px;
-  min-height: 38px;
-  border: none;
-  border-radius: 5px;
-  background: #356e5e;
-  color: white;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-}
-.portal-btn:hover { background: #285447; }
-.portal-done { margin-bottom: 12px; color: #206247; font-weight: 600; }
-.demo[data-current="end"] .portal-head .spot { display: none; }
-.demo table { border-collapse: separate; border-spacing: 0; border: 1px solid #dee4ee; border-radius: 8px; overflow: hidden; background: #fff; font-size: 12px; }
-.demo th, .demo td { padding: 10px 13px; border-bottom: 1px solid #e6ebf0; vertical-align: middle; }
-.demo th { background: #fbfcfe; color: #526179; font-size: 11px; }
-.demo td span { display: inline-block; padding: 3px 8px; border-radius: 20px; background: #e3f6ed; color: #206247; font-weight: 550; font-size: 11px; }
-.demo tr:last-child td { border-bottom: 0; }
-.demo[data-current="end"] .days { display: none; }
-.demo[data-current="end"] :is(th, td) { padding: 8px 5px; }
-.portal-form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 13px; margin-top: 16px; }
-.portal-form label { display: block; margin-bottom: 4px; font-weight: 600; }
-.portal-form select, .portal-form input { width: 100%; height: 40px; padding: 0 8px; border: 1px solid #cad4e4; border-radius: 6px; background: white; color: #1a2938; font: inherit; font-size: 14px; }
-.portal-form [data-step="3"] { justify-self: start; margin-top: 8px; }
-
-/* Chenarul și săgeata urmăresc pasul, fără să intercepteze apăsările. */
-.spot { position: relative; display: block; scroll-margin-block: 36px; }
-.spot.now::after, .spot.now::before, .demo-cursor { position: absolute; pointer-events: none; }
-.spot.now::after {
-  content: '';
-  inset: -5px;
-  border: 3px solid #ee263b;
-  border-radius: 9px;
-  box-shadow: 0 0 0 4px #ff445017, inset 0 0 0 2px white;
-}
-.spot.now::before {
-  content: '';
-  left: 50%;
-  bottom: calc(100% + 6px);
-  width: 24px;
-  height: 34px;
-  transform: translateX(-50%);
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 38'%3E%3Cpath fill='%23f32238' stroke='%23fff' stroke-width='1.7' d='M8 1H19V21H26L13.5 36L1 21H8Z'/%3E%3C/svg%3E") center / contain no-repeat;
-  filter: drop-shadow(0 1px 2px #ad001747);
-}
-.spot[data-step="3"].now::before { left: calc(100% + 28px); bottom: 1px; transform: rotate(90deg); }
-.demo-cursor { z-index: 1; left: 64%; top: 62%; transform: rotate(-8deg); filter: drop-shadow(0 3px 4px #101e4533); }
-.spot:is(:hover, :focus-within) .demo-cursor { display: none; }
-.demo .spot.now :focus-visible { outline: 2px solid var(--blue); outline-offset: 7px; }
-
-/* Caseta ghidului. */
-.guide-card {
-  grid-area: guide;
-  scroll-margin-block: 18px;
-  z-index: 1;
-  align-self: end;
-  width: 276px;
-  margin: 18px 0 20px -26px;
-  padding: 0 15px 13px;
-  border-radius: 13px;
-  background: white;
-  box-shadow: 0 14px 45px #14367723, 0 2px 6px #0f2c6411, 0 0 0 1px #1a326c10;
-}
-.demo[data-current="1"] .guide-card { margin-top: 96px; }
-.guide-brand, .guide-status, .guide-bar, .guide-track { display: flex; align-items: center; gap: 6px; }
-.guide-brand { margin: 0 -15px 10px; padding: 8px 13px; border-bottom: 1px solid var(--line); border-radius: 13px 13px 0 0; background: #f7faff; font-weight: 680; letter-spacing: -.03em; }
-.guide-status { justify-content: space-between; margin-bottom: 5px; color: #58657e; font-size: 12px; }
-.guide-track i { width: 19px; height: 4px; border-radius: 4px; background: #dfe6f3; }
-.guide-track i:first-child, .demo[data-current="2"] .guide-track i:nth-child(2), .demo[data-current="3"] .guide-track i { background: var(--blue); }
-.demo[data-current="end"] .guide-track { display: none; }
-.guide-text { font-size: 15px; font-weight: 640; letter-spacing: -.025em; }
-.guide-note { margin-top: 6px; color: #48566c; }
-.guide-bar { justify-content: flex-end; margin-top: 12px; }
-.guide-bar button { min-height: 34px; padding: 4px 10px; border: 1px solid #dbe1ec; border-radius: 6px; background: white; color: #202529; font: inherit; font-weight: 550; cursor: pointer; }
-.guide-bar button:disabled { color: #758197; cursor: default; }
-.guide-bar button:hover:enabled { background: #edf2fb; }
-.guide-bar button:last-child { border-color: #202529; background: #202529; color: white; }
-.guide-bar button:last-child:hover { background: #3b4652; }
-
-@media (max-width: 940px) {
-  .demo-layout { grid-template-columns: minmax(0, 724px); justify-content: center; }
-  .demo-intro { font-size: 16px; }
-  .demo-intro h2 { margin: 12px 0 15px; font-size: 30px; }
-  .demo-notice { max-width: none; margin-top: 18px; font-size: 13px; }
-}
-@container (min-width: 581px) {
-  .demo[data-current="1"] th:first-child { width: 230px; }
-}
-@container (max-width: 580px) {
-  .demo { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'browser' 'page' 'guide'; }
-  .demo-tabs, .demo .days { display: none; }
-  .portal-page { padding: 21px 13px 16px; }
-  .portal-title { font-size: 16px; }
-  .portal-sub { font-size: 11px; }
-  .portal-btn { font-size: 12px; padding: 0 9px; }
-  .portal-head { margin-bottom: 16px; }
-  .portal-head .spot { flex: none; }
-  .portal-form select, .portal-form input { font-size: 16px; }
-  .demo table, .demo th, .demo td span { font-size: 11px; }
-  .demo th, .demo td { padding: 8px 5px; }
-  .demo[data-current="1"] tbody tr:nth-child(n+3) { display: none; }
-  .demo[data-current="1"] .portal-page { padding-bottom: 16px; }
-  .demo .guide-card { justify-self: center; width: min(94%, 296px); margin: 0 0 -24px; }
-  .demo[data-current="1"] .guide-card { margin-top: 0; }
-  .guide-bar button { min-height: 38px; }
-  .demo { margin-bottom: 24px; }
+@media (max-width: 500px) {
+  .demo-section .wrap { width: calc(100% - 24px); }
+  .demo-intro, .demo-notice { margin-inline: 8px; }
 }

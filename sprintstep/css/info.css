@@ -35,7 +35,7 @@
 .updated { flex-wrap: wrap; gap: 4px; color: var(--muted); font-size: 15px; margin-top: 18px; }
 .updated svg { margin-right: 4px; }
 .address { position: relative; margin-top: 24px; }
-.address a { box-shadow: 0 3px 8px #1751eb20; }
+.address a { box-shadow: 0 3px 8px var(--blue-shadow); }
 .address button { padding: 0; width: 50px; border-color: #d7e1ef; }
 .address button:hover { border-color: var(--blue); }
 .address [role="status"] { color: var(--blue-dark); position: absolute; top: calc(100% + 6px); font-size: 14px; font-weight: 600; }
@@ -57,8 +57,8 @@
   transform: rotate(-11deg);
   border-radius: 12cqw 10cqw;
 }
-.info-product::before { background: linear-gradient(132deg, #afeaff, #4cb5ff 54%, #2455f8); }
-.info-product::after { outline: 1px solid #6cc3ff; outline-offset: 7px; }
+.info-product::before { background: var(--hero-gradient); }
+.info-product::after { outline: 1px solid var(--turquoise-light); outline-offset: 7px; }
 .info-product .product-shot {
   border-radius: 3cqw;
   overflow: hidden;
@@ -138,7 +138,7 @@
   text-decoration: none;
 }
 .chapters a:hover { background: var(--soft); color: var(--blue); }
-.chapters a[aria-current] { color: #1453e6; background: #eaf2ff; font-weight: 680; }
+.chapters a[aria-current] { color: var(--blue-dark); background: #eaf2ff; font-weight: 680; }
 .chapters a:focus-visible { outline-offset: -3px; }
 .chapters time { font-size: 13px; font-weight: 450; color: var(--muted); }
 .chapters a[aria-current] time { color: inherit; }
@@ -155,7 +155,7 @@
 .release-meta { flex-wrap: wrap; gap: 9px 16px; margin-bottom: 15px; font-size: 15px; color: var(--muted); }
 .release-meta a { color: var(--blue); font-size: 18px; font-weight: 760; text-decoration: none; letter-spacing: -.015em; }
 .release-meta a:hover { text-decoration: underline; }
-.release-meta span, .tag { display: inline-block; border-radius: 7px; color: #1852c7; background: #edf4ff; padding: 3px 10px; font: 650 14px/1.6 'DM Sans', sans-serif; letter-spacing: -.01em; vertical-align: 2px; }
+.release-meta span, .tag { display: inline-block; border-radius: 7px; color: var(--blue-dark); background: #edf4ff; padding: 3px 10px; font: 650 14px/1.6 'DM Sans', sans-serif; letter-spacing: -.01em; vertical-align: 2px; }
 .release:first-child .release-meta a { border-radius: 9px; background: var(--blue); color: white; padding: 2px 12px; }
 .release ul { margin-top: 22px; }
 .release li { padding-left: 5px; }

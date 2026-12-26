@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Încearcă ghidul Sprint Step în portalul demonstrativ, fără să trimiți o cerere reală.">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'self'">
+  <title>Cerere de concediu · Exemplu Sprint Step</title>
+  <link rel="icon" href="/sprintstep/favicon.svg" type="image/svg+xml">
+  <style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#f4f5f7;color:#1f2933;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  header{display:flex;align-items:center;gap:22px;height:54px;padding:0 24px;border-bottom:1px solid #dfe3e8;background:#fff}
+  .brand{display:flex;align-items:center;gap:9px;margin-right:10px;font-weight:700;white-space:nowrap}
+  .brand i{display:grid;place-items:center;width:26px;height:26px;border-radius:6px;background:#3f6f5e;color:#fff;font-size:14px;font-style:normal}
+  header a{color:#52606d;font-size:14.5px;text-decoration:none}header a.on{color:#1f2933;font-weight:600}
+  .user{margin-left:auto;color:#52606d;font-size:14px;white-space:nowrap}
+  main{max-width:1040px;margin:0 auto;padding:26px 24px}
+  h1{margin:0;font-size:22px}.sub{margin:2px 0 18px;color:#7b8794}.head{display:flex;justify-content:space-between;align-items:flex-start}
+  .btn{display:inline-block;padding:8px 15px;border:1px solid #3f6f5e;border-radius:6px;background:#3f6f5e;color:#fff;font:600 14.5px/1.45 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+  .btn.alt{border-color:#cbd2d9;background:#fff;color:#1f2933}
+  table{width:100%;border-collapse:collapse;border:1px solid #dfe3e8;background:#fff}
+  th{padding:9px 14px;background:#f7f8fa;color:#616e7c;font-size:13px;font-weight:600;text-align:left}td{padding:11px 14px;border-top:1px solid #e9ecef}
+  .ok{color:#2f6b4f}.wait{color:#8a5a00}.bad{color:#a03030}
+  form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;max-width:560px;padding:20px 22px 22px;border:1px solid #dfe3e8;border-radius:8px;background:#fff}
+  label{display:block;margin-bottom:4px;font-size:14px;font-weight:600}
+  input,select{width:100%;height:38px;padding:0 11px;border:1px solid #cbd2d9;border-radius:6px;background:#fff;color:#1f2933;font:inherit}
+  .wide{grid-column:1/-1}.actions{display:flex;gap:10px}
+  .done{margin:0 0 16px;padding:10px 14px;border:1px solid #b7d5c6;border-radius:6px;background:#eef7f2}
+  @media (max-width:800px){header{gap:16px}header a:nth-of-type(n+3){display:none}}</style>
+  <link rel="stylesheet" href="/sprintstep/css/portal.css">
+</head>
+<body>
+  <header><span class="brand"><i>P</i>Portal intern</span><span class="on">Concedii</span><span class="user">Andrei Popa</span></header>
+    <main>
+      <div id="list"><div class="head"><div><h1>Concediile mele</h1><p class="sub">Mai ai 11 zile de concediu</p></div><button class="btn" type="button">Cerere nouă</button></div>
+      <p class="done" role="status" hidden="">Cererea ta a fost trimisă în exemplu.</p>
+      <table><tr><th>Perioada</th><th>Tipul</th><th>Zile</th><th>Starea</th></tr><tr><td>04.08 – 15.08.2026</td><td>Concediu de odihnă</td><td>10</td><td><span class="ok">Aprobat</span></td></tr><tr><td>20.05.2026</td><td>Zi liberă</td><td>1</td><td><span class="ok">Aprobat</span></td></tr><tr><td>10.03 – 11.03.2026</td><td>Concediu medical</td><td>2</td><td><span class="ok">Aprobat</span></td></tr></table></div>
+      <div id="request" hidden=""><h2>Cerere de concediu</h2><p class="sub">Completează perioada și trimite cererea.</p>
+      <form method="dialog" autocomplete="off"><input type="hidden" name="trimis" value="1">
+        <div class="wide"><label for="tip">Tip concediu</label><select id="tip"><option>Alege…</option><option>Concediu de odihnă</option><option>Concediu medical</option><option>Zi liberă</option></select></div>
+        <div><label for="de">Prima zi</label><input id="de" name="de" placeholder="zz.ll.aaaa" autocomplete="off"></div>
+        <div><label for="pana">Ultima zi</label><input id="pana" name="pana" placeholder="zz.ll.aaaa" autocomplete="off"></div>
+        <div class="wide"><label for="inlocuitor">Cine te înlocuiește</label><input id="inlocuitor" name="inlocuitor" autocomplete="off"></div>
+        <div class="wide actions"><button class="btn" type="button">Trimite cererea</button><button type="reset" class="btn alt">Renunță</button></div>
+      </form></div>
+    </main>
+  <script src="/sprintstep/demo/ghid.js" type="module"></script>
+</body>
+</html>

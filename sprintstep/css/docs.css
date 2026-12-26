@@ -22,7 +22,7 @@
   inset: -3% 3%;
   transform: rotate(-12deg);
   border-radius: 20%;
-  background: linear-gradient(140deg, #a5eaff, #5cbaff 52%, #2758fa);
+  background: var(--hero-gradient);
 }
 .help-step::before { transform: rotate(12deg); }
 .help-example .product-shot {
@@ -55,7 +55,7 @@
 .help-search button { border: 0; padding: 10px; background: none; color: var(--muted); border-radius: 9px; cursor: pointer; }
 .help-search button:hover { color: var(--blue); background: var(--soft); }
 .help-shortcuts { justify-content: center; gap: 26px; margin-top: 20px; font-size: 15px; font-weight: 650; }
-.help-shortcuts a { gap: 6px; text-decoration: none; }
+.help-shortcuts a { gap: 6px; color: var(--blue-dark); text-decoration: none; }
 .help-shortcuts a:hover { text-decoration: underline; }
 
 /* Categorii și meniu pliabil, comun centrului de ajutor și articolelor */
@@ -82,7 +82,7 @@
 .docs-nav li a { padding: 8px 10px 8px 40px; }
 .docs-nav ul { margin-bottom: 10px; }
 .docs-nav a:hover, .docs-nav summary:hover { background: var(--soft); color: var(--blue); }
-.docs-nav a[aria-current] { color: var(--blue); background: #eaf2ff; font-weight: 675; }
+.docs-nav a[aria-current] { color: var(--blue-dark); background: #eaf2ff; font-weight: 675; }
 .docs-nav .docs-search-link { border: 1px solid #d4dfef; color: var(--muted); font-weight: 500; margin-bottom: 18px; background: var(--soft); }
 .docs-nav .docs-search-link:hover { border-color: var(--blue); }
 .docs-hub .docs-nav h2 { font-size: 18px; letter-spacing: -.02em; margin: 8px 12px 19px; }
@@ -140,6 +140,7 @@
 .prose li > :is(ul, ol, pre, .code, .shot, table) { margin-top: 10px; }
 .prose blockquote { margin: 26px 0; padding: 19px 22px; background: #eff5ff; border-left: 3px solid var(--blue); border-radius: 0 var(--radius) var(--radius) 0; }
 .prose blockquote > * + * { margin-top: 9px; }
+.prose blockquote a { color: var(--blue-dark); }
 .prose .shot { margin-block: 26px; }
 .prose .shot a { border-color: #d3def0; box-shadow: 0 8px 25px #123e9010, 0 2px 3px #123e9008; }
 .prose .shot a:hover { border-color: #85afff; }

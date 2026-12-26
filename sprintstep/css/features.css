@@ -11,7 +11,7 @@
 .fx-intro { max-width: min(94%, 490px); font-size: clamp(17px, 1.53vw, 20px); line-height: 1.52; letter-spacing: -.016em; margin-top: 28px; }
 .fx-hero .actions { margin-top: 28px; gap: 24px; }
 .fx-hero .fx-link { align-self: center; }
-.fx-hero .btn { min-height: 56px; box-shadow: 0 4px 10px #1751eb20, 0 1px 3px #19396b10, inset 0 1px 0 #ffffff31; }
+.fx-hero .btn { min-height: 56px; box-shadow: 0 4px 10px var(--blue-shadow), 0 1px 3px #19396b10, inset 0 1px 0 #ffffff31; }
 .fx-install img { width: 26px; border-radius: 50%; border: 2px solid white; background: white; }
 .fx-mobile { display: none; }
 
@@ -82,8 +82,8 @@
 .fx-folders .fx-frame { width: min(100%, 340px); align-self: center; }
 .fx-folders .fx-panel:last-child { background: #10244d; color: #dfe8ff; }
 .fx-folders .fx-panel:last-child h2 { color: white; }
-.fx-folders .fx-panel:last-child :is(.fx-label, .fx-link) { color: #80d9ff; }
-.fx-folders .fx-panel:last-child :focus-visible { outline-color: #80d9ff; }
+.fx-folders .fx-panel:last-child :is(.fx-label, .fx-link) { color: var(--turquoise); }
+.fx-folders .fx-panel:last-child :focus-visible { outline-color: var(--turquoise); }
 .fx-folders .fx-panel:last-child .fx-frame { max-width: 274px; }
 .fx-live { padding-block: var(--space); text-align: center; }
 .fx-live .fx-copy { max-width: 760px; margin-inline: auto; }
@@ -93,7 +93,7 @@
 .fx-live .fx-link { margin-top: 32px; }
 .fx-end { padding-block: 64px; }
 .fx-end .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.fx-end p { color: #e2ecff; margin-top: 12px; }
+.fx-end p { margin-top: 12px; }
 .fx-end .actions { flex-shrink: 0; }
 
 @media (max-width: 959px) {

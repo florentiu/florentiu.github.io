@@ -1,0 +1,132 @@
+[
+  {
+    "selector": ".head .btn",
+    "type": "click",
+    "label": "Cerere nouă",
+    "before": "1-before.webp",
+    "after": "1-after.webp",
+    "point": [
+      398,
+      100
+    ],
+    "size": [
+      480,
+      300
+    ],
+    "box": [
+      340,
+      80,
+      116,
+      41
+    ]
+  },
+  {
+    "selector": "#tip",
+    "type": "select",
+    "label": "Tip concediu",
+    "value": "Concediu de odihnă",
+    "before": "2-before.webp",
+    "after": "2-after.webp",
+    "point": [
+      240,
+      150
+    ],
+    "size": [
+      480,
+      300
+    ],
+    "box": [
+      -17,
+      131,
+      514,
+      38
+    ]
+  },
+  {
+    "selector": "#de",
+    "type": "fill",
+    "label": "Prima zi",
+    "value": "08.02.2027",
+    "before": "3-before.webp",
+    "after": "3-after.webp",
+    "point": [
+      171,
+      150
+    ],
+    "size": [
+      480,
+      300
+    ],
+    "box": [
+      47,
+      131,
+      248,
+      38
+    ]
+  },
+  {
+    "selector": "#pana",
+    "type": "fill",
+    "label": "Ultima zi",
+    "value": "12.02.2027",
+    "before": "4-before.webp",
+    "after": "4-after.webp",
+    "point": [
+      240,
+      150
+    ],
+    "size": [
+      480,
+      300
+    ],
+    "box": [
+      116,
+      131,
+      248,
+      38
+    ]
+  },
+  {
+    "selector": "#inlocuitor",
+    "type": "fill",
+    "label": "Cine te înlocuiește",
+    "value": "Elena Dumitru",
+    "before": "5-before.webp",
+    "after": "5-after.webp",
+    "point": [
+      304,
+      150
+    ],
+    "size": [
+      480,
+      300
+    ],
+    "box": [
+      47,
+      131,
+      514,
+      38
+    ]
+  },
+  {
+    "selector": "form .btn",
+    "type": "click",
+    "label": "Trimite cererea",
+    "before": "6-before.webp",
+    "after": "6-after.webp",
+    "point": [
+      109,
+      168
+    ],
+    "size": [
+      480,
+      300
+    ],
+    "box": [
+      47,
+      148,
+      125,
+      41
+    ]
+  }
+]

@@ -13,7 +13,7 @@
 .biz-hero h1 svg { position: absolute; z-index: -1; width: 98%; height: .265em; bottom: -.153em; left: 1%; }
 .biz-lead { max-width: min(94%, 490px); margin-top: 33px; font-size: clamp(17px, 1.57vw, 20px); line-height: 1.52; letter-spacing: -.016em; }
 .biz-hero .actions { margin-top: 31px; align-items: center; gap: clamp(16px, 2.4vw, 32px); }
-.biz-hero .btn { min-height: 57px; padding-inline: 25px; box-shadow: 0 4px 10px #1751eb20; }
+.biz-hero .btn { min-height: 57px; padding-inline: 25px; box-shadow: 0 4px 10px var(--blue-shadow); }
 .biz-link { display: inline-flex; gap: 8px; font-size: 16px; font-weight: 650; letter-spacing: -.02em; text-decoration: none; }
 .biz-link:hover { text-decoration: underline; }
 .biz-hero .biz-link { color: var(--ink); padding-block: 10px; }
@@ -38,8 +38,8 @@
   inset: 12% 3% 12% 8%;
   transform: rotate(-13deg);
   border-radius: 17% 21% 16% 25%;
-  background: linear-gradient(149deg, #b6ecff, #63c4ff 46%, #265bff);
-  outline: 1px solid #8ccffa;
+  background: var(--hero-gradient);
+  outline: 1px solid var(--turquoise-light);
   outline-offset: 10px;
 }
 .biz-art .zoom {
@@ -93,7 +93,7 @@
 
 /* Cerințele tehnice și instalarea */
 .biz-requirements { background: radial-gradient(ellipse at 82% 100%, #133d82, #10244d 75%); color: #dce7ff; }
-.biz-requirements .biz-label { color: #80d9ff; }
+.biz-requirements .biz-label { color: var(--turquoise-light); }
 .biz-requirements h2 { color: white; }
 .biz-checklist { border-radius: 21px; padding: clamp(24px, 3.3vw, 40px); background: white; color: var(--text); }
 .biz-checklist ul { list-style: none; padding: 0; margin-top: 8px; }
@@ -124,7 +124,7 @@
 .biz-questions .faq details:first-child summary { padding-top: 6px; }
 .biz-end { padding-block: 66px; }
 .biz-end h2 { font-size: clamp(30px, 3.05vw, 39px); }
-.biz-end p { color: #e2ecff; margin-top: 12px; max-width: 600px; font-size: 18px; }
+.biz-end p { margin-top: 12px; max-width: 600px; font-size: 18px; }
 .biz-end .actions { flex-shrink: 0; }
 
 @media (max-width: 1020px) {
