@@ -7,15 +7,36 @@
   background: radial-gradient(#b2cff8 1.1px, transparent 1.3px) center / 19px 19px;
   mask-image: linear-gradient(90deg, #0003, black 14%, transparent 34%, transparent 66%, black 86%, #0003);
 }
-.help-hero .wrap { position: relative; padding-block: clamp(36px, 4vw, 55px) clamp(36px, 4vw, 50px); }
+.help-hero .wrap { position: relative; min-height: min(295px, 27vw); padding-block: clamp(36px, 4vw, 55px) clamp(36px, 4vw, 50px); }
 .help-label, .help-shortcuts, .help-shortcuts a, .help-search, .docs-nav a, .docs-nav summary, .docs-toc h2, .crumbs, .crumbs a, .pager small, .docs-contact { display: flex; align-items: center; }
 .help-label { gap: 9px; justify-content: center; color: var(--blue); font-size: 15px; font-weight: 680; }
 .help-hero h1 { margin-top: 13px; font: 800 clamp(35px, 5vw, 60px)/1.12 Manrope, sans-serif; letter-spacing: -.046em; }
 .help-hero h1 span { display: inline-block; position: relative; color: var(--blue); }
 .help-hero h1 svg { position: absolute; width: 100%; height: .25em; left: 0; bottom: -.14em; }
-.help-sketch { position: absolute; width: 21%; top: 50%; transform: translateY(-50%); pointer-events: none; filter: drop-shadow(0 13px 15px #1c519f19); }
-.help-browser { left: 0; }
-.help-guide { right: 0; }
+.help-example { position: absolute; top: 50%; transform: translateY(-50%); }
+.help-library { left: 0; width: clamp(20%, 50% - 330px, 24%); }
+.help-step { right: 1.6%; width: clamp(17%, 43% - 280px, 20%); }
+.help-example::before {
+  content: '';
+  position: absolute;
+  inset: -3% 3%;
+  transform: rotate(-12deg);
+  border-radius: 20%;
+  background: linear-gradient(140deg, #a5eaff, #5cbaff 52%, #2758fa);
+}
+.help-step::before { transform: rotate(12deg); }
+.help-example .product-shot {
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px -8px #173a8438, 0 0 0 1px #22467d1a;
+}
+.help-example .product-shot span { top: 6px; right: 6px; }
+/* În antet se văd doar fereastra Ajutor și caseta pasului. La click se deschide pagina întreagă. */
+.help-browser { aspect-ratio: 398 / 248; }
+.help-guide { aspect-ratio: 338 / 322; }
+.help-example img { position: absolute; max-width: none; }
+.help-example .help-browser img { width: calc(100% * 760 / 398); left: calc(-100% * 341 / 398); top: calc(-100% * 195 / 248); }
+.help-example .help-guide img { width: calc(100% * 760 / 338); left: calc(-100% * 401 / 338); top: calc(-100% * 160 / 322); }
 .help-search {
   gap: 13px;
   margin: 35px auto 0;
@@ -161,14 +182,13 @@
   .docs-nav li a { padding-block: 10px; }
   .docs-hub .docs-nav h2 { display: none; }
   .help-group { margin-bottom: 37px; }
-  .help-search { width: min(480px, 61%); }
-  .help-browser { left: -2%; }
-  .help-guide { right: -2%; }
+  .help-search { width: min(100%, 480px); }
+  .help-library { position: relative; top: auto; width: min(83%, 288px); margin: 40px auto 6px; transform: none; }
+  .help-step, .help-hero:has(#cauta:not(:placeholder-shown)) .help-library { display: none; }
 }
 @media (max-width: 720px) {
-  .help-sketch { display: none; }
   .help-hero::before { opacity: .44; }
-  .help-search { width: min(100%, 480px); padding: 6px 8px 6px 16px; border-radius: 13px; margin-top: 29px; }
+  .help-search { padding: 6px 8px 6px 16px; border-radius: 13px; margin-top: 29px; }
   .help-search input { font-size: 16px; height: 42px; }
   .help-shortcuts { gap: 15px; font-size: 14px; }
   .help-shortcuts a { gap: 4px; }

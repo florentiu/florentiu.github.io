@@ -3,6 +3,9 @@
 @font-face { font-family: 'Manrope'; font-weight: 200 800; font-display: swap; src: url('../fonts/manrope-latin-wght-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Manrope'; font-weight: 200 800; font-display: swap; src: url('../fonts/manrope-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
 
+@font-face { font-family: 'Caveat'; font-weight: 400 700; font-display: swap; src: url('../fonts/caveat-latin-wght-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Caveat'; font-weight: 400 700; font-display: swap; src: url('../fonts/caveat-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
+
 /* Roșul indică locul unde apeși, la fel ca în extensie. */
 :root {
   --ink: #121d37;
@@ -71,6 +74,26 @@ strong { color: var(--ink); font-weight: 650; }
 .help-menu a:hover, .help-menu a:focus-visible { background: var(--soft); }
 
 /* --- Imaginile din extensie --- */
+.product-shot { display: block; position: relative; cursor: zoom-in; }
+.product-shot img { display: block; width: 100%; border-radius: inherit; }
+.product-shot > span {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  top: -11px;
+  right: -8px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: var(--blue);
+  background: white;
+  box-shadow: 0 2px 8px #173a7329;
+  opacity: 0;
+}
+.product-shot:is(:hover, :focus-visible) > span { opacity: 1; }
+@media (hover: none) {
+  .product-shot > span { opacity: 1; width: 30px; height: 30px; }
+}
 .shot { max-width: var(--width); margin: 0; }
 .shot a { display: block; overflow: hidden; border: 1px solid #ccd3db; border-radius: var(--radius); background: var(--soft); cursor: zoom-in; }
 .shot img { display: block; width: 100%; }

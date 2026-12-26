@@ -40,6 +40,52 @@
 .address button:hover { border-color: var(--blue); }
 .address [role="status"] { color: var(--blue-dark); position: absolute; top: calc(100% + 6px); font-size: 14px; font-weight: 600; }
 
+/* În setări arătăm ambele moduri, iar la Noutăți locul unde se vede versiunea instalată. */
+.info-product {
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  justify-self: center;
+  width: min(94%, 456px);
+  margin-block: 36px;
+}
+.info-product::before, .info-product::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -8% 6%;
+  transform: rotate(-11deg);
+  border-radius: 12cqw 10cqw;
+}
+.info-product::before { background: linear-gradient(132deg, #afeaff, #4cb5ff 54%, #2455f8); }
+.info-product::after { outline: 1px solid #6cc3ff; outline-offset: 7px; }
+.info-product .product-shot {
+  border-radius: 3cqw;
+  overflow: hidden;
+  box-shadow: 0 2.8cqw 7cqw -2cqw #102e7252, 0 0 0 1px #3344601a;
+}
+.info-product .product-shot span { right: 6px; top: 6px; }
+.info-settings { aspect-ratio: 642 / 250; }
+.info-settings img {
+  width: calc(100% * 900 / 642);
+  max-width: none;
+  transform: translate(-28.5%, -11.6%);
+}
+.info-releases .info-product { max-width: 400px; margin-block: 78px 20px; }
+.info-product .info-version { overflow: visible; }
+.info-product .info-version span { top: -15px; right: -9px; }
+.info-version img { aspect-ratio: 400 / 166; object-fit: cover; object-position: center top; }
+.version-note {
+  position: absolute;
+  z-index: 1;
+  top: -15cqw;
+  left: 59%;
+  color: var(--blue-dark);
+  font: 650 6.1cqw/1 Caveat, cursive;
+  pointer-events: none;
+}
+.version-note svg { position: absolute; width: 22cqw; top: 3cqw; right: 100%; }
+
 /* Contact */
 .topics { padding-block: clamp(44px, 4.7vw, 72px); }
 .topics h2, .reading-body h2 { font: 800 clamp(27px, 2.45vw, 34px)/1.22 Manrope, sans-serif; letter-spacing: -.04em; }
@@ -181,6 +227,8 @@
   .info-text h1 { font-size: clamp(32px, 8.9vw, 43px); text-wrap: balance; }
   .info-label { margin-bottom: 12px; }
   .info-lead { margin-top: 20px; }
+  .info-product { width: min(95%, 432px); margin-block: 52px 25px; }
+  .info-releases .info-product { margin-block: 80px 26px; }
   .info-art { width: 244px; margin-top: 18px; }
   .info-contact .info-art { margin-top: 30px; }
   .info-intro::before { inset: auto -12% 0; height: 200px; mask-image: radial-gradient(ellipse, #000 8%, transparent 76%); background-size: 15px 15px; }
@@ -219,7 +267,7 @@
   .release-meta span { display: none; }
 }
 @media print {
-  .chapters, .top, .foot, .back-top, .info-art { display: none; }
+  .chapters, .top, .foot, .back-top, .info-art, .info-product { display: none; }
   .reading, .info-intro { display: block; width: 100%; }
   .info-intro { min-height: 0; }
   .reading-body h2, .reading-body h3 { break-after: avoid; }

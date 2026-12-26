@@ -20,16 +20,13 @@
 .biz-hero .biz-link svg, .biz-host svg { color: var(--blue); }
 .biz-host { margin-top: 21px; font-size: 15px; font-weight: 500; letter-spacing: -.014em; }
 
-/* Ilustrația distribuirii, la scara coloanei */
+/* Cele două capturi din extensie se deschid integral la click. */
 .biz-art {
   position: relative;
   isolation: isolate;
   container-type: inline-size;
   aspect-ratio: 660 / 568;
-  color: #1d2b45;
-  line-height: 1.3;
   user-select: none;
-  pointer-events: none;
 }
 .biz-art::before, .biz-art::after { content: ''; position: absolute; z-index: -1; }
 .biz-art::before {
@@ -45,53 +42,21 @@
   outline: 1px solid #8ccffa;
   outline-offset: 10px;
 }
-.biz-window, .biz-share {
+.biz-art .zoom {
   position: absolute;
-  overflow: hidden;
-  border-radius: 2.6cqw;
-  font-size: 2.42cqw;
-  background: white;
-  box-shadow: 0 4cqw 9cqw -2.4cqw #0e347e47, 0 .45cqw 2.65cqw #27447e12, 0 0 0 1px #33446011;
+  border-radius: 2.45cqw;
+  box-shadow: 0 3cqw 7cqw -2.2cqw #102e725c, 0 .45cqw 2cqw #27447e1a, 0 0 0 1px #3344601a;
 }
-.biz-window { top: 13%; left: 2%; width: 71%; }
-.biz-bar, .biz-bar span, .biz-files b, .biz-folder, .biz-share div, .biz-share span { display: flex; align-items: center; gap: 1.7cqw; }
-.biz-bar { background: white; padding: 1.6cqw 2.2cqw; border-bottom: 1px solid var(--line); color: #526174; }
-.biz-bar .icon { width: 2.7cqw; height: 2.7cqw; }
-.biz-bar span { flex: 1; gap: 1.2cqw; padding: 1.2cqw 1.8cqw; font-size: 2.1cqw; border-radius: 4cqw; background: #f0f3f8; }
-.biz-bar span .icon { width: 2.3cqw; height: 2.3cqw; }
-.biz-bar span .icon:last-child, .biz-share div .icon:last-child { margin-left: auto; }
-.biz-bar img { width: 5cqw; padding: .6cqw; background: #e6efff; border-radius: 1.2cqw; }
-.biz-files { padding: 0 2.3cqw 2.3cqw; background: linear-gradient(white, #f8faff); }
-.biz-files b { gap: .8cqw; height: 10cqw; font-size: 3.1cqw; letter-spacing: -.04em; }
-.biz-files b img { width: 4cqw; }
-.biz-folder { padding: 1.3cqw 2.1cqw; height: 9.7cqw; font-weight: 670; letter-spacing: -.015em; }
-.biz-folder .icon { width: 4cqw; height: 4cqw; color: #4270be; }
-.biz-folder small { display: block; margin-top: .2cqw; color: #637289; font-weight: 450; font-size: .85em; }
-.biz-folder.selected { background: #e8f1ff; color: var(--blue-dark); border-radius: 1.3cqw; }
-.biz-folder.selected .icon { color: var(--blue); }
-.biz-share { right: 2%; top: 28%; width: 48%; padding: 0 3cqw 3cqw; font-size: 2.38cqw; font-weight: 530; }
-.biz-share div:first-child {
-  background: linear-gradient(white, #f3f6fb);
-  border-bottom: 1px solid var(--line);
-  padding: 2cqw 3cqw;
-  margin-inline: -3cqw;
-  font-weight: 720;
-  font-size: 1.09em;
-  gap: 1.2cqw;
+.biz-dosar-selectat { top: 8%; left: 2%; width: min(60.2%, 400px); }
+.biz-colegi-selectati { top: 30%; right: 1%; width: 58%; }
+/* Fereastra din față arată doar distribuirea (de sub bara de unelte până la Salvează). */
+.biz-colegi-selectati img { aspect-ratio: 400 / 385; object-fit: cover; object-position: center 75%; }
+@media (prefers-reduced-motion: no-preference) {
+  .biz-colegi-selectati { animation: distribute .45s .14s ease-out backwards; }
+  @keyframes distribute {
+    from { opacity: 0; transform: translateY(14px); }
+  }
 }
-.biz-share div .icon { width: 2.9cqw; height: 2.9cqw; color: var(--blue); }
-.biz-share div:first-child .icon:last-child { color: #758399; width: 2.5cqw; }
-.biz-share b { display: block; margin: 2.4cqw 0 1.2cqw; font-size: 1.06em; letter-spacing: -.026em; }
-.biz-share span { height: 4.85cqw; }
-.biz-share span::before { content: ''; width: 2.1cqw; height: 2.1cqw; border-radius: 50%; border: .22cqw solid #aeb8c9; }
-.biz-share span.selected::before { border-color: var(--blue); background: radial-gradient(var(--blue) 46%, white 50%); }
-.biz-person { padding: 1.1cqw 1.45cqw; background: #f4f8ff; font-size: .93em; }
-.biz-share .selected + div { margin-block: 1.4cqw .25cqw; border-radius: 1.3cqw 1.3cqw 0 0; }
-.biz-person + .biz-person { border-radius: 0 0 1.3cqw 1.3cqw; }
-.biz-person i { display: grid; place-items: center; width: 4.2cqw; aspect-ratio: 1; border-radius: 50%; background: #d7eee7; color: #2a6855; font: 750 1.7cqw 'DM Sans', sans-serif; }
-.biz-person + .biz-person i { background: #e6e2fc; color: #6148a7; }
-.biz-save { position: relative; margin: 2.3cqw 0 0 auto; width: fit-content; color: white; background: var(--blue); padding: 1.35cqw 3cqw; font-weight: 680; border-radius: 1.2cqw; }
-.biz-save svg { position: absolute; width: 4.3cqw; right: -.2cqw; bottom: -2.4cqw; transform: rotate(-6deg); filter: drop-shadow(0 2px 2px #101e4533); }
 
 /* Secțiuni și exemple din aplicație */
 .biz-nav { border-block: 1px solid var(--line); }
@@ -214,6 +179,14 @@
   .biz-questions .faq summary { font-size: 16px; gap: 16px; padding-block: 18px; }
   .biz-questions .faq p { font-size: 15px; }
   .biz-end .actions { width: 100%; }
+}
+@media (max-width: 520px) {
+  .biz-art { aspect-ratio: 1 / 1.51; margin-top: 16px; }
+  .biz-art::after { transform: rotate(-8deg); inset: 9% 5%; }
+  .biz-dosar-selectat { top: 5%; left: 3%; width: 82%; }
+  .biz-dosar-selectat img { aspect-ratio: 400 / 238; object-fit: cover; object-position: center 76%; }
+  .biz-colegi-selectati { top: auto; right: 3%; bottom: 5%; width: 86%; }
+  .biz-art .zoom span { opacity: 1; width: 30px; height: 30px; top: -14px; }
 }
 @media (max-width: 370px) {
   .biz-nav a { font-size: 12px; }

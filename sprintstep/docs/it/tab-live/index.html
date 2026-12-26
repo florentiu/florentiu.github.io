@@ -129,8 +129,9 @@
 <ul>
 <li><strong>Doar privesc:</strong> colegii văd tab-ul și arată cu mouse-ul.</li>
 <li><strong>Lucrează pe rând:</strong> pot apăsa și scrie în tab-ul arătat, cu contul celui care îl arată. E aleasă de la început.</li>
-<li><strong>Toți deodată, cu sunet:</strong> lucrează în același timp, cu taste și mouse adevărate, prin permisiunea <a href="#permisiunea-debugger"><code>debugger</code></a>.</li>
+<li><strong>Toți deodată, cu sunet:</strong> lucrează în același timp și aud sunetul tab-ului.</li>
 </ul>
+<p>În ultimele două, tastele și mouse-ul colegilor ajung în tab prin permisiunea <a href="#permisiunea-debugger"><code>debugger</code></a>.</p>
 <h2 id="reteaua" tabindex="-1">Rețeaua</h2>
 <p>Laptopurile comunică prin UDP, direct între ele, criptat (WebRTC).</p>
 <table>
@@ -184,14 +185,17 @@
 </tbody>
 </table>
 <h2 id="permisiunea-debugger" tabindex="-1">Permisiunea debugger</h2>
-<p>Prin ea, extensia apasă și scrie într-un tab ca un om. O folosește în două locuri:</p>
+<p>Prin ea, extensia apasă și scrie într-un tab ca un om. O folosește în trei locuri:</p>
 <ul>
 <li>la <a href="/sprintstep/docs/rularea-automata/">rularea automată</a> pornită de om, doar în tab-ul ei și doar cât rulează;</li>
-<li>la „Toți deodată, cu sunet”, pentru tastele și mouse-ul colegilor, doar în tab-ul arătat și doar cât ține sesiunea.</li>
+<li>la un pas pe care omul i-l cere în <a href="/sprintstep/docs/ghidul/">ghid</a>, doar în tab-ul lui și doar până îl închide;</li>
+<li>în tab-ul arătat live, pentru tastele și mouse-ul colegilor, doar cât pot lucra în el. Cu „Doar privesc”, deloc.</li>
 </ul>
 <p>Trimite doar mouse, taste și focus. Nu citește pagina și nu rulează cod în ea. Rămâne în extensie și dacă oprești tab-ul live de pe server.</p>
+<p><strong>Ce poate face un coleg:</strong> în tab-ul acela, tot ce poate face cel care îl arată, inclusiv să se conecteze cu o parolă ținută minte de browser.</p>
+<p><strong>Cu un manager de parole:</strong> cât are ceva deschis în pagină, browserul refuză apăsările date de Sprint Step. Colegii doar privesc, apoi pot lucra din nou.</p>
 <p><strong>Unde extensia e instalată prin politică,</strong> Chrome nu îi pune pe oameni s-o accepte și nu mai arată sus bara „Sprint Step a început să remedieze erorile din acest browser”. Semnul din pagină, care spune că tab-ul e arătat, rămâne.</p>
-<p><strong>Dacă firma blochează <code>debugger</code></strong> (sau <code>webRequest</code>, folosită tot la rularea automată), contează unde, în politica <code>ExtensionSettings</code>. O extensie căreia îi blochezi o permisiune nu mai pornește deloc, deci s-ar opri și ghidurile.</p>
+<p><strong>Dacă firma blochează <code>debugger</code></strong> (sau <code>webRequest</code>, folosită tot când face ea pașii), contează unde, în politica <code>ExtensionSettings</code>. O extensie căreia îi blochezi o permisiune nu mai pornește deloc, deci s-ar opri și ghidurile.</p>
 <table>
 <thead>
 <tr>

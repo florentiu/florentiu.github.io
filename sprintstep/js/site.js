@@ -87,9 +87,13 @@ if (document.querySelector('a.zoom')) {
   const vendor = new URL('../vendor/photoswipe/', import.meta.url);
   document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: new URL('photoswipe.css', vendor).href }));
   const { default: PhotoSwipeLightbox } = await import(new URL('photoswipe-lightbox.esm.min.js', vendor).href);
+  // Aceeași captură poate apărea în antet și mai jos, lângă explicație.
+  const shots = new Map([...document.querySelectorAll('main a.zoom')].map(link => [link.href, link]));
   const lightbox = new PhotoSwipeLightbox({
     gallery: 'main',
-    children: 'a.zoom',
+    children: [...shots.values()],
+    // În antet sunt decupaje, cu proporții diferite de captura întreagă.
+    showHideAnimationType: document.querySelector('.product-shot') ? 'fade' : 'zoom',
     pswpModule: () => import(new URL('photoswipe.esm.min.js', vendor).href),
     bgOpacity: 0.94,
     closeTitle: 'Închide (Esc)',
@@ -98,6 +102,11 @@ if (document.querySelector('a.zoom')) {
     arrowNextTitle: 'Imaginea următoare',
     errorMsg: 'Imaginea nu s-a putut încărca.',
     indexIndicatorSep: ' din ',
+  });
+  lightbox.addFilter('clickedIndex', (index, event) => {
+    if (index >= 0) return index;
+    const link = event.target.closest('a.zoom');
+    return link ? [...shots.keys()].indexOf(link.href) : -1;
   });
   lightbox.addFilter('itemData', (data) => {
     const image = data.element?.querySelector('img');

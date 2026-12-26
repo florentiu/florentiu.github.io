@@ -1,5 +1,3 @@
-@font-face { font-family: 'Caveat'; font-weight: 400 700; font-display: swap; src: url('../fonts/caveat-latin-wght-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Caveat'; font-weight: 400 700; font-display: swap; src: url('../fonts/caveat-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
 @font-face { font-family: 'Inter'; font-weight: 100 900; font-display: swap; src: url('../fonts/inter-latin-wght-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Inter'; font-weight: 100 900; font-display: swap; src: url('../fonts/inter-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
 
@@ -36,10 +34,9 @@
 .browsers ul { gap: 36px; padding: 0; flex-wrap: wrap; justify-content: center; }
 .browsers li { gap: 10px; color: var(--ink); font-weight: 650; font-size: 18px; letter-spacing: -.022em; }
 
-/* Bara cu adresa și portalul de sub ea apar la două scări diferite.
-   În ilustrație unitatea este 1px la o lățime de 598px. */
+/* Bara de navigare din exemplul interactiv. */
 .browser-url, .browser-portal {
-  --u: calc(100cqw / 598);
+  --u: .83px;
   display: flex;
   align-items: center;
   font: 400 calc(13 * var(--u))/1.2 Inter, sans-serif;
@@ -74,7 +71,6 @@
 .browser-portal i { font-style: normal; background: #367162; border-radius: .4em; width: 1.6em; color: white; font-size: 1.07em; }
 .browser-portal b + span { font-weight: 700; color: #1a2938; }
 .browser-portal .profile { background: #dcece8; color: #296152; border-radius: 50%; font-size: .846em; font-weight: 550; width: 2.64em; }
-.demo-browser .browser-url, .demo-browser .browser-portal { --u: .83px; }
 @container (max-width: 485px) {
   .demo-browser .browser-url, .demo-browser .browser-portal { --u: min(.84px, .27cqw); gap: .6em; padding-inline: .85em; }
   .demo-browser .browser-url > :is(.icon:nth-child(2), .icon:last-child, .profile),

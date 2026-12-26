@@ -15,27 +15,22 @@
 .fx-install img { width: 26px; border-radius: 50%; border: 2px solid white; background: white; }
 .fx-mobile { display: none; }
 
-/* Editorul și detaliul pasului 2 sunt capturi din extensie. */
-.fx-overview { container-type: inline-size; position: relative; aspect-ratio: 1.36; }
+/* Cele șase rânduri din editor și pasul 3 deschis. */
+.fx-overview { container-type: inline-size; isolation: isolate; position: relative; aspect-ratio: 1.36; }
 .fx-overview::before, .fx-overview::after { content: ''; position: absolute; inset: -10% -14%; z-index: -1; }
 .fx-overview::before { background: radial-gradient(closest-side, #cee3ff, #e7f2ff 69%, transparent); }
 .fx-overview::after { background: radial-gradient(#8fb9f3 .185cqw, transparent .23cqw) 0 0 / 2.85cqw 2.85cqw; mask-image: radial-gradient(ellipse at 60% 48%, black 47%, transparent 76%); }
-.fx-window, .fx-detail {
-  overflow: hidden;
+.fx-overview .product-shot {
   position: absolute;
   border-radius: 2.2cqw;
   background: white;
   box-shadow: 0 4cqw 8cqw -2.6cqw #12377a47, 0 .45cqw 2.65cqw #27447e12, 0 0 0 1px #33446011;
 }
-.fx-window { width: 80%; left: 4%; top: 4%; transform: rotate(-3deg); }
-.fx-window > div { height: 6.4cqw; display: flex; align-items: center; gap: .94cqw; padding-inline: 2.2cqw; background: #e8effa; }
-.fx-window i { width: 1.55cqw; aspect-ratio: 1; background: #b7c8e2; border-radius: 50%; }
-.fx-window span { display: flex; align-items: center; gap: 1.2cqw; background: white; padding: 1.1cqw 6cqw 1.1cqw 2cqw; align-self: end; margin-left: 1.7cqw; border-radius: 1.5cqw 1.5cqw 0 0; font-size: 1.93cqw; font-weight: 650; color: var(--ink); }
-.fx-window span img { width: 2.5cqw; }
-.fx-window > img, .fx-detail img { display: block; width: 100%; }
-.fx-detail { bottom: 1%; right: 3%; width: 44%; border-radius: 1.8cqw; }
-.fx-detail img { width: 107.5%; max-width: none; margin: -3.75%; }
-.fx-cursor { position: absolute; left: 25.8%; top: 33%; width: 6.6%; color: var(--blue); filter: drop-shadow(0 .3cqw .6cqw #142e6266); }
+.fx-window { width: 81%; left: 2%; top: 3%; }
+/* Păstrăm instrucțiunea și imaginea pasului. La click se deschide întreaga captură. */
+.fx-detail { bottom: 1%; right: 1%; width: 42%; aspect-ratio: 510 / 398; overflow: hidden; }
+.fx-detail img { width: calc(100% * 858 / 510); max-width: none; }
+.fx-overview .fx-detail span { top: auto; right: 6px; bottom: 6px; }
 
 /* Acces direct la secțiunile principale */
 .fx-nav { background: white; border-block: 1px solid var(--line); }
@@ -142,4 +137,9 @@
   .fx-live .fx-link { margin-top: 22px; }
   .fx-end { padding-block: 48px; }
   .fx-end .actions { width: 100%; }
+}
+@media (max-width: 520px) {
+  .fx-overview { aspect-ratio: 1 / 1.27; }
+  .fx-window { width: 94%; left: 0; top: 2%; }
+  .fx-detail { width: 78%; right: 0; bottom: 2%; }
 }
